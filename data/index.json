@@ -1,0 +1,20 @@
+{
+ "terminy": {
+  "sprava": [
+   {
+    "datum": "2026-11-13",
+    "nazev": "Konec tahání Cessny z bláta traktorem",
+    "typ": "SZZk",
+    "uspesnost": null
+   }
+  ],
+  "trest": [
+   {
+    "datum": "2026-03-13",
+    "nazev": "Eduardovy patálie",
+    "typ": "SZZk",
+    "uspesnost": null
+   }
+  ]
+ }
+}
