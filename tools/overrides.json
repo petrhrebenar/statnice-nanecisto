@@ -22,5 +22,21 @@
   "4": {
    "spravne": "d"
   }
+ },
+ "obcan/2025-01-10": {
+  "9": {
+   "spravne": "b",
+   "moznosti": {
+    "a": "Jaroslav 100.000 Kč, Petr 100.000 Kč, Kamila 200.000 Kč.",
+    "b": "Jaroslav 50.000 Kč, Petr 50.000 Kč, Kamila 150.000 Kč.",
+    "c": "Jaroslav 200.000 Kč, Petr 200.000 Kč, Kamila 200.000 Kč.",
+    "d": "Jaroslav 150.000 Kč, Petr 150.000 Kč, Kamila 300.000 Kč."
+   }
+  }
+ },
+ "obcan/2024-11-22": {
+  "20": {
+   "spravne": "c"
+  }
  }
 }

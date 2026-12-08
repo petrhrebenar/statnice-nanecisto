@@ -14,3 +14,4 @@ for f d in ${(kv)DX}; do
   print -n "obchod $d: "; .venv/bin/python tools/structure2.py tools/raw/obchod_$d.md data/obchod/$d.json obchod $d SZZk "" 2>&1 | tail -8
 done
 .venv/bin/python tools/apply_overrides.py
+python3 tools/clean.py

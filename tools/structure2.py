@@ -9,9 +9,10 @@ import json
 import re
 import sys
 
-OPT = re.compile(r"^(\*{0,3})\s*([a-eA-E])\)(\**)\s*(.*)$", re.S)
+OPT = re.compile(r"^(\*{0,3})\s*([a-hA-H])\)(\**)\s*(.*)$", re.S)
 QN = re.compile(r"^\*{0,3}(\d{1,2})\s*[.)]\**\s*(.*)$", re.S)
-ANS = re.compile(r"^\*{0,3}\s*Správná\s+odpověď\s*:?\s*\**\s*(.*)$", re.S | re.I)
+ANS = re.compile(r"^\*{0,3}\s*(?:Řešení\s*:\**\s*(?:(?:Správn[áí]|Nejvhodnější)\s+odpověď(?:\s+je)?\s*:?)?|(?:Správn[áí]|Nejvhodnější)\s+odpověď(?:\s+je)?\s*:?|Správně(?:\s+je)?)\s*\**\s*(.*)$", re.S | re.I)
+PROV = re.compile(r"(uveďte|doplňte|napište|odkaz)[^.]{0,120}?(ustanoven|paragraf|§)|Vzor vyplnění odpovědi", re.I)
 
 
 def plain(s):
@@ -19,11 +20,12 @@ def plain(s):
 
 
 def split_opts(p):
-    return [x for x in re.split(r"(?<!písm\.)\s+(?=\*{0,3}[a-eA-E]\)\**\s)", p) if x.strip()]
+    return [x for x in re.split(r"(?<!písm\.)\s+(?=\*{0,3}[a-hA-H]\)\**\s)", p) if x.strip()]
 
 
 def parse(raw, obor):
-    raw = re.sub(r"(?m)(^|\s)(\**)([a-e])/\s", r"\1\2\3) ", raw)  # „a/“ -> „a)“
+    raw = re.sub(r"(?m)(^|\s)(\**)([a-h])/\s", r"\1\2\3) ", raw)  # „a/“ -> „a)“
+    raw = re.sub(r"\s+(\*{0,3}(?:Řešení:\s*)?(?:Správn[áí] odpověď|Nejvhodnější odpověď|Správně (?:je )?[a-h]\)))", r"\n\n\1", raw)  # odpověď vždy jako nový odstavec
     if obor == "ustavko":  # „… podána? 2 body Podle čl. …“ -> odpověď do nového odstavce
         raw = re.sub(r"(\(?\b\d+\s+bod(?:y|ů)?\)?)\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ*])", r"\1\n\n", raw)
     paras = []
@@ -55,7 +57,7 @@ def parse(raw, obor):
         a = ANS.match(p)
         if a:
             rest = a.group(1).strip()
-            ml = re.match(r"^\(?([a-eA-E])\)?\**\s*[.)]?\s*\**\s*(.*)$", plain(rest), re.S)
+            ml = re.match(r"^\(?([a-hA-H])\s*[)/]?\**\s*[.)]?\s*\**\s*\+?\s*(.*)$", plain(rest), re.S)
             if q.get("moznosti") and ml:
                 q["spravne"] = ml.group(1).lower()
                 if ml.group(2).strip():
@@ -64,27 +66,51 @@ def parse(raw, obor):
                 q["_body"].append(rest)
             q["_ans"] = True
             continue
+        if re.fullmatch(r"[\s.…*]*", p):  # „*……………*“ = prázdné místo na odpověď
+            continue
+        if not q.get("_ans") and re.match(r"^(Vzor vyplnění|[a-f]\)\s*\+\s*§|ano\s*\+|ne\s*\+)", plain(p), re.I):
+            q["text"] += "\n\n" + p  # vzor vyplnění odpovědi patří k zadání otázky
+            continue
         parts = split_opts(p)
+        if obor != "ustavko" and not q.get("_ans") and len(parts) > 1 and not OPT.match(parts[0]) \
+                and all(OPT.match(x) for x in parts[1:]) \
+                and not any(plain(OPT.match(x).group(4)).startswith(("+", "=")) for x in parts[1:]) \
+                and not re.search(r"Vzor vyplnění|ve formátu", p):
+            q["text"] += "\n\n" + parts[0]
+            parts = parts[1:]
         if obor != "ustavko" and not q.get("_ans") and OPT.match(parts[0]):
             for part in parts:
                 mo = OPT.match(part)
                 if mo:
                     q["typ"] = "abcd"
                     q.setdefault("moznosti", {})[mo.group(2).lower()] = plain(mo.group(4))
+                    if mo.group(1).startswith("**") and not mo.group(3).startswith("**") and obor == "obcan":
+                        q["spravne"] = mo.group(2).lower()
                 else:
                     q["text"] += "\n\n" + part
             continue
-        if not q.get("_ans") and obor == "obchod" and re.match(r"^\*(?!\*)", p) and q.get("moznosti"):
+        if not q.get("_ans") and obor in ("obchod", "obcan") and re.match(r"^\*(?!\*)", p) and q.get("moznosti"):
             q["_ans"] = True
             q["_body"].append(p)
             continue
-        if not q.get("_ans") and obor == "obchod":
+        if not q.get("_ans") and obor in ("obchod", "obcan"):
             q["text"] += "\n\n" + p
             continue
         q["_body"].append(p)
 
     warn = []
     for q in qs:
+        # vyrovnání kurzívy rozdělené přes odstavce („*Správná … / … text*“)
+        fixed = []
+        for b in q["_body"]:
+            if b.endswith("*") and not b.startswith("*"):
+                b = "*" + b
+            if b.startswith("*") and not b.startswith("**") and not b.rstrip(".").endswith("*"):
+                b = b + "*"
+            fixed.append(b)
+        q["_body"] = [b for b in fixed if plain(b) not in ("", "/", "+")]
+        if PROV.search(plain(q["text"])):
+            q["ustanoveni"] = True
         body = "\n\n".join(q.pop("_body")).strip()
         q.pop("_ans", None)
         if q["typ"] == "abcd":
@@ -92,8 +118,12 @@ def parse(raw, obor):
                 ml = re.match(r"^[\W_]*(?:je\s+)?\(?([a-e])\s*[)/]", plain(body))
                 if ml:
                     q["spravne"] = ml.group(1)
+            if q.get("spravne") and q["spravne"] not in q.get("moznosti", {}):
+                q.pop("spravne")  # písmeno, které mezi možnostmi není -> chyba čtení
             if body:
                 q["vysvetleni"] = body
+            if obor in ("obchod", "obcan") and len([b for b in body.split("\n\n") if b.strip()]) > 2:
+                q["trenink"] = False  # dlouhé odůvodnění -> nehodí se do rychlého tréninku ABCD
             if "spravne" not in q:
                 warn.append(f"otázka {q['c']}: chybí správná odpověď")
         else:

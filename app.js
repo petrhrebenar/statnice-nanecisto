@@ -85,7 +85,7 @@ async function exam(id, datum) {
   app.innerHTML = `<h1>${esc(d.nazev || "Termín " + fmtDate(datum))}</h1>
     <p class="muted">${d.typ} · ${fmtDate(datum)} · ${d.limit_min} minut${d.uspesnost != null ? ` · úspěšnost termínu ${d.uspesnost} %` : ""}</p>
     <section class="block">${md(d.zadani)}</section>
-    <form id="ex">${d.otazky.map((q) => qHTML(q, saved[q.c], done)).join("")}
+    <form id="ex">${d.otazky.map((q) => qHTML(q, saved[q.c], done, saved[q.c + "u"])).join("")}
     <div class="row">${done
       ? `<span class="score" id="score"></span><button type="button" class="ghost" id="reset">Zkusit znovu</button>`
       : `<button>Odevzdat</button>`}</div></form>`;
@@ -94,7 +94,10 @@ async function exam(id, datum) {
   form.oninput = () => {
     const a = {};
     d.otazky.forEach((q) => {
-      if (q.typ === "abcd") { const v = form.querySelector(`input[name=q${q.c}]:checked`); if (v) a[q.c] = v.value; }
+      if (q.typ === "abcd") {
+        const v = form.querySelector(`input[name=q${q.c}]:checked`); if (v) a[q.c] = v.value;
+        const u = form.querySelector(`input[name=u${q.c}]`); if (u) a[q.c + "u"] = u.value;
+      }
       else a[q.c] = form.querySelector(`textarea[name=q${q.c}]`).value;
     });
     localStorage.setItem(key + ":ans", JSON.stringify(a));
@@ -119,7 +122,7 @@ async function exam(id, datum) {
 }
 function alertEnd() { const t = $("#timer"); t.textContent = "Čas vypršel"; }
 
-function qHTML(q, ans, done) {
+function qHTML(q, ans, done, prov) {
   const uvod = q.uvod ? `<div class="uvod">${md(q.uvod)}</div>` : "";
   let body = "";
   if (q.typ === "abcd") {
@@ -129,6 +132,12 @@ function qHTML(q, ans, done) {
       return `<label class="opt ${cls}"><input type="radio" name="q${q.c}" value="${k}" ${ans === k ? "checked" : ""} ${done ? "disabled" : ""}>
         <span><b>${k})</b> ${mdInline(v)}</span></label>`;
     }).join("");
+    if (done && !q.spravne)
+      body += `<div class="mine"><div class="lbl">Pozor</div>Správná odpověď není ve vzorovém řešení uvedena.</div>`;
+    if (q.ustanoveni && !done)
+      body += `<input class="prov" name="u${q.c}" value="${esc(prov || "")}" placeholder="Zákonné ustanovení, o které opíráte odpověď (např. § 47 z. o. k.)">`;
+    if (q.ustanoveni && done)
+      body += `<div class="mine"><div class="lbl">Vaše ustanovení</div>${esc(prov || "—")}</div>`;
     if (done && q.vysvetleni) body += `<div class="solution"><div class="lbl">Vysvětlení</div>${md(q.vysvetleni)}</div>`;
   } else if (done) {
     body = `<div class="mine"><div class="lbl">Vaše odpověď</div>${esc(ans || "—")}</div>
@@ -165,7 +174,7 @@ async function drill(id) {
   stopTimer(); crumb(`${oborName(id)} · trénink ABCD`);
   const terms = INDEX.terminy[id] || [];
   const pool = (await Promise.all(terms.map((t) => getJSON(`data/${id}/${t.datum}.json`))))
-    .flatMap((d) => d.otazky.filter((q) => q.typ === "abcd" && q.spravne).map((q) => ({ ...q, src: d })));
+    .flatMap((d) => d.otazky.filter((q) => q.typ === "abcd" && q.spravne && q.trenink !== false).map((q) => ({ ...q, src: d })));
   if (!pool.length) { app.innerHTML = `<p>Pro tento obor zatím nejsou ABCD otázky.</p>`; return; }
   const done = getDone(id);
   const mastered = pool.filter((q) => done.has(qid(q))).length;

@@ -67,3 +67,7 @@ dialog h2 { margin-top: 0; font-weight: 800; }
 
 #foot { max-width: 860px; margin: 0 auto; padding: 1.5rem 1.2rem 2.5rem; border-top: 1px solid #eee;
   color: var(--muted); font-size: 14px; text-align: center; }
+
+.prov { width: 100%; margin-top: .7rem; font: inherit; padding: .6rem 1rem; border: 1.5px solid var(--line);
+  border-radius: 14px; background: #fcfcfc; }
+.prov:focus { outline: none; border-color: var(--yellow-dark); box-shadow: 0 0 0 3px rgba(255,221,0,.35); }

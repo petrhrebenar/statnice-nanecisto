@@ -28,3 +28,4 @@ P
 for r in tools/raw/ustavko_vzor-*.md; do n=${${r:t:r}#ustavko_}; ref=$(head -3 $r | grep -oE '(Pl\.|I{1,3}\.|IV\.) ÚS [0-9]+/[0-9]+' | head -1)
   print -n "ustavko $n ($ref): "; .venv/bin/python tools/structure2.py $r data/ustavko/$n.json ustavko $n "KLP (vzor)" "$ref" "$(zad "$ref")" | tail -4; done
 rm -f data/ustavko/2023-09-11*.json  # zatím ruční doplnění (tools/pending)
+python3 tools/clean.py

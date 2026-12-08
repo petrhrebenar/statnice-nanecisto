@@ -5,7 +5,7 @@
  "nazev": null,
  "limit_min": 120,
  "uspesnost": null,
- "zadani": "písemná státní zkouška - 31. 5. 2024**\n\n1.     Test obsahuje 20 otázek.\n\n2.     Každá odpověď je vždy hodnocena buď jedním, nebo nula body.\n\n3.     Pokud se jedná o otázku složenou z více částí, je nutné pro hodnocení odpovědi jako správné zodpovědět správně všechny části otázky (ledaže konkrétní zadání nebo komise v rámci hodnocení určí jinak).\n\n4.     Pokud jsou uvedeny alternativy odpovědi, je správná vždy právě jedna odpověď (single best answer – SBA).\n\n5.     Délka testu činí 120 minut.\n\n6.     Právní předpisy jsou k dispozici na internetové adrese: https://www.zakonyprolidi.cz, popřípadě na adrese https://www.e-sbirka.cz.\n\n7.     Odkazy na zákonná ustanovení právního předpisu uvádějte přesně – nestačí pouhý odkaz na číslo ustanovení, pokud má být argumentováno konkrétním odstavcem nebo písmenem.*",
+ "zadani": "písemná státní zkouška - 31. 5. 2024\n\n1. Test obsahuje 20 otázek.\n\n2. Každá odpověď je vždy hodnocena buď jedním, nebo nula body.\n\n3. Pokud se jedná o otázku složenou z více částí, je nutné pro hodnocení odpovědi jako správné zodpovědět správně všechny části otázky (ledaže konkrétní zadání nebo komise v rámci hodnocení určí jinak).\n\n4. Pokud jsou uvedeny alternativy odpovědi, je správná vždy právě jedna odpověď (single best answer – SBA).\n\n5. Délka testu činí 120 minut.\n\n6. Právní předpisy jsou k dispozici na internetové adrese: https://www.zakonyprolidi.cz, popřípadě na adrese https://www.e-sbirka.cz.\n\n7. Odkazy na zákonná ustanovení právního předpisu uvádějte přesně – nestačí pouhý odkaz na číslo ustanovení, pokud má být argumentováno konkrétním odstavcem nebo písmenem.*",
  "otazky": [
   {
    "c": 1,
@@ -18,7 +18,8 @@
     "d": "se za žádných okolností nemůže domáhat jako spotřebitel ochrany proti zneužívajícím ujednáním."
    },
    "spravne": "c",
-   "vysvetleni": "+ § 421 odst. 2 obč. zák.\n\nAkceptována nebyla odpověď c) s odkazem na § 419 obč. zák., neboť toto ustanovení není oporou pro dané tvrzení (je jen jedním z projevů dvojího právního režimu podnikající fyzické osoby). Tvrzení v této otázce zkoumá režim podnikatele obecně (pro jakékoliv právní jednání) a vychází výslovně z existence podnikatelského oprávnění (a nikoliv povahy činnosti dané osoby). Tomu odpovídá úprava § 421 odst. 2 obč. zák. Ust. § 419 obč. zák. naproti tomu řeší režim spotřebitele (nikoliv podnikatele), a to právě jen pro tzv. B2C vztahy (především z hlediska možné aplikace režimu spotřebitelských smluv), existence či neexistence podnikatelského (živnostenského) oprávnění v něm vůbec není reflektována.*"
+   "ustanoveni": true,
+   "vysvetleni": "§ 421 odst. 2 obč. zák.\n\n*Akceptována nebyla odpověď c) s odkazem na § 419 obč. zák., neboť toto ustanovení není oporou pro dané tvrzení (je jen jedním z projevů dvojího právního režimu podnikající fyzické osoby). Tvrzení v této otázce zkoumá režim podnikatele obecně (pro jakékoliv právní jednání) a vychází výslovně z existence podnikatelského oprávnění (a nikoliv povahy činnosti dané osoby). Tomu odpovídá úprava § 421 odst. 2 obč. zák. Ust. § 419 obč. zák. naproti tomu řeší režim spotřebitele (nikoliv podnikatele), a to právě jen pro tzv. B2C vztahy (především z hlediska možné aplikace režimu spotřebitelských smluv), existence či neexistence podnikatelského (živnostenského) oprávnění v něm vůbec není reflektována.*"
   },
   {
    "c": 2,
@@ -31,7 +32,7 @@
     "d": "Nadace"
    },
    "spravne": "c",
-   "vysvetleni": "Rodinný závod\n\nRodinný závod nemá právní subjektivitu. Povinnosti podnikatele vznikají přímo vlastníkovi tohoto rodinného závodu. U zbylých variant není vyloučeno, že mohou nabízet své zboží a služby spotřebitelům ve smyslu § 420 odst. 1 či 2 obč. zák.*"
+   "vysvetleni": "Rodinný závod\n\n*Rodinný závod nemá právní subjektivitu. Povinnosti podnikatele vznikají přímo vlastníkovi tohoto rodinného závodu. U zbylých variant není vyloučeno, že mohou nabízet své zboží a služby spotřebitelům ve smyslu § 420 odst. 1 či 2 obč. zák.*"
   },
   {
    "c": 3,
@@ -44,7 +45,8 @@
     "d": "Smlouva společnost nezavazuje."
    },
    "spravne": "a",
-   "vysvetleni": "+ § 47 z. o. k. (případně § 162 obč. zák.)"
+   "ustanoveni": true,
+   "vysvetleni": "§ 47 z. o. k. (případně § 162 obč. zák.)"
   },
   {
    "c": 4,
@@ -56,7 +58,7 @@
     "c": "Smlouva společnost přesto zavazuje a je (zatím) účinná, ale je relativně neplatná.",
     "d": "Smlouva společnost nezavazuje."
    },
-   "vysvetleni": "Smlouva společnost nezavazuje (§ 164 odst. 2 obč. zák. + § 440 odst. 1 obč. zák.).*",
+   "vysvetleni": "*Smlouva společnost nezavazuje (§ 164 odst. 2 obč. zák. + § 440 odst. 1 obč. zák.).*",
    "spravne": "d"
   },
   {
@@ -69,8 +71,7 @@
     "c": "zákaz jednat v kolizi zájmů uložený členu statutárního orgánu.",
     "d": "dodatečný souhlas soudu s usnesením valné hromady."
    },
-   "spravne": "b",
-   "vysvetleni": "/"
+   "spravne": "b"
   },
   {
    "c": 6,
@@ -83,19 +84,22 @@
     "d": "smlouvy licenční na užití obchodního tajemství společnosti"
    },
    "spravne": "d",
-   "vysvetleni": "+ § 59 odst. 2 z. o. k., § 421 odst. 2 písm. o) z. o. k., § 421 odst. 2 písm. m) z. o. k. Pro smlouvu o výkonu funkce člena dozorčí rady nelze akceptovat odkaz na § 421 odst. 1 f) z. o. k., jenž zakládá působnost pro volbu a odvolání (nikoliv povinný souhlas valné hromady).\n\nS ohledem na formulaci zadání byly uznávány i takové odpovědi, které vypočítávaly zákonná ustanovení zakotvující povinný souhlas valné hromady i v jiných než v zadání uvedených případech.*"
+   "ustanoveni": true,
+   "vysvetleni": "§ 59 odst. 2 z. o. k., § 421 odst. 2 písm. o) z. o. k., § 421 odst. 2 písm. m) z. o. k. Pro smlouvu o výkonu funkce člena dozorčí rady nelze akceptovat odkaz na § 421 odst. 1 f) z. o. k., jenž zakládá působnost pro volbu a odvolání (nikoliv povinný souhlas valné hromady).\n\n*S ohledem na formulaci zadání byly uznávány i takové odpovědi, které vypočítávaly zákonná ustanovení zakotvující povinný souhlas valné hromady i v jiných než v zadání uvedených případech.*"
   },
   {
    "c": 7,
    "typ": "open",
    "text": "Zakladatelské právní jednání (SRO)\n\nSpolečenská smlouva společnosti ALFIX, s. r. o., neobsahuje vedle povinných náležitostí žádná další ujednání. Při projednávání dílčí změny společenské smlouvy je postoj společníků k přijetí takové změny následující:\n\nSpolečník A (30 hlasů) je na zasedání přítomen a je pro.\n\nSpolečník B (30 hlasů) je na zasedání přítomen a je pro.\n\nSpolečník C (20 hlasů) je na zasedání přítomen a je proti.\n\nSpolečník D (10 hlasů) je na zasedání přítomen a je pro.\n\nSpolečník E (10 hlasů) není na zasedání přítomen (je dlouhodobě v zahraničí).\n\nJe možné na základě takové míry podpory mezi přítomnými společníky dosáhnout změny společenské smlouvy? Odpovězte „ano“, nebo „ne“ a uveďte hlavní argument na podporu Vašeho závěru spolu s konkrétním zákonným ustanovením, o který svůj závěr opíráte.\n\nVe své odpovědi se nezabývejte ostatními, jinak relevantními okolnostmi (řádné svolání, usnášeníschopnost a jiné procedurální či formální požadavky, specifický režim konkrétních změn společenské smlouvy atd.).",
-   "reseni": "– Ne. Ke změně společenské smlouvy společnosti s ručením omezeným vyžaduje zákon dohodu všech společníků (§ 147 odst. 1 z. o. k., resp. § 190 odst. 2 písm. a) z. o. k.). Té nebude pro nesouhlas pana C a nepřítomnost pana E dosaženo.*"
+   "ustanoveni": true,
+   "reseni": "*– Ne. Ke změně společenské smlouvy společnosti s ručením omezeným vyžaduje zákon dohodu všech společníků (§ 147 odst. 1 z. o. k., resp. § 190 odst. 2 písm. a) z. o. k.). Té nebude pro nesouhlas pana C a nepřítomnost pana E dosaženo.*"
   },
   {
    "c": 8,
    "typ": "open",
    "text": "Zakladatelské právní jednání (AS)\n\nStanovy společnosti BETADEN, a.s., neobsahují vedle povinných náležitostí žádná další ujednání. Při projednávání dílčí změny stanov je postoj akcionářů k přijetí takové změny následující:\n\nAkcionář A (30 hlasů) je na zasedání přítomen a je pro.\n\nAkcionář B (30 hlasů) není na zasedání přítomen (je dlouhodobě v zahraničí).\n\nAkcionář C (20 hlasů) je na zasedání přítomen a je proti.\n\nAkcionář D (10 hlasů) je na zasedání přítomen a je pro.\n\nAkcionář E (10 hlasů) není na zasedání přítomen (je zrovna na návštěvě u akcionáře B).\n\nJe možné na základě takové míry podpory mezi přítomnými akcionáři dosáhnout změny stanov? Odpovězte „ano“, nebo „ne“ a uveďte hlavní argument na podporu Vašeho závěru spolu s konkrétním zákonným ustanovením, o který svůj závěr opíráte.\n\nVe své odpovědi se nezabývejte ostatními, jinak relevantními okolnostmi (řádné svolání a jiné procedurální či formální požadavky, specifický režim konkrétních změn stanov atd.).",
-   "reseni": "– Ano. K rozhodnutí valné hromady o změně stanov akciové společnosti vyžaduje zákon alespoň dvoutřetinovou většinu hlasů přítomných akcionářů (§ 416 odst. 1 z. o. k.) při 30% kvóru (§ 412 odst. 1 z. o. k.). Z přítomných akcionářů, kteří dohromady disponovali 60 hlasy ze 100 (valná hromada tak byla usnášeníschopná), byli pro pánové A a D (40 hlasů), proti byl jen pan C (20 hlasů). Požadované většiny bylo dosaženo.*"
+   "ustanoveni": true,
+   "reseni": "*– Ano. K rozhodnutí valné hromady o změně stanov akciové společnosti vyžaduje zákon alespoň dvoutřetinovou většinu hlasů přítomných akcionářů (§ 416 odst. 1 z. o. k.) při 30% kvóru (§ 412 odst. 1 z. o. k.). Z přítomných akcionářů, kteří dohromady disponovali 60 hlasy ze 100 (valná hromada tak byla usnášeníschopná), byli pro pánové A a D (40 hlasů), proti byl jen pan C (20 hlasů). Požadované většiny bylo dosaženo.*"
   },
   {
    "c": 9,
@@ -108,7 +112,8 @@
     "d": "správní rada"
    },
    "spravne": "d",
-   "vysvetleni": "+ § 163 obč. zák. ve spojení s § 456 odst. 1 z. o. k. (odkaz na druhé ustanovení nebyl vyžadován pro hodnocení odpovědi jako správné)"
+   "ustanoveni": true,
+   "vysvetleni": "§ 163 obč. zák. ve spojení s § 456 odst. 1 z. o. k. (odkaz na druhé ustanovení nebyl vyžadován pro hodnocení odpovědi jako správné)"
   },
   {
    "c": 10,
@@ -121,13 +126,14 @@
     "d": "Družstvo"
    },
    "spravne": "d",
-   "vysvetleni": "+ shromáždění delegátů"
+   "vysvetleni": "shromáždění delegátů"
   },
   {
    "c": 11,
    "typ": "open",
    "text": "Orgány obchodní korporace – předpoklady výkonu funkce\n\nPan Krupička, předseda představenstva společnosti Prometheus, a. s., se kromě manažerské činnosti hojně věnoval komunální politice. Funkci místostarosty města však musel opustit po zjištění, že se podílel na uzavření značně nevýhodné smlouvy o poskytování IT služeb pro město. Za toto své pochybení byl dokonce pravomocně odsouzen k podmíněnému trestu odnětí svobody za spáchání trestného činu porušení povinnosti při správě cizího majetku z nedbalosti.\n\nUrčete, zda pravomocné odsouzení mělo dopad na jeho funkci předsedy představenstva společnosti Prometheus, a.s., a pokud ano, jaký. Svůj závěr řádně odůvodněte včetně odkazu na relevantní právní ustanovení.",
-   "reseni": "Ano, dnem právní moci rozhodnutí o spáchání tohoto trestného činu jeho funkce zanikla. Podle § 46 odst. 1 písm. c) bod 1 z. o. k. není k výkonu funkce člena voleného orgánu způsobilá osoba, je-li u ní dána překážka výkonu funkce člena voleného orgánu obchodní korporace, kterou je mimo jiné právě pravomocné odsouzení za trestný čin porušení povinnosti při správě cizího majetku z nedbalosti. Podle § 155 odst. 1 věta druhá obč. zák. ztratí-li, člen voleného orgánu tuto zákonnou způsobilost, jeho funkce tím zaniká.\n\nOdkaz na § 155 odst. 1 obč. zák. není pro hodnocení odpovědi jako správné vyžadován. Je však nutné, aby byl v odpovědi dovozen zánik funkce (zadání se přímo ptá na „dopady na funkci“). Pouhý závěr, že pan Krupičky ztratil způsobilost být členem voleného orgánu, je nedostačující – bylo nutné se zabývat tím, jaký dopad má tato nezpůsobilost pro trvání funkce.\n\nV reakci na některé odpovědi uvádíme, že na zadání nelze aplikovat režim bezúhonnosti podle živnostenského zákona, neboť účinné znění zákona o obchodních korporacích již na něj neodkazuje (má vlastní úpravu). Navíc živnostenský zákon bez výjimky váže (na rozdíl od zákona o obchodních korporacích) ztrátu bezúhonnosti na odsouzení jen za úmyslný trestný čin.*"
+   "ustanoveni": true,
+   "reseni": "Ano, dnem právní moci rozhodnutí o spáchání tohoto trestného činu jeho funkce zanikla. Podle § 46 odst. 1 písm. c) bod 1 z. o. k. není k výkonu funkce člena voleného orgánu způsobilá osoba, je-li u ní dána překážka výkonu funkce člena voleného orgánu obchodní korporace, kterou je mimo jiné právě pravomocné odsouzení za trestný čin porušení povinnosti při správě cizího majetku z nedbalosti. Podle § 155 odst. 1 věta druhá obč. zák. ztratí-li, člen voleného orgánu tuto zákonnou způsobilost, jeho funkce tím zaniká.\n\nOdkaz na § 155 odst. 1 obč. zák. není pro hodnocení odpovědi jako správné vyžadován. Je však nutné, aby byl v odpovědi dovozen zánik funkce (zadání se přímo ptá na „dopady na funkci“). Pouhý závěr, že pan Krupičky ztratil způsobilost být členem voleného orgánu, je nedostačující – bylo nutné se zabývat tím, jaký dopad má tato nezpůsobilost pro trvání funkce.\n\n*V reakci na některé odpovědi uvádíme, že na zadání nelze aplikovat režim bezúhonnosti podle živnostenského zákona, neboť účinné znění zákona o obchodních korporacích již na něj neodkazuje (má vlastní úpravu). Navíc živnostenský zákon bez výjimky váže (na rozdíl od zákona o obchodních korporacích) ztrátu bezúhonnosti na odsouzení jen za úmyslný trestný čin.*"
   },
   {
    "c": 12,
@@ -145,30 +151,30 @@
   {
    "c": 13,
    "typ": "abcd",
-   "text": "SRO ručení společníka I\n\nSpolečnost s ručením omezeným má tři společníky.\n\nSpolečník A má vkladovou povinnost 100.000 Kč, splatil 100.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 100.000 Kč.\n\nSpolečník B má vkladovou povinnost 100.000 Kč, splatil 100.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 50.000 Kč.\n\nSpolečník C má vkladovou povinnost 100.000 Kč, splatil 50.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 50.000 Kč.\n\nV jakém rozsahu ze zákona ručí společník A za dluhy společnosti?\n\nVyberte jednu nejvhodnější odpověď z níže nabízených variant.\n\nf/ Neručí.",
+   "text": "SRO ručení společníka I\n\nSpolečnost s ručením omezeným má tři společníky.\n\nSpolečník A má vkladovou povinnost 100.000 Kč, splatil 100.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 100.000 Kč.\n\nSpolečník B má vkladovou povinnost 100.000 Kč, splatil 100.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 50.000 Kč.\n\nSpolečník C má vkladovou povinnost 100.000 Kč, splatil 50.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 50.000 Kč.\n\nV jakém rozsahu ze zákona ručí společník A za dluhy společnosti?\n\nVyberte jednu nejvhodnější odpověď z níže nabízených variant.",
    "moznosti": {
     "a": "Neomezeně.",
     "b": "Do výše 300.000 Kč.",
     "c": "Do výše 150.000 Kč.",
     "d": "Do výše 100.000 Kč.",
-    "e": "Do výše 50.000 Kč."
+    "e": "Do výše 50.000 Kč.",
+    "f": "Neručí."
    },
-   "spravne": "d",
-   "vysvetleni": "/"
+   "spravne": "d"
   },
   {
    "c": 14,
    "typ": "abcd",
-   "text": "SRO ručení společníka II\n\nSpolečnost s ručením omezeným má tři společníky.\n\nSpolečník A má vkladovou povinnost 100.000 Kč, splatil 100.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 100.000 Kč.\n\nSpolečník B má vkladovou povinnost 100.000 Kč, splatil 100.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 50.000 Kč.\n\nSpolečník C má vkladovou povinnost 100.000 Kč, splatil 50.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 50.000 Kč.\n\nV jakém rozsahu ze zákona ručí společník B za dluhy společnosti?\n\nf/ Neručí.",
+   "text": "SRO ručení společníka II\n\nSpolečnost s ručením omezeným má tři společníky.\n\nSpolečník A má vkladovou povinnost 100.000 Kč, splatil 100.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 100.000 Kč.\n\nSpolečník B má vkladovou povinnost 100.000 Kč, splatil 100.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 50.000 Kč.\n\nSpolečník C má vkladovou povinnost 100.000 Kč, splatil 50.000 Kč, dle stavu zápisu v obchodním rejstříku splatil 50.000 Kč.\n\nV jakém rozsahu ze zákona ručí společník B za dluhy společnosti?",
    "moznosti": {
     "a": "Neomezeně.",
     "b": "Do výše 300.000 Kč.",
     "c": "Do výše 150.000 Kč.",
     "d": "Do výše 100.000 Kč.",
-    "e": "Do výše 50.000 Kč."
+    "e": "Do výše 50.000 Kč.",
+    "f": "Neručí."
    },
-   "spravne": "d",
-   "vysvetleni": "/"
+   "spravne": "d"
   },
   {
    "c": 15,
@@ -181,8 +187,7 @@
     "d": "Do výše 50.000 Kč.",
     "e": "Neručí."
    },
-   "spravne": "e",
-   "vysvetleni": "/"
+   "spravne": "e"
   },
   {
    "c": 16,
@@ -195,40 +200,43 @@
     "d": "Řádné posouzení a rozhodnutí představenstva, že daný prodej splňuje požadavky prvního a druhého kapitálového (bilančního) testu.",
     "e": "Zákon nevyžaduje žádné z uvedených jednání."
    },
-   "spravne": "e",
-   "vysvetleni": "/"
+   "spravne": "e"
   },
   {
    "c": 17,
    "typ": "open",
    "text": "Ochrana věřitelů obchodní korporace\n\n„Jedním z nástrojů ochrany věřitelů společnosti s ručením omezeným je (zákonné) sankční ručení jednatele za dluhy společnosti podle § …“\n\nDoplňte na konec věty vhodné zákonné ustanovení, a to včetně konkrétního odstavce, popřípadě i písmena.",
-   "reseni": "Jako správné odpovědi byla uváděna ustanovení § 159 odst. 3 obč. zák. a § 65 z. o. k.*"
+   "ustanoveni": true,
+   "reseni": "*Jako správné odpovědi byla uváděna ustanovení § 159 odst. 3 obč. zák. a § 65 z. o. k.*"
   },
   {
    "c": 18,
    "typ": "open",
    "text": "Účastnické cenné papíry – převod (imobilizované) akcie na majitele\n\nUveďte způsob smluvního nabytí vlastnického práva (modus adquirendi dominii) k listinné akcii na majitele:",
-   "reseni": "Zápisem nového vlastníka v příslušné evidenci hromadné úschovy (České právo - § 274 odst. 2 z. o. k. – nepřipouští volný oběh akcií na majitele. Listinná akcie na majitele může být emitována jako imobilizovaná. K převodu viz § 1104 odst. 1 a 3 obč. zák.).*"
+   "reseni": "*Zápisem nového vlastníka v příslušné evidenci hromadné úschovy (České právo - § 274 odst. 2 z. o. k. – nepřipouští volný oběh akcií na majitele. Listinná akcie na majitele může být emitována jako imobilizovaná. K převodu viz § 1104 odst. 1 a 3 obč. zák.).*"
   },
   {
    "c": 19,
    "typ": "abcd",
-   "text": "B2G – zvláštní ochrana věřitele\n\nOkresní soud v XY měl jako organizační složka České republiky bohaté zkušenosti s objednáváním dodávek od podnikatelů na základě zadávacího řízení podle zákona o zadávání veřejných zakázek. Předseda soudu by rád letos obnovil zastaralé počítačové vybavení. Protože však ví, jak pozdě dostává od ministerstva peníze na provoz, rád by co nejvíce oddálil okamžik, kdy bude muset dodavateli zaplatit kupní cenu. Jak moc velký prostor mu dává úprava občanského zákoníku pro pozdější určení splatnosti kupní ceny v kupní smlouvě uzavřené v tomto případě s podnikatelem jakožto prodávajícím?\n\nf/ Kupní cena musí být zásadně splatná nejpozději do 90 dnů po dodání zboží.\n\ng/ Občanský zákoník pro ujednání o splatnosti kupní ceny v tomto případě žádné konkrétní omezení neurčuje.\n\nVyberte jednu odpověď z výše nabízených variant a uveďte zákonné ustanovení, o které svůj závěr opíráte.",
+   "text": "B2G – zvláštní ochrana věřitele\n\nOkresní soud v XY měl jako organizační složka České republiky bohaté zkušenosti s objednáváním dodávek od podnikatelů na základě zadávacího řízení podle zákona o zadávání veřejných zakázek. Předseda soudu by rád letos obnovil zastaralé počítačové vybavení. Protože však ví, jak pozdě dostává od ministerstva peníze na provoz, rád by co nejvíce oddálil okamžik, kdy bude muset dodavateli zaplatit kupní cenu. Jak moc velký prostor mu dává úprava občanského zákoníku pro pozdější určení splatnosti kupní ceny v kupní smlouvě uzavřené v tomto případě s podnikatelem jakožto prodávajícím?\n\nVyberte jednu odpověď z výše nabízených variant a uveďte zákonné ustanovení, o které svůj závěr opíráte.",
    "moznosti": {
     "a": "Kupní cena musí být zásadně splatná nejpozději při dodání zboží.",
     "b": "Kupní cena musí být zásadně splatná nejpozději do 15 dnů po dodání zboží.",
     "c": "Kupní cena musí být zásadně splatná nejpozději do 30 dnů po dodání zboží.",
     "d": "Kupní cena musí být zásadně splatná nejpozději do 45 dnů po dodání zboží.",
-    "e": "Kupní cena musí být zásadně splatná nejpozději do 60 dnů po dodání zboží."
+    "e": "Kupní cena musí být zásadně splatná nejpozději do 60 dnů po dodání zboží.",
+    "f": "Kupní cena musí být zásadně splatná nejpozději do 90 dnů po dodání zboží.",
+    "g": "Občanský zákoník pro ujednání o splatnosti kupní ceny v tomto případě žádné konkrétní omezení neurčuje."
    },
    "spravne": "e",
-   "vysvetleni": "+ § 1963 odst. 3 obč. zák."
+   "ustanoveni": true,
+   "vysvetleni": "§ 1963 odst. 3 obč. zák."
   },
   {
    "c": 20,
    "typ": "open",
    "text": "Ochrana podnikatele v závazcích\n\nJan Skoupý je advokátem v Českém Krumlově. Pro své cesty za klienty a na soudy si pořídil automobil značky Škoda. Využíval jej výlučně pro výkon advokacie, řádně platil silniční daň a plnil všechny povinnosti s jeho provozem spojené, dokonce i maximální povolenou rychlost dodržoval.\n\nPo letech si řekl, že by si jeho úspěšná praxe zasloužila spíše nějaké nové auto luxusnější značky a pověřil svou vedoucí kanceláře, paní Novotnou, prodejem svého starého auta. Paní Novotná se nechala zlákat reklamním sloganem místního provozovatele autobazaru „Nejlepší výkupní ceny na okrese“ a bez velkého rozmýšlení mu předala auto, plnou moc k podpisu kupní smlouvy speciálně vystavenou panem Skoupým a všechny potřebné dokumenty k vozidlu. Letmo se seznámila s předtištěnou formulářovou smlouvou a přiloženými obchodními podmínkami, na nichž nemohla nic změnit, a smlouvu podepsala.\n\nCena však ani zdaleka nebyla výhodná a text smlouvy spolu se závaznými obchodními podmínkami byly především přehlídkou nevýhodných klauzulí.\n\nJakých nástrojů právní ochrany se za tohoto skutkového stavu obecně může dovolávat pan Skoupý jakožto prodávající?\n\nVyhodnoťte následující 3 kategorie a sestavte odpověď ze tří písmen určujících aplikovatelnost jednotlivých nástrojů obrany (vzor: „AAA“, „NNN“…).\n\n„Ano“ – Jan Skoupý se může dovolávat porušení tohoto zákazu (zákaz dopadá na tuto smlouvu).\n\n„Ne“ – Jan Skoupý se nemůže dovolávat porušení tohoto zákazu (zákaz nedopadá na tuto smlouvu).\n\n1/ Zákaz zneužívajících ujednání ve spotřebitelské smlouvě – A (ano) x N (ne)\n\n2/ Zákaz překvapivých ujednání v obchodních podmínkách – A (ano) x N (ne)\n\n3/ Zákaz neúměrného zkrácení – A (ano) x N (ne)",
-   "reseni": "NAN*"
+   "reseni": "*NAN*"
   }
  ]
 }

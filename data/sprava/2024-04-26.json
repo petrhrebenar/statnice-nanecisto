@@ -52,7 +52,7 @@
   {
    "c": 8,
    "typ": "abcd",
-   "text": "Kdo stojí v čele obecního a krajského úřadu?**",
+   "text": "Kdo stojí v čele obecního a krajského úřadu?",
    "moznosti": {
     "a": "V čele obecního úřadu starosta a v čele krajského úřadu hejtman.",
     "b": "V čele obecního úřadu starosta a v čele krajského úřadu ředitel krajského úřadu.",
@@ -63,7 +63,7 @@
   {
    "c": 9,
    "typ": "abcd",
-   "text": "V jaké formě vyřizuje správní orgán stížnost dle § 175 zákona č. 500/2004 Sb., správní řád?**",
+   "text": "V jaké formě vyřizuje správní orgán stížnost dle § 175 zákona č. 500/2004 Sb., správní řád?",
    "moznosti": {
     "a": "rozhodnutí",
     "b": "usnesení",
@@ -74,7 +74,7 @@
   {
    "c": 10,
    "typ": "abcd",
-   "text": "U kterého soudu a podle kterého právního předpisu lze podat žalobu proti výroku rozhodnutí o náhradě za vyvlastnění?**",
+   "text": "U kterého soudu a podle kterého právního předpisu lze podat žalobu proti výroku rozhodnutí o náhradě za vyvlastnění?",
    "moznosti": {
     "a": "u krajského soudu podle občanského soudního řádu",
     "b": "u krajského soudu podle soudního řádu správního",

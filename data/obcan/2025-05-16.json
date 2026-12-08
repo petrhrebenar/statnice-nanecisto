@@ -1,0 +1,267 @@
+{
+ "obor": "obcan",
+ "datum": "2025-05-16",
+ "typ": "SZZk",
+ "nazev": null,
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Písemná část státní závěrečné zkoušky z občanského práva Termín: 16. 5. 2025",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "abcd",
+   "text": "Čtyřicetiletý pan Ferdinand byl vždy velký dobrodruh. Na své velké cestě po Jižní Americe bohužel uvízl v oblasti, kde v důsledku silných dešťů nastaly velké záplavy a sesuvy půdy. Poslední zprávu od něj rodina obdržela dne 15. 11. 2019. Následujícího dne byla celá vesnice, v níž se ukrýval, poničena nebezpečným sesuvem půdy. Žádné novější informace o panu Ferdinandovi neexistovaly, jakkoli nebyly k dispozici ani konkrétní důkazy či indicie nasvědčující tomu, že skutečně zemřel. Později byl Ferdinand s ohledem na okolnosti případu prohlášen za mrtvého. Půl roku nato se pan Ferdinand ve velmi dobré náladě a zcela zdráv objevil na prahu svého domu. Které z následujících tvrzení je pravdivé?",
+   "moznosti": {
+    "a": "Poté, co se pan Ferdinand objevil živý, se jeho manželství obnoví, protože jeho manželka nevstoupila do nového manželství a s obnovením manželství souhlasí",
+    "b": "Pan Ferdinand mohl být prohlášen za mrtvého nejdříve 15. 11. 2022",
+    "c": "Pan Ferdinand mohl být prohlášen za mrtvého nejdříve 31. 12. 2022",
+    "d": "Pan Ferdinand mohl být prohlášen za mrtvého nejdříve pět let po prohlášení soudem za nezvěstného"
+   },
+   "spravne": "c",
+   "vysvetleni": "– pan Ferdinand mohl být prohlášen za mrtvého nejdříve 31. 12. 2022. V daném případě jde o prohlášení za mrtvého dle § 75, kdy se člověk fakticky (nikoli prohlášením soudem) stal nezvěstným jako účastník události, při níž byl v ohrožení života větší počet osob. Jde přitom o případy, kdy člověk byl podle všeho účasten této ohrožující události, avšak jeho smrt se nejeví jako jistá (pak by se uplatnil § 26 odst. 2) ani nelze mít důvodně za to, že zemřel (aplikoval by se § 71), neboť chybí bližší důkazy o jeho smrti. I podle literatury se ust. § 75 uplatní typicky v případě přítomnosti nezvěstného při přírodní katastrofě. V případě nezvěstnosti vzniklé za okolností dle § 75 lze přitom člověka prohlásit za mrtvého nejdříve po uplynutí tří let nikoli od data poslední podané zprávy, ale od konce roku, v němž se objevila poslední zpráva, z níž lze usuzovat, že byl v průběhu daných událostí ještě naživu. Správné není ani tvrzení o obnovení manželství, neboť zjistí-li se, že je osoba naživu, k prohlášení za mrtvého se nepřihlíží, avšak manželství se neobnovuje (§ 76 odst. 1), a to bez ohledu na skutečnost, zda druhý manžel vstoupil v nové manželství, či nikoli."
+  },
+  {
+   "c": 2,
+   "typ": "abcd",
+   "text": "Paní Konopásková uzavřela s panem Novým kupní smlouvu na nemovitou věc (pozemek, jehož součástí byl rodinný dům). Realitní zprostředkovatelka paní Hedvábná, která na základě smlouvy úplatně zprostředkovávala prodej nemovitosti, však v průběhu jednání o smlouvě paní Konopáskové nesdělila, že proti panu Novému bylo v dané době vedeno trestní stíhání pro spáchání zvlášť závažného zločinu vraždy, který byl spáchán právě v předmětném domě. O této skutečnosti přitom po celou dobu věděla. Paní Konopásková v nevědomosti o uvedené skutečnosti zaplatila přímo panu Novému část kupní ceny. Katastrální úřad však následně zamítl návrh na vklad jejího vlastnického práva k předmětu koupě, neboť soud mezitím panu Novému zakázal disponovat s nemovitými věcmi. V důsledku tohoto soudního rozhodnutí kupní smlouva zanikla pro nemožnost plnění.\n\nKteré z níže uvedených nároků může paní Konopásková teoreticky uplatnit s nadějí na úspěch?",
+   "moznosti": {
+    "a": "Pouze právo na vydání bezdůvodného obohacení vůči panu Novému",
+    "b": "Právo na vydání bezdůvodného obohacení vůči paní Hedvábné",
+    "c": "Pouze právo na náhradu škody vzniklé z ukončení jednání o smlouvě bez spravedlivého důvodu vůči panu Novému",
+    "d": "Právo na vydání bezdůvodného obohacení vůči panu Novému a zároveň právo na náhradu škody způsobené neúplnou nebo nesprávnou informací vůči paní Hedvábné"
+   },
+   "spravne": "d",
+   "vysvetleni": "– právo na vydání bezdůvodného obohacení vůči panu Novému a zároveň právo na náhradu škody způsobené neúplnou nebo nesprávnou informací vůči paní Hedvábné. Právo na vydání bezdůvodného obohacení na základě § 2991 zde vyplývá ze skutečnosti, že po zániku kupní smlouvy zde nebyl právní důvod pro převod části kupní ceny na pana Nového, šlo tedy o plnění bez právního důvodu. Právo na náhradu škody vychází z § 2950, jehož hypotéza je v popisovaném případě naplněna, neboť paní Hedvábná způsobila paní Konopáskové škodu vědomým poskytnutím neúplné informace. V případě vědomého poskytnutí neúplné informace přitom není rozhodné, zda byla informace poskytnuta úplatně, či bezúplatně (srov. nález Ústavního soudu ČR ze dne 15. 3. 2022, sp. zn. III. ÚS 3528/20).\n\n*Právo na náhradu škody vzniklé z ukončení jednání o smlouvě bez spravedlivého důvodu je jednou ze skutkových podstat předsmluvní odpovědnosti konkrétně upravenou v § 1729; hypotéza tohoto ustanovení nicméně vyžaduje mj. ukončení jednání o smlouvě na základě vůle škůdce, což neodpovídá popisovanému případu.*"
+  },
+  {
+   "c": 3,
+   "typ": "abcd",
+   "text": "Pan Hugo na základě smlouvy uzavřené s vlastníkem pozemku panem Arcibaldem nabyl právo stavby k budově statku stojící na příslušném pozemku. Záhy ovšem z důvodu závažných problémů a vad spojených se stavbou od smlouvy o zřízení práva stavby platně odstoupil, přičemž následně došlo k výmazu práva stavby z katastru nemovitostí. Které vymezení právních následků tohoto odstoupení od smlouvy je nepřesnější?",
+   "moznosti": {
+    "a": "Stavba, jež byla součástí práva stavby, se ex lege stává součástí pozemku pod ní, přičemž nevzniká právo na náhradu za pozbytí práva stavby",
+    "b": "Stavba, jež byla součástí práva stavby, existuje jako samostatná věc nemovitá, přičemž panu Arcibaldovi vzniká právo na náhradu škody",
+    "c": "Stavba, jež byla součástí práva stavby, se na základě smlouvy stává součástí pozemku pod ní, přičemž pan Arcibald je ze zákona povinen dát panu Hugovi náhradu ve výši poloviny obvyklé ceny stavby",
+    "d": "Stavba, která byla na základě práva stavby samostatnou věcí ve vlastnictví pana Huga, se na základě smlouvy stává součástí pozemku pod ní, přičemž nevzniká právo na náhradu za pozbytí práva stavby"
+   },
+   "spravne": "a",
+   "vysvetleni": "– stavba se ex lege stává součástí pozemku pod ní, a to na základě § 1255 (srov. např. komentářovou literaturu k tomuto ustanovení). Náhrada přitom stavebníkovi náleží pouze v případě, že právo stavby zaniklo uplynutím doby. Zároveň je vhodnou formulací pro označení stavby v době trvání práva stavby jako součásti práva stavby, nikoli jako samostatné věci (srov. § 1242)."
+  },
+  {
+   "c": 4,
+   "typ": "abcd",
+   "text": "Který z následujících výroků o postavení státu v dědickém právu je zcela pravdivý?",
+   "moznosti": {
+    "a": "Stát nemůže být dědicem, stává se jím toliko silou fikce v případě odúmrti (caducum)",
+    "b": "Stát zásadně může být dědicem z testamentu, jakož i odkazovníkem",
+    "c": "Stát – vedle případné odúmrti – může být dědicem, ale jen dědicem smluvním",
+    "d": "Stát při odúmrti musí vždy uplatnit výhradu soupisu, jinak by odpovídal za dluhy zůstavitele bez omezení"
+   },
+   "spravne": "b",
+   "vysvetleni": "– stát zásadě může být závětním dědicem i odkazovníkem (srov. učebnici Dvořák, J., Švestka, J., Zuklínová, M. a kol. Občanské právo hmotné. Svazek 4. Díl čtvrtý: Dědické právo. Praha: Wolters Kluwer, 2019, s. 31)."
+  },
+  {
+   "c": 5,
+   "typ": "abcd",
+   "text": "Které z následujících manželství je zdánlivé?",
+   "moznosti": {
+    "a": "Armin si vzal Radku, avšak v mylném domnění, že vstupuje do manželství s její jednovaječnou sestrou",
+    "b": "Manželství uzavřené mezi Zoltánem a Amálií, přičemž Zoltán již dříve uzavřel manželství s jinou ženou a toto manželství stále trvá",
+    "c": "Manželství, které uzavřeli (ve zdraví a za bezpečných okolností) Jan a Tereza před orgánem oprávněné církve osm měsíců po vydání osvědčení matričního úřadu, že snoubenci splnili podmínky pro uzavření manželství",
+    "d": "Manželství uzavřené mezi Růženou a Stanislavem, kteří jsou polorodí sourozenci"
+   },
+   "spravne": "c",
+   "vysvetleni": "– na základě § 677 odst. 2 manželství nevznikne mj. tehdy, pokud kumulativně jde o církevní sňatek, nejde o případ přímého ohrožení života snoubence a uplynulo více než šest měsíců mezi vydáním osvědčení matričního úřadu, že snoubenci splnili všechny požadavky zákona pro uzavření manželství, a zdánlivým uzavřením sňatku. Manželství uzavřené v omylu o totožnosti snoubence je relativně neplatné (srov. § 684); manželství uzavřené osobu, která již setrvává v manželství, případně mezi sourozenci, je stiženo absolutní neplatností (srov. § 685)."
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "Který z níže uvedených dluhů není součástí společného jmění manželů Alžběty a Ferdinanda? Jde o společné jmění manželů v zákonném režimu. a) Dluh z několika neuhrazených dodávek vody do bytu, který pan Ferdinand nabyl děděním, přičemž tento dluh nepřesahuje měsíční nájemné, jež je ziskem z tohoto bytu b) Dluh spočívající v soudem uložené povinnosti Ferdinanda nahradit škodu, kterou v opilosti způsobil na sousedově zahradním traktoru c) Dluh spočívající v nákupu pračky na splátky, který provedla paní Alžběta bez vědomí pana Ferdinanda d) Dluh spočívající v dosud neuhrazené části kupní ceny za luxusní hodinky značky Rolex, s jejichž zakoupením paní Alžběta neochotně souhlasila",
+   "reseni": "*b) – dluh spočívající v soudem uložené povinnosti manžela nahradit škodu. Dluh z dodávek vody se vztahuje k výhradnímu majetku pana Ferdinanda (neboť byt byl nabyt děděním, srov. § 709 odst. 1 písm. b), avšak nepřesahuje zisk z tohoto majetku, proto je součástí SJM (srov. § 710 písm. a). Dluh spočívající v nákupu pračky na splátky, ačkoli byl převzat bez vědomí a tedy bez souhlasu druhého manžela, vznikl při obstarávání každodenních a běžných potřeb rodiny, tedy je součástí SJM (srov. § 710 písm. b). Stejně tak je součástí SJM dluh vzniklý z nákupu luxusních hodinek, neboť sice*\n\n*nevznikl v souvislosti s obstaráváním každodenních nebo běžných rodinných potřeb, avšak manžel jej převzal se souhlasem druhého z manželů (srov. § 710 písm. b). Do SJM tak nepatří pouze dluh spočívající v soudem uložené povinnosti pana Ferdinanda nahradit škodu, kterou způsobil sousedovi. Pojem „dluh převzatý za trvání manželství“ použitý v § 710 je obecně vykládán jako podmínka vzniku dluhu právním jednáním manželů či jednoho z nich; nepatří sem tak mj. dluhy uložené orgánem veřejné moci, např. povinnost k náhradě škody uložená soudem (srov. např. komentář nakladatelství Wolters Kluwer nebo C. H. Beck z roku 2024).*"
+  },
+  {
+   "c": 7,
+   "typ": "abcd",
+   "text": "K jaké definici (teorii) vlastnického práva se přiklání platný občanský zákoník a co to znamená? Vyberte nejvýstižnější výrok",
+   "moznosti": {
+    "a": "Syntetická definice, vlastnické právo bývá definováno široce jako nejobsáhlejší, přímé a výlučné panství nad věcí",
+    "b": "Analytická definice, vlastnické právo je definováno prostřednictvím jednotlivých (dílčích) oprávnění vlastníka (ius utendi, fruendi, abutendi, etc.)",
+    "c": "Teorie sociální funkce vlastnictví, vlastnické právo je abstraktním konstruktem, kdy platí, že „vlastnictví zavazuje“",
+    "d": "Smíšená synteticko-analytická teorie, kdy vlastnické právo je faktickým, nejobsáhlejším přímým a výlučným panstvím v opozici k držbě (ius possidendi)"
+   },
+   "spravne": "a",
+   "vysvetleni": "– platný občanský zákoník vychází ze syntetické definice vlastnického práva, jak je stručně vysvětlena v předmětné odpovědi (srov. učebnici Dvořák, J., Švestka, J. a kol. Občanské právo hmotné. Svazek 3. Díl třetí: Věcná práva. Praha: Wolters Kluwer, 2015, s. 30)."
+  },
+  {
+   "c": 8,
+   "typ": "abcd",
+   "text": "Pánové Profous a Lokaj působili jako správci rozsáhlého majetku velmi zámožné paní Malinové. Za účelem investice do umění se při nákupu cenného obrazu francouzského impresionisty nechali zastoupit obchodníkem s uměním panem Fejkovičem. Zjistili přitom, že pan Fejkovič vystudoval historii umění a prezentuje sám sebe jako prvotřídního experta na evropské výtvarné umění novověku. Pan Fejkovič v zastoupení paní Malinové obraz zakoupil. Později se však ukázalo, že obraz měl mnohem nižší cenu, než jakou pan Fejkovič odhadl. Zároveň vyšlo najevo, že o panu Fejkovičovi bylo v odborných kruzích široce známo, že jeho skutečné schopnosti jsou velmi chabé, ve skutečnosti ani nedosáhl tvrzené kvalifikace a znalci v oboru mu nedůvěřovali. To však pánové Profous a Lokaj původně vůbec nezjišťovali, ačkoli mohli reputaci pana Fejkoviče ověřit velmi snadno. Kdo bude odpovídat za škodu, která z jednání pana Fejkoviče případně vznikla paní Malinové?",
+   "moznosti": {
+    "a": "Pánové Profous, Lokaj a Fejkovič společně a nerozdílně",
+    "b": "Pánové Profous a Lokaj společně a nerozdílně",
+    "c": "Jen pan Fejkovič",
+    "d": "Nikdo"
+   },
+   "spravne": "a",
+   "vysvetleni": "– solidárně odpovídají Profous, Lokaj a Fejkovič. Pánové Profous a Lokaj se v rámci správy cizího majetku mohli dát zastoupit třetí osobou při jednotlivém právním jednání (srov. § 1401 odst. 1), jak tomu bylo v popsaném případě. Odpovídají přitom za dostatečné pokyny udělené tomuto substitučnímu zástupci, jako i za výběr jeho osoby (srov. § 1401 odst. 1; tzv. culpa in eligendo). Zejména v případě závažnějších právních jednání či právních jednání s předmětem vyšší hodnoty přitom pro řádný výběr nestačí pouze formální kvalifikace, avšak je potřeba ověřit také zkušenosti zástupce,\n\n*jeho skutečné dovednosti, reputaci apod.; správci jsou zkrátka povinni s péčí řádného hospodáře ověřit, že substitut skutečně má zvláštní vlastnosti a schopnosti, které požadované právní jednání vyžaduje. V daném případě pánové Profous a Lokaj nesplnili řádně povinnost výběru zástupce, čímž se dopustili excesu ve výběru substituta. Na základě § 1401 odst. 2 pak odpovídají se substitutem (panem Fejkovičem) společně a nerozdílně, a to ve spojení s § 1430, který zakládá solidární odpovědnost obou správců (Profouse a Lokaje) ze společné správy.*"
+  },
+  {
+   "c": 9,
+   "typ": "abcd",
+   "text": "Paní Marii utekl její oblíbený ochočený jezevec. Paní Marie z toho byla zarmoucena, avšak ani nedoufala, že by jezevce mohla nalézt, a proto jej nestíhala. Uprchlý čtvernožec měl na krku známku se jménem a adresou majitelky, kterou však při svém putování v lese ztratil. Trvalo celých deset měsíců, než jezevce na obecním pozemku našel pan Kadeřávek a vzal si jej k sobě domů. Kdo je v tomto okamžiku vlastníkem jezevce?",
+   "moznosti": {
+    "a": "Pan Kadeřávek na základě přivlastnění",
+    "b": "Paní Marie",
+    "c": "Jde o zvíře bez pána, může jej vydržet pan Kadeřávek",
+    "d": "Jde o zvíře bez pána, pan Kadeřávek je musí odevzdat obci, která jej následně může vydržet"
+   },
+   "spravne": "a",
+   "vysvetleni": "– vlastníkem jezevce se stal pan Kadeřávek. Na základě § 1047 odst. 1 se zkrocené zvíře, které vlastník nestíhá a které se ani samo k vlastníkovi v přiměřené době (platí, že jde o šest týdnů) nevrátí, ač mu v tom nikdo nebrání, stává zvířetem bez pána a smí si je přivlastnit na soukromém pozemku jeho vlastník, na veřejném statku pak kdokoli. Odstavec druhý téhož ustanovení stanoví, že zvíře se zvířetem bez pána nestává, pokud je označeno takovým způsobem, že lze jeho vlastníka zjistit; z hlediska účelu tohoto pravidla je však zřejmé, že zvíře musí být příslušným způsobem označeno při svém nálezu, resp. že při splnění ostatních podmínek se ztrátou tohoto označení stává zvířetem bez pána."
+  },
+  {
+   "c": 10,
+   "typ": "abcd",
+   "text": "Paní Nela měla tři zletilé syny: Adama, Patrika a Zbyška. Kromě jedné sestřenice neměla žádné další žijící příbuzné či osoby blízké. Za života pořídila jedinou závěť, kterou napsala i podepsala vlastní rukou, ovšem neopatřila datem. Jediným obsahem této závěti byl projev vůle paní Nely vydědit svého syna Zbyška, aniž by pro to byl uveden důvod. Které z následujících tvrzení je pravdivé?",
+   "moznosti": {
+    "a": "Zbyšek je vyděděn bez dalšího, Adam a Patrik každý získají každý 1/2 pozůstalosti",
+    "b": "Zbyšek za okolností uvedených v zadání nemůže být platně vyděděn, s Adamem a Patrikem si rozdělí pozůstalost po třetinách",
+    "c": "Zbyšek za okolností uvedených v zadání v žádném případě nemůže být platně vyděděn, má právo na hodnotu odpovídající 1/12 pozůstalosti, Adam a Patrik získají po 11/24 pozůstalosti",
+    "d": "Zbyšek má právo na povinný díl, avšak pokud jeho bratři prokáží, že zde existoval některý ze zákonných důvodů vydědění, nebude dědit vůbec"
+   },
+   "spravne": "d",
+   "vysvetleni": "– na základě § 1648 nevysloví-li zůstavitel důvod vydědění, má nepominutelný dědic právo na povinný díl, ledaže se proti němu prokáže zákonný důvod vydědění. V takovém případě by byl Zbyšek platně vyděděn. S ohledem na to, že v závěti kromě vydědění Zbyška nebyla ničeho uvedeno, dědili by Adam a Patrik jako zákonní dědici v první dědické třídě stejnými díly. Pro úplnost se dodává, že nedostatek datace závěti má za následek neplatnost jedině v případě, že by na určení doby pořízení závěti závisely její právní účinky (srov. § 1494 odst. 1), typicky v případě, kdy je pořízeno více závětí. V daném případě tak šlo o závěť platnou."
+  },
+  {
+   "c": 11,
+   "typ": "abcd",
+   "text": "Pan Klusal spěchal na důležitou obchodní schůzku, kde měl podepsat velmi výhodnou smlouvu. Bohužel však na schůzi včas nedorazil, neboť se svým vozem musel čekat dvě hodiny v koloně způsobené zaviněným nárazem vozu pana Břetislava do vozu paní Blažkové. Na voze ani na tělesné integritě pana Klusala naštěstí nedošlo k žádné újmě, sám nebyl účastníkem nehody, avšak v důsledku promeškání obchodní schůzky přišel o zisk ve výši 500 000 Kč, kterého by prokazatelně dosáhl, pokud by na schůzku dorazil včas. Má pan Klusal právo na náhradu této újmy vůči viníku nehody panu Břetislavovi?",
+   "moznosti": {
+    "a": "Ano, došlo k zásahu do absolutního (zde vlastnického) práva pana Klusala",
+    "b": "Nikoliv, pouze na vydání bezdůvodného obohacení",
+    "c": "Nikoliv, jelikož zásah do jiného než absolutního práva pana Klusala není kryt ochranným účelem příslušné normy",
+    "d": "Ano, postačí že prokáže kauzální nexus mezi protiprávním jednání Břetislava a svou újmou"
+   },
+   "spravne": "c",
+   "vysvetleni": "– panu Klusalovi nevznikl nárok na náhradu škody, neboť nebyla naplněna podmínka ochranného účelu normy. V daném případě pan Břetislav způsobil nehodu porušením své povinnosti uložené zákonem, v úvahu tak přichází odpovědnost za porušení zákonné povinnosti dle § 2910. Nedošlo ovšem k zásahu do žádného absolutního práva pana Klusala (např. do jeho vlastnického práva či práva na ochranu osobnosti). Naproti tomu mu vznikla újma, která bývá označována jako prostá ekonomická škoda. Podle druhé věty ust. § 2910 vznikne povinnost k náhradě škody i v případě zásahu do jiného než absolutního práva poškozeného jen v případě, že škůdce porušil zákonnou povinnost stanovenou právě na ochranu práva, do něhož bylo zasaženo (tedy porušené právo poškozeného, jako i způsob zásahu do něj, musí být kryto tzv. ochranným účelem normy). Jelikož účelem pravidel silničního provozu není zajistit, aby se každý účastník provozu dostal včas na místo určení, nelze naplnění ochranného účelu normy dovodit.\n\n*Všechny ostatní možnosti jsou nadto zjevně chybné: k zásahu do absolutního práva pana Klusala nedošlo, neboť ani nebyl účasten nehody; žádné bezdůvodné obohacení zde nevzniklo; a vedle skutečné škody samozřejmě může být nahrazen i ušlý zisk.*"
+  },
+  {
+   "c": 12,
+   "typ": "abcd",
+   "text": "V rámci testu předvídatelnosti je povinnost škůdce k náhradě újmy omezena pouze na takové újmy, které:",
+   "moznosti": {
+    "a": "jsou předvídatelné pro konkrétního škůdce v okamžiku škodní události",
+    "b": "jsou předvídatelné pro hypotetického optimálního pozorovatele k okamžiku škodní události",
+    "c": "jsou předvídatelné pro osobu průměrného rozumu v době posuzování vzniku odpovědnosti",
+    "d": "nejsou zcela nepředvídatelné pro žádnou rozumnou osobu"
+   },
+   "spravne": "b",
+   "vysvetleni": "– v rámci teorie adekvátnosti se za předvídatelné – a tedy odškodnitelné – považují takové újmy, které jsou předvídatelné pro hypotetického optimálního pozorovatele v okamžiku škodní události, resp. v okamžiku protiprávního jednání (srov. ustálenou judikaturu, např. nález Ústavního soudu sp. zn. I. ÚS 312/05 ze dne 1. 11. 2007 nebo rozsudek Nejvyššího soudu sp. zn. 23 Cdo 1788/2021 ze dne 27. 1. 2022)."
+  },
+  {
+   "c": 13,
+   "typ": "abcd",
+   "text": "O právnických osobách platí následující výrok:",
+   "moznosti": {
+    "a": "Právnické osoby veřejného práva nemohou být soukromoprávním subjektem",
+    "b": "Příkladem neziskové soukromoprávní korporace je spolek nebo společenství vlastníků spravující dům s jednotkami",
+    "c": "Okruh veřejnoprávních korporací je de lege lata uzavřený",
+    "d": "Povahu soukromoprávních korporací mají i útvary tzv. stavovské samosprávy (ČAK, ČLK a jiné)"
+   },
+   "spravne": "b",
+   "vysvetleni": "– příkladem neziskové soukromoprávní korporace je spolek nebo společenství vlastníků spravující dům s jednotkami (srov. učebnici Dvořák, J., Švestka, J., Zuklínová, M. a kol. Občanské právo hmotné. Svazek 1. Díl první: Obecná část. Praha: Wolters Kluwer, str. 273-274)."
+  },
+  {
+   "c": 14,
+   "typ": "abcd",
+   "text": "„Zapsaný spolek pro rozvoj výtvarníků na Malé Straně“, jenž se zaměřuje na podporu a propagaci výtvarného umění, organizuje výstavy a umělecké kurzy pro veřejnost a financuje umělecké projekty, vykazuje dlouhodobé ztráty. I přesto, že spolek má několik aktivních projektů, nepostačují jeho příjmy na pokrytí závazků ve výši 564 052,- Kč, které vznikly vůči externím subjektům poskytujícím služby v souvislosti s organizováním výstav a kulturních akcí. Spolek proto podal k Městskému soudu v Praze insolvenční návrh spojený s návrhem na povolení oddlužení. Insolvenční soud: (vyberte nejvhodnější odpověď)",
+   "moznosti": {
+    "a": "insolvenční řízení zastaví, z důvodu, že spolky nemají procesní subjektivitu",
+    "b": "návrh na povolení oddlužení odmítne, neboť oddlužení je určeno pro fyzické osoby – nepodnikatele",
+    "c": "může rozhodnout o úpadku spolku i o povolení oddlužení",
+    "d": "návrh na povolení oddlužení zamítne, protože spolky jsou podnikateli"
+   },
+   "spravne": "c",
+   "vysvetleni": "Zapsaný spolek je právnickou osobou – korporací, která je tvořena členy sdružujícími se na základě společného zájmu (§ 214 občanského zákoníku). Má právní subjektivitu, tj. může nabývat práv a povinností, uzavírat smlouvy, vlastnit majetek a vystupovat před soudy a jinými orgány; má procesní subjektivitu. Podle § 389 insolvenčního zákona dlužník může insolvenčnímu soudu navrhnout, aby jeho úpadek nebo jeho hrozící úpadek řešil oddlužením, jde-li o právnickou osobu, která podle zákona není považována za podnikatele a současně nemá dluhy z podnikání. Z výše uvedeného plyne, že insolvenční soud může rozhodnout o úpadku spolku i o povolení oddlužení Spolku pro rozvoj výtvarníků na Malé Straně, který je právnickou osobou a současně nemá dluhy z podnikání."
+  },
+  {
+   "c": 15,
+   "typ": "abcd",
+   "text": "K Okresnímu soudu v Trutnově byla dne 28. 2. 2025 podána žaloba Jana Starého vůči jeho dlužníkovi Petrovi Poláčkovi. Důvodem podání žaloby byla nezaplacená zápůjčka ve výši 230 000,- Kč, kterou měl dlužník vrátit Janu Starému do konce srpna 2024. V rámci přípravy jednání soud zjistil, že za dluh odpovídá společnost Finanční klika, s.r.o., která dluh za dlužníka v září 2024 převzala (podmínky pro převzetí dluhu byly dle § 1888 odst. 1 občanského zákoníku splněny). Tato společnost však ještě před podáním žaloby byla dne 13.\n\n**2. 2025 vymazána z obchodního rejstříku na základě zrušení konkursu po splnění rozvrhového usnesení; insolvenční řízení vůči ní bylo vedeno Městským soudem v Praze pod sp. zn. MSPH 39 INS 12602/2024. Okresní soud proto: (vyberte nejvhodnější odpověď)**",
+   "moznosti": {
+    "a": "žalobu odmítne dle § 43 odst. 2 občanského soudního řádu pro neodstranitelný nedostatek procesní podmínky",
+    "b": "po projednání věci žalobu zamítne, neučiní-li žalobce žádný další procesní úkon",
+    "c": "řízení bez dalšího zastaví, neboť nelze pro nedostatek věcné legitimace žalovaného v řízení pokračovat",
+    "d": "může vyzvat žalobce, aby v souladu s § 43 občanského soudního řádu upřesnil žalovaného, vůči kterému má žaloba správně směřovat"
+   },
+   "spravne": "b",
+   "vysvetleni": "Je-li v řízení zjištěno, že právo, jehož přiznání se žalobce domáhá, mu vůči žalovanému nesvědčí (a to ani ve spojení s jinou osobou), žalobu zamítne. Důvodem je nedostatek pasivní věcné legitimace. Žalobce by mohl žalobu vzít zpět (§ 96 odst. 1 občanského soudního řádku); přistoupení dalšího účastníka do řízení (§ 96 odst. 1 občanského soudního řádku), ani záměna účastníků (§ 92 odst. 2 občanského soudního řádku) zde nejsou možné."
+  },
+  {
+   "c": 16,
+   "typ": "abcd",
+   "text": "Věcně a místně příslušný soud vyhověl žalobě na vyklizení bytu. Povinnost zajistit náhradní bydlení nebyla žalobci uložena. Rozsudek byl žalobci doručen 25. 4. 2025 a žalovanému 29.\n\n**4. 2025. Žádný z účastníků řízení proti němu nepodal odvolání. Kdy rozsudek nabyde právní moci? A kdy vykonatelnosti? (vyberte nejvhodnější odpověď)**",
+   "moznosti": {
+    "a": "právní moci nabyde dne 29. 4., vykonatelnosti dne 2. 5. 2025",
+    "b": "právní moci nabyde dne 30. 4., vykonatelnosti dne 14. 5. 2025",
+    "c": "právní moci nabyde dne 15. 5., vykonatelnosti dne 19. 5. 2025",
+    "d": "právní moci nabyde dne 15. 5., vykonatelnosti dne 31. 5. 2025"
+   },
+   "spravne": "d",
+   "vysvetleni": "Marným uplynutím odvolací lhůty všem účastníkům řízení je doručený rozsudek v právní moci (§ 159 občanského soudního řádu). Lhůta 15 dnů započala běžet den po doručení rozsudku žalovanému, tj. 30. 4. 2025 (§ 57 občanského soudního řádu), a skončila 14. 5. 2025; následujícího dne, tj. dne 15. 5. 2025 nabyl rozsudek právní moci. Ve smyslu § 160 odst. 1 občanského soudního řádu platí, že jde-li o vyklizení bytu, je třeba ji splnit do patnácti dnů od právní moci rozsudku. Jestliže rozsudek nabyl právní moci dne 15. 5. 2025, pak vykonatelnost nastala dne 31. 5. 2025."
+  },
+  {
+   "c": 17,
+   "typ": "abcd",
+   "text": "V projednávané věci o zaplacení ceny díla před Obvodním soudem pro Prahu 5 neproběhlo přípravné jednání. Na prvním jednání soudu požádal právní zástupce žalovaného o lhůtu k doplnění tvrzení o skutečnostech významných pro věc a k podání návrhů na provedení důkazů. Obvodní soud pro Prahu 5 tuto lhůtu: (vyberte nejvhodnější odpověď)",
+   "moznosti": {
+    "a": "může poskytnout, a to v délce, kterou stanoví s ohledem na okolnosti projednávané věci",
+    "b": "může poskytnout, ne však delší než 1 měsíc (obdoba situace, na niž pamatuje § 114c odst. 4 občanského soudního řádu)",
+    "c": "může poskytnout v délce, která nesmí být kratší než 30 dnů od konání jednání",
+    "d": "nesmí poskytnout"
+   },
+   "spravne": "a",
+   "vysvetleni": "Pokud nebyla provedena příprava jednání podle § 114c, mohou účastníci uvést rozhodné skutečnosti o věci samé a označit důkazy k jejich prokázání jen do skončení prvního jednání, popřípadě do uplynutí lhůty, která byla účastníkům poskytnuta k doplnění tvrzení o skutečnostech\n\n*významných pro věc, k podání návrhů na provedení důkazů nebo ke splnění dalších procesních povinností (§ 118b odst. 1 občanského soudního řádu). Jde o lhůtu soudcovskou, kterou soud stanoví s ohledem na okolnosti projednávané věci.*"
+  },
+  {
+   "c": 18,
+   "typ": "abcd",
+   "text": "Která z následujících odpovědí týkající se právní moci je nesprávná (vyberte nejvhodnější odpověď):",
+   "moznosti": {
+    "a": "Objektivní meze pozitivní stránky materiální právní moci jsou dány předmětem řízení.",
+    "b": "Negativní stránku materiální právní moci meritorních rozhodnutí lze v zásadě ztotožnit s překážkou rei iudicatae.",
+    "c": "Zásadně platí, že pravomocné rozhodnutí je závazné erga omnes.",
+    "d": "Jestliže nelze podat proti doručenému rozsudku odvolání, jde o rozhodnutí formálně pravomocné."
+   },
+   "spravne": "c",
+   "vysvetleni": "– zásadně neplatí, že pravomocné rozsudky jsou závazné erga omnes, naopak, jako zásada platí, že jsou tyto rozsudky závazné inter partes (mezi stranami) (srov. § 159a odst. 1 o.s.ř.), jako výjimka z tohoto pravidla jsou rozhodnutí závazná erga omnes (rozhodnutí ve statusových věcech\n\n*– srov. § 27 z.ř.s.).*\n\n*Odpovědi a), b) a d) jsou správné (a tak neměly být zvoleny), a to z následujících důvodů. Objektivní meze pozitivní stránky materiální právní moci vyjadřují, do jakých mezí – objektu čili předmětu řízení – je dána závaznost rozhodnutí, tento předmět řízení je vymezen petitem žaloby a eventuálně dalšími dispozičními procesními úkony účastníků v řízení a má svůj obraz ve výroku rozhodnutí, který musí vyčerpat celý předmět řízení. Negativní stránka materiální právní moci tak spočívá v nezměnitelnosti rozhodnutí, a překážka rei iudicatae pak vyjadřuje, že takové rozhodnutí již není možné změnit ani v novém řízení, v němž právě pro nesplnění procesní podmínky - absence překážky rei iudicatae - bude řízení zastaveno. Konečně jestliže ztotožňujeme konečnost rozhodnutí s formální právní mocí, pak doručené rozhodnutí, proti kterému nelze podat odvolání, je konečné a formálně pravomocné (v tom smyslu, že jej nelze napadnout řádnými opravnými prostředky).*",
+   "trenink": false
+  },
+  {
+   "c": 19,
+   "typ": "abcd",
+   "text": "Žalobou na obnovu řízení se žalobce domáhá toho, aby bylo obnoveno řízení o zaplacení 9.000 Kč, v němž bylo Okresním soudem v Mělníku rozhodnuto tak, že se žaloba zamítá. Žalobce má listinu, z které vyplývá, že žalovaný dluh vůči žalobci uznal, a označí ji za důkaz poprvé až v žalobě na obnovu řízení (tuto listinu měl žalobce již v době podání žaloby o zaplacení 9 000 Kč, ale považoval za vhodnější si tuto listinu ponechat k návrhu na důkaz až na přezkumná řízení). Rozsudek Okresního soudu v Mělníku, kterým byla žaloba o zaplacení 9 000 Kč zamítnuta, byl doručen všem účastníkům 3. 1. 2025. Která z následujících odpovědí je nesprávná (vyberte nejvhodnější odpověď):",
+   "moznosti": {
+    "a": "Okresní soud v Mělníku bude rozhodovat o povolení obnovy (zamítne-li žalobu nebo zda povolí obnovu) rozsudkem.",
+    "b": "Žaloba na obnovu řízení musí mj. obsahovat dvojčlenný petit.",
+    "c": "Žalobě na obnovu řízení nebude vyhověno, jestliže předmětnou listinu mohl žalobce použít v původním řízení.",
+    "d": "Žalobce podal žalobu na obnovu řízení dne 5. 3. 2025, žalobce tak podal žalobu včas (splnil lhůtu k jejímu podání)."
+   },
+   "spravne": "a",
+   "vysvetleni": "– o povolení obnovy (zdali zamítne žalobu nebo povolí obnovu) soud nerozhoduje rozsudkem, ale rozhoduje usnesením (viz § 235e odst. 1 o.s.ř.).\n\n*Odpovědi b), c) a d) jsou správné (a tak neměly být zvoleny), a to z následujících důvodů. Žaloba na obnovu řízení musí obsahovat to, čeho se žalobce domáhá (viz § 232 odst. 1 o.s.ř.), čili vlastní návrh na povolení obnovy (řízení se obnovuje) a dále pak i návrh na rozhodnutí v meritu (zaplacení 9 000 Kč) (tzn. že petit má dvě části - dvojčlenný petit).*\n\n*Žaloba na obnovu může být úspěšná jenom tehdy, když jde o důkaz, který bez své viny nemohl žalobce použít v původním řízení či jde o důkaz, který nebylo možné provést v původním řízení (viz § 228 o.s.ř.); pokud důkazem disponoval žalobce již v původním řízení a důvodem nepoužití důkazu bylo to, že považoval za vhodnější si tento důkaz ponechat k návrhu až na přezkumná řízení, nejsou splněny podmínky pro povolení obnovy. K podání žaloby na obnovu řízení je určena subjektivní lhůta v délce 3 měsíců, která však neskončí před uplynutím 3 měsíců od právní moci napadeného rozhodnutí (viz § 233 odst. 1 o.s.ř.); v daném případě byla žaloba podána v uvedené lhůtě 3 měsíců od právní moci (rozsudek Okresního soudu v Mělníku nabyl právní moci dne 3. 1. 2025), a tak žaloba podaná dne 5. 3. 2025 byla podána před koncem uvedené (minimální) lhůty, jejímž posledním dnem byl den 3. 4. 2025*.",
+   "trenink": false
+  },
+  {
+   "c": 20,
+   "typ": "abcd",
+   "text": "Soudní exekutor vydal exekuční příkaz a stanovil v něm, že exekuce bude provedena prodejem nemovité věci, a to jednotky, ve které má povinný místo trvalého pobytu. Výsledná cena jednotky uvedená v dražební vyhlášce byla 6 000 000 Kč (jde o první dražební jednání). Která z následujících odpovědí je správná (vyberte nejvhodnější odpověď):",
+   "moznosti": {
+    "a": "Soudní exekutor zastavil tuto exekuci prodejem předmětné nemovité věci, protože výše pohledávek oprávněného, těch, kdo do řízení přistoupili jako další oprávnění, a přihlášených věřitelů povinného k okamžiku zahájení dražebního jednání byla 120 000 Kč bez příslušenství, když nešlo ani o pohledávku výživného, ani pohledávku za náhradní výživné podle jiného zákona, ani o pohledávku náhrady újmy způsobené poškozenému ublížením na zdraví či trestným činem, ani to neodporovalo dobrým mravům.",
+    "b": "Soudní exekutor uvedl v exekučním příkazu v poučení o opravných prostředcích, že proti exekučnímu příkazu je přípustné odvolání.",
+    "c": "Nejnižší podání bylo v dražební vyhlášce stanoveno ve výši 5 000 000 Kč.",
+    "d": "Jistota byla stanovena v dražební vyhlášce ve výši 800 000 Kč."
+   },
+   "spravne": "d",
+   "vysvetleni": "– jistotu lze stanovit – s přihlédnutím k okolnostem případu - do výše nepřevyšující tři čtvrtiny nejnižšího podání, které muselo činit 4 000 000 Kč (jako dvě třetiny výsledné ceny v případě prvního dražebního jednání, když výsledná cena byla 6 000 000 Kč), čili jistota mohla dosahovat obecně až 3 000 000 Kč (viz § 336e odst. 2 o.s.ř. ve spojení s § 52 odst. 1 e.ř.).\n\n*Odpovědi a), b) a c) jsou chybné, a to z následujících důvodů. Limit pro zastavení exekuce prodejem nemovité věci, v níž má povinný místo trvalého pobytu, je dán nejvýše částkou 100 000 Kč (součet výše částek pohledávek oprávněného, těch, kdo do řízení přistoupili jako další oprávnění, a přihlášených věřitelů povinného k okamžiku zahájení dražebního jednání – a neplatilo by to pro pohledávku výživného, pohledávku za náhradní výživné podle jiného zákona nebo pohledávku náhrady újmy způsobené poškozenému ublížením na zdraví či trestným činem nebo pokud by to odporovalo dobrým mravům) – viz § 336i odst. 2 o.s.ř. ve spojení s § 52 odst. 1 e.ř.*\n\n*Proti exekučnímu příkazu není přípustný opravný prostředek, čili ani odvolání (viz § 47 odst. 5 e.ř.). Nejnižší podání bylo stanoveno chybně, mělo být 4 000 000 Kč (jako dvě třetiny výsledné ceny, která byla 6 000 000 Kč) – viz § 336e odst. 1 o.s.ř. ve spojení s § 52 odst. 1 e.ř.*",
+   "trenink": false
+  }
+ ]
+}

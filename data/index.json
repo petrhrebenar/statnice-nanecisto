@@ -1,5 +1,37 @@
 {
  "terminy": {
+  "obcan": [
+   {
+    "datum": "2025-05-16",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-02-07",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-01-10",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-11-22-b",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-02-09",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   }
+  ],
   "obchod": [
    {
     "datum": "2026-04-10",

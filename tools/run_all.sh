@@ -13,3 +13,4 @@ done
 for k in trest/2024-03-cvicna trest/2024-05-10 trest/2025-05-02 trest/2025-05-30 trest/2025-09-12 trest/2026-03-cvicna; do
   [ -f data/$k.json ] && mv data/$k.json tools/pending/${k/\//_}.json
 done
+python3 tools/clean.py
