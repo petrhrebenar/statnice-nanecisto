@@ -1,0 +1,71 @@
+{
+ "obor": "ustavko",
+ "datum": "2023-05-05",
+ "typ": "KLP",
+ "nazev": "nález I. ÚS 2617/15",
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Rozbor rozhodnutí Ústavního soudu **nález I. ÚS 2617/15**. Text rozhodnutí není součástí zadání, najdete jej v databázi [NALUS](https://nalus.usoud.cz).",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "open",
+   "text": "V jakém druhu řízení před Ústavním soudem bylo dané rozhodnutí vydáno? Uveďte s odkazem na příslušná ustanovení ústavního pořádku. (1 bod)",
+   "reseni": "*Jednalo se o řízení o ústavní stížnosti proti pravomocnému rozhodnutí a jinému zásahu orgánů veřejné moci do ústavně zaručených základních práv a svobod podle čl. 87 odst. 1 písm. d) Ústavy.*"
+  },
+  {
+   "c": 2,
+   "typ": "open",
+   "text": "V jakém procesním postavení vystupoval v řízení Nejvyšší správní soud? Uveďte s odkazem na konkrétní ustanovení zákona o Ústavním soudu. (1 bod)",
+   "reseni": "*Nejvyšší správní soud byl účastníkem řízení, jakožto orgán veřejné moci, proti jehož zásahu ústavní stížnost směřovala. (§ 76 odst. 1 ZÚS)*"
+  },
+  {
+   "c": 3,
+   "typ": "open",
+   "text": "Kdo byl vedlejším účastníkem řízení před Ústavním soudem a z jakého procesního důvodu? Uveďte s odkazem na konkrétní ustanovení zákona o Ústavním soudu. Má vedlejší účastník právo nahlížet do spisu v řízení před Ústavním soudem, činit si z něho výpisy a navrhovat důkazy? Uveďte s odkazem na konkrétní ustanovení zákona o Ústavním soudu. (2 body)",
+   "reseni": "*Předseda Městského soudu v Praze, který podal návrh na zahájení kárného řízení proti stěžovateli (§ 76 odst. 2 ZÚS). Uvedená práva vedlejší účastník má (§ 32 ZÚS).*"
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "Uveďte alespoň tři námitky, v nichž navrhovatel spatřoval porušení práva na spravedlivý proces (3 body).",
+   "reseni": "*Jednoinstančnost kárného řízení (body 29-38) Nedostatečné poučení stěžovatele o jeho právech (bod 42) Nedostatečné poučení svědka vyslechnutého v kárném řízení (bod 42) Uznání vinným v kárném řízení za jiný skutek, než jaký je uveden v návrhu na zahájení kárného řízení (bod 46) Nepřezkoumatelnost rozhodnutí kárného soudu (bod 47)*"
+  },
+  {
+   "c": 5,
+   "typ": "open",
+   "text": "Stručně uveďte, v čem navrhovatel spatřoval porušení své svobody projevu. (1 bod)",
+   "reseni": "*V tom, že byl kárným soudem shledán vinným kárným proviněním spočívajícím v zaviněném porušení povinností soudce v souvislosti s jeho výroky v rámci volební kampaně před obecními volbami v Mnichovicích, což stěžovatel považoval za nepřípustný zásah do své svobody projevu.*"
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "Jak chápe Ústavní soud tzv. povinnost loajality na straně jedné a tzv. povinnost zdrženlivosti na straně druhé? (2 body)",
+   "reseni": "*Povinnost loajality se týká vztahu soudců (státních zaměstnanců) vůči základním hodnotám demokratického právního státu a ochrany lidských práv (bod 67, 69). Povinnost zdrženlivosti soudce se týká jeho projevů, resp. vykonávání jeho politických práv obecně, ve vztahu k politické soutěži. Soudce se zejména musí zdržet veřejného hodnocení kandidátů, volebních stran, tvorby koalic atd., aby nebyla ohrožena důvěra v jeho nezávislé a nestranné rozhodování.*"
+  },
+  {
+   "c": 7,
+   "typ": "open",
+   "text": "Jak se Ústavní soud argumentačně vypořádal s okolností, že čl. 17 Listiny mezi možné důvody omezení svobody projevu neuvádí ochranu nezávislosti a nestrannosti soudců a soudní moci? Uveďte s odkazem na konkrétní ustanovení ústavního pořádku, tak jak jej sám chápe, která Ústavní soud použil ve své argumentaci. (3 body)",
+   "reseni": "*Ústavní soud se jednak opřel o čl. 10 odst. 2 EÚLP (svoboda projevu obnáší i povinnosti a odpovědnost) a jej aplikující judikaturu ESLP, a dále o (nikoli zcela nekontroverzní) tezi, že základní práva lze omezit nikoli jen z důvodů vyčtených v příslušném ustanovení upravujícím základní právo, ale i v zájmu jiných ústavně aprobovaných hodnot, mezi něž patří i nezávislost a nestrannost soudní moci (čl. 1 odst. 1 Ú, čl. 81 a 82 odst. 1 Ú, čl. 36 odst. 1 L, čl. 6 odst. 1 EÚLP).*"
+  },
+  {
+   "c": 8,
+   "typ": "open",
+   "text": "Jaká kritéria týkající se projevů Ústavní soud obecně zkoumá při posuzování toho, zda se soudce svými projevy dopustil porušení povinnosti zdrženlivosti? (3 body)",
+   "reseni": "*Postavení soudce, místo a způsob projevu, obsah výroků, celkový kontext. (Lze rozšířit o úvahy o rozlišování mezi skutkovými tvrzeními, hodnotovými soudy, hybridními výroky, soukromým a veřejným projevem.) (body 79-91).*"
+  },
+  {
+   "c": 9,
+   "typ": "open",
+   "text": "Uveďte, zda Ústavní soud rozhodl ve věci samé. Odpovězte s odkazem na konkrétní ustanovení zákona o Ústavním soudu. (1 bod)",
+   "reseni": "*Ano, rozhodl ve věci samé (zamítavým) nálezem, § 54 odst. 1 (s § 82 odst. 1) ZÚS.*"
+  },
+  {
+   "c": 10,
+   "typ": "open",
+   "text": "Uvažte situaci, v níž by navrhovatel po doručení rozhodnutí Ústavního soudu podal, při splnění všech procesních podmínek, stížnost k Evropskému soudu pro lidská práva a tento soud by konstatoval porušení jeho základních práv garantovaných Evropskou úmluvou o lidských právech. Vysvětlete, jaké by takový rozsudek Evropského soudu pro lidská práva měl vnitrostátní důsledky, a uveďte, zda (a pokud ano, jakým způsobem) by jej navrhovatel mohl využít k účinnému zpochybnění nálezu Ústavního soudu. Odpovězte s odkazem na konkrétní ustanovení zákona o Ústavním soudu. (3 body)",
+   "reseni": "*ESLP je mezinárodním soudem, jehož rozhodnutí jsou pro ČR závazná podle mezinárodní smlouvy, která je součástí právního řádu (§ 117 ZÚS). Podle § 119 ZÚS by proto v uvedeném případě bylo přípustná obnova řízení před Ústavním soudem, v rámci níž by soud svůj původní nález zrušil a o původní ústavní stížnosti rozhodl znovu, vycházeje přitom z právního názoru*\n\n*ESLP (srov. § 119b odst. 1 až 3 ZÚS). Navrhovatel je k podání návrhu na obnovu řízení aktivně legitimován podle § 119 odst. 2 ZÚS.*"
+  }
+ ]
+}

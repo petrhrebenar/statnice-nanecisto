@@ -21,7 +21,10 @@ def span_md(span):
     core = t.strip()
     f = span["flags"]
     font = span["font"].lower()
-    b = bool(f & BOLD) or "bold" in font
+    c = span.get("color", 0)
+    r, g, bl = c >> 16 & 255, c >> 8 & 255, c & 255
+    colored = r > 150 and g < 100 and bl < 100  # červené zvýraznění (správné odpovědi)
+    b = bool(f & BOLD) or "bold" in font or colored
     i = bool(f & ITALIC) or "italic" in font or "oblique" in font
     if b and i:
         core = f"***{core}***"

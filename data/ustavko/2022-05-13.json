@@ -1,0 +1,71 @@
+{
+ "obor": "ustavko",
+ "datum": "2022-05-13",
+ "typ": "KLP",
+ "nazev": "Pl. ÚS 7/15",
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Rozbor rozhodnutí Ústavního soudu **Pl. ÚS 7/15**. Text rozhodnutí není součástí zadání, najdete jej v databázi [NALUS](https://nalus.usoud.cz).",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "open",
+   "text": "Uveďte, kdo byl vedle navrhovatele účastníkem tohoto řízení. Uveďte ustanovení zákona, ze kterého toto účastenství vyplývá.  (1 bod)",
+   "reseni": "*V tomto případě byly účastníky řízení Poslanecká sněmovna a Senát. Podle ustanovení § 69 odst. 1 zákona o Ústavním soudu je účastníkem řízení také ten, kdo zákon nebo jiný právní předpis, jehož zrušení je navrhováno, vydal. V případě zákonů pak Ústavní soud jedná s oběma komorami Parlamentu samostatně.*"
+  },
+  {
+   "c": 2,
+   "typ": "open",
+   "text": "Uveďte, kdo mohl být podle zákona vedlejším účastníkem tohoto řízení, ale nestal se jím. Uveďte, proč se jím nestal. Uveďte příslušné ustanovení. (1 bod)",
+   "reseni": "*Jednalo se o řízení o zrušení zákonů nebo jejich jednotlivých ustanovení dle čl. 87 odst. 1 písm.*\n\n*a) Ústavy a § 64 (zejm. odst. 1) zákona o Ústavním soudu. Podle § 69 odst. 2 zákona o Ústavním soudu může vláda Ústavnímu soudu do 30 dnů od doručení návrhu Ústavnímu soudu sdělit, že vstupuje do řízení. Neučiní-li tak, nestává se vedlejším účastníkem řízení.*"
+  },
+  {
+   "c": 3,
+   "typ": "open",
+   "text": "Uveďte, zda mají vedlejší účastníci řízení před Ústavním soudem stejná nebo odlišná práva ve srovnání s ostatními účastníky řízení. Uveďte ustanovení zákona. (1 bod)",
+   "reseni": "*Jak plyne z ustanovení § 28 odst. 2 zákona o Ústavním soudu, vedlejší účastníci mají stejná práva jako ostatní účastníci řízení.*"
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "Uveďte v čem spočívala podstata věcné regulace v napadeném ustanovení. Uveďte, zda se napadené ustanovení poskytovalo prostor k posouzení individuálních poměrů konkrétních jednotlivců, resp. okolností konkrétního případu, nebo se uplatňovalo paušálně. (2 body)",
+   "reseni": "*Napadené ustanovení zakazovalo, aby se osvojitelem stala osoba, která je v trvajícím registrovaném partnerství. Tento zákaz, respektive zákonnou překážku, stanovil zákon paušálně.*"
+  },
+  {
+   "c": 5,
+   "typ": "open",
+   "text": "V čem spatřoval navrhovatel protiústavnost tohoto ustanovení? Co bylo podle navrhovatele kritériem pro ústavně nepřípustný regulační dopad? O jaké prameny ústavního pořádku opíral navrhovatel svůj závěr? Uveďte konkrétní ustanovení těchto pramenů. (3 body)",
+   "reseni": "*Podle navrhovatele napadené ustanovení představuje nepřípustnost diskriminaci, která je zakázána čl. 1 Listiny základních práv a svobod a čl. 14 Úmluvy o ochraně lidských práv a základních svobod. Rozlišovacím kritériem není samotná sexuální orientace, nýbrž okolnost, zda žadatel žije či nežije v registrovaném partnerství. I tak se ale může jednat o přinejmenším nepřímou diskriminaci na základě sexuální orientace, kterou výslovně zakazuje čl. 21 Listiny*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12\n\n*základních práv Evropské unie. Zákon přitom nedává prostor ke zkoumání individuálních poměrů žadatele, jde tedy o paušální zákaz, který není nijak odůvodněn.*"
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "Uveďte, co je to doktrína zdrženlivosti Ústavního soudu. Uveďte, zda s tímto pojmem pracuje samotný nález, popřípadě odlišná stanoviska k nálezu. Pokud ano, tak jak hodnotí otázky řešené v nálezu prizmatem této doktríny? (3 body)",
+   "reseni": "*Doktrína zdrženlivosti rozhodování Ústavního soudu vychází z myšlenky, že Ústavní soud by se neměl zbytečně vyjadřovat k otázkám, jež mají povahu politických nebo společenských otázek. Samotný nález s tímto pojmem nijak nepracuje a nevymezuje se vůči němu. Odlišné stanovisko prof. Sládečka se na tuto doktrínu odkazuje, s tím, že by měla být a nebyla dodržena. Naopak konkurenční stanovisko dr. Davida vyčítá soudu přílišnou zdrženlivost.*"
+  },
+  {
+   "c": 7,
+   "typ": "open",
+   "text": "Ústavní soud někdy v rozhodovací činnosti používá test proporcionality. Popište obsah jeho tří kroků. Uveďte, zda v tomto případě byl výslovně použit nebo nikoliv. (2 body)",
+   "reseni": "*Ústavní soud standardně v případě přezkumu ústavnosti zásahu do základních práv využívá test proporcionality, skládající se ze tří kroků. V prvním jeho kroku (otázka vhodnosti) si Ústavní soud klade otázku, zdali přezkoumávaný zásah do základních práv sleduje (tj. je schopen dosáhnout) legitimní cíl. V kroku druhém (otázka potřebnosti) pak Ústavní soud zkoumá, zdali je prostředek zvolený k dosažení onoho legitimního cíle ze všech možných alternativních (avšak stejně efektivních) prostředků tím nejšetrnějším možným (tj. tím, který do dotčených základních práv zasáhne nejméně). Konečně ve třetím kroku (proporcionalita v užším smyslu) dochází k vážení kolidujících hodnot, přičemž újma na základních právech nesmí nepřiměřeně přesahovat pozitiva, která vyplývají z dosažení sledovaného cíle.*\n\n*V tomto nálezu nebyl výslovně použit.*"
+  },
+  {
+   "c": 8,
+   "typ": "open",
+   "text": "Ústavní soud v odůvodnění nálezu sice nepopřel argumentaci navrhovatele, ale své závěry postavil i na argumentech, které navrhovatel neuváděl. V jednom případě se jednalo o funkční princip, který by mělo právo ctít, a ve druhém případě se jednalo o ochranu základního lidského práva (nebo i více práv). Uveďte princip a práva, jejichž ochranou se Ústavní soud zaštítil při vyhovění návrhu. (2 body).",
+   "reseni": "*Ústavní soud akcentoval, že napadená právní úprava je v mnohém nelogická a příčí se některým jiným pravidlům téhož zákona nebo související právní úpravy nebo jejich systematické struktuře. Dále pak Ústavní soud akcentoval ochranu lidské důstojnosti a v závěru i práva na ochranu soukromí, které jsou zaručeny čl. 10 odst. 1, 2 Listiny a v čl. 8 odst. 1 Úmluvy.*"
+  },
+  {
+   "c": 9,
+   "typ": "open",
+   "text": "Uveďte kolik soudců musí hlasovat pro návrh, aby byl zrušen zákon. Vstupuje do určení počtu soudců, kteří musí hlasovat pro návrh, počet přítomných soudců? Uveďte související ustanovení zákona. Uveďte, zda lze z textu, který máte k dispozici, odvodit kolik soudců pro návrh hlasovalo. (3 body)",
+   "reseni": "Maximální počet bodů: 20 Minimum bodů pro úspěch: 12\n\n*Pro vyhovění návrhu musí hlasovat devět přítomných soudců, což plyne z ustanovení § 13 zákona o Ústavním soudu. Počet přítomných soudců do určení této většiny nevstupuje; ustanovení § 13 zákona o Ústavním soudu neváže většinu devíti soudců na žádnou podmínku. Soudce Sládeček ve svém disentu uvedl doslova „Patnáct (v daném případě 13) soudců Ústavního soudu by si podle mého mínění nemělo osobovat postavení jakéhosi sboru nebo rady (nezávislých) moudrých či spravedlivých, neřku-li mudrců, ani – jak je Ústavnímu soudu někdy vyčítáno – hrát roli třetí komory parlamentu“. Současně platí, že z návětí nálezu lze zjistit, že rozhodování se účastnilo čtrnáct soudců; soudce Sládeček tedy číslovkou třináct měl nepochybně na mysli počet soudců, kteří hlasovali pro nález, a nikoliv počet soudců, kteří rozhodovali ve věci.*\n\n*Na první pohled by bylo možné poměr hlasů odvodit i ze skutečnosti, že k nálezu bylo připojeno pouze jedno nesouhlasné stanovisko a hlasování se účastnilo čtrnáct soudců. Jakkoliv tento způsob nemusí být přesný, protože soudci hlasující proti nálezu nemusí nutně disentovat, tak v tomto případě by výsledek této úvahy odpovídal skutečnosti.*"
+  },
+  {
+   "c": 10,
+   "typ": "open",
+   "text": "Navrhovatel podle rekapitulace jeho argumentace v nálezu použil odkaz na jedno ustanovení Listiny, z něhož lze odvodit zákaz diskriminace nebo požadavek rovnosti. Ústavní soud se v rekapitulaci nosných důvodů nálezu na jeho samém závěru odkázal na dvě taková ustanovení Listiny. Vysvětlete vzájemný vztah mezi těmito ustanoveními. (2 body).",
+   "reseni": "*Navrhovatel argumentoval pouze čl. 1 Listiny, kdežto Ústavní soud k němu přidal ještě čl. 3 odst.1 Listiny. Čl. 1 Listiny představuje obecné zakotvení principu rovnosti, které se uplatňuje ve vztahu k celému právnímu řádu (jde o tzv. neakcesorickou rovnost). Vyplývá z něj požadavek, aby jakékoliv rozlišování v právním řádu bylo rozumně odůvodněné, jinak jde o ústavně nepřípustnou libovůli. Čl. 3 odst. 1 Listiny se naproti tomu týká rozlišování při uplatňování základních práv a svobod (akcesorická rovnost), a to na základě podezřelých kritérií, jejichž demonstrativní výčet obsahuje. Odlišné zacházení je v těchto případech přípustné pouze v případě, že obstojí v testu přiměřenosti.*"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "obor": "ustavko",
+ "datum": "vzor-2",
+ "typ": "KLP (vzor)",
+ "nazev": "Pl. ÚS 14/01",
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Rozbor rozhodnutí Ústavního soudu **Pl. ÚS 14/01**. Text rozhodnutí není součástí zadání, najdete jej v databázi [NALUS](https://nalus.usoud.cz).",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "open",
+   "text": "Kdo byl v daném případě navrhovatelem, na jehož podnět řízení před Ústavním soudem proběhlo? (1 bod)",
+   "reseni": "*Návrh podali společně předseda vlády a vláda.*"
+  },
+  {
+   "c": 2,
+   "typ": "open",
+   "text": "O jaký druh řízení ve smyslu zákona o Ústavním soudu se jednalo? (1 bod)",
+   "reseni": "*Jednalo se o řízení ve sporech o rozsah kompetencí státních orgánů a orgánů územní samosprávy podle ustanovení § 120 odst. 1 zákona o Ústavním soudu.*"
+  },
+  {
+   "c": 3,
+   "typ": "open",
+   "text": "Bylo předmětem sporu konkrétní rozhodnutí, jež mělo být Ústavním soudem zrušeno, nebo šlo o abstraktní výklad pravomocí? A proč bylo vyjasnění této otázky pro rozhodování Ústavního soudu důležité? (2 body)",
+   "reseni": "*Navrhovatelé se domáhali toho, aby Ústavní soud nálezem rozhodl, že k platnosti rozhodnutí prezidenta republiky ze dne 29. listopadu 2000, kterými jmenoval Zdeňka Tůmu guvernérem České národní banky a Luďka Niedermayera viceguvernérem České národní banky, se vyžaduje spolupodpis předsedy vlády nebo jím pověřeného člena vlády. Výslovně sice nenavrhli zrušení tohoto rozhodnutí, Ústavní soud ale dovodil, že je tento návrh v jejich podání implicitně obsažen. Pokud by tomu tak nebylo, musel by návrh odmítnout, protože není příslušný k podávání abstraktního výkladu právních předpisů.*"
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "Jaké postavení a na základě jakého ustanovení právního předpisu měl v řízení před Ústavním soudem prezident republiky? Mohl se prezident republiky nechat zastoupit v řízení advokátem? (2 body)",
+   "reseni": "*Postavení účastníka řízení na základě ustanovení § 28 odst. 1 a § 121 zákona o Ústavním soudu. Ano, mohl dle § 30 odst. 3* in fine *zákona o Ústavním soudu.*"
+  },
+  {
+   "c": 5,
+   "typ": "open",
+   "text": "Mezi účastníky existuje shoda o tom, že prezident republiky má pravomoc jmenovat guvernéra České národní banky, vedou však spor o tom, zda je založena čl. 62 písm. k) Ústavy, nebo § 6 odst. 2 zákona o České národní bance. Proč je tato otázka v dané věci významná? Odpovězte s odkazem na konkrétní ustanovení ústavního pořádku, o které svoji odpověď opíráte. A k jaké variantě se přiklonil Ústavní soud? (2 body)",
+   "reseni": "*Pokud by byla pravomoc prezidenta republiky založena až zákonem o České národní bance, jeho rozhodnutí o jmenování guvernéra by podle čl. 63 odst. 2 a 3 Ústavy ke své platnosti vyžadovalo spolupodpis předsedy vlády nebo jím pověřeného člena vlády. Rozhodnutí vydaná na základě čl. 62 Ústavy naproti tomu kontrasignaci nepodléhají. Ústavní soud se přiklonil k tomu, že jde o pravomoc založenou přímo čl. 62 písm. k) Ústavy.*"
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "Jak Ústavní soud charakterizuje postavení guvernéra České národní banky a o jaké argumenty svůj závěr opírá? (3 body)",
+   "reseni": "*Guvernéra ČNB charakterizuje jako prvního mezi rovnými (*primus inter pares*), nikoliv jako monokratický orgán. Nejvyšším řídícím orgánem je podle zákona o České národní bance Bankovní rada, která rozhoduje ve sboru. Postavení guvernéra se od ostatních členů rady liší jen tím, že předsedá jejím jednáním, jedná jménem ČNB navenek a je oprávněn se účastnit schůzí vlády s hlasem poradním; při tom všem je však vázán rozhodnutími rady a je povinen tlumočit její stanovisko.*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12"
+  },
+  {
+   "c": 7,
+   "typ": "open",
+   "text": "Prezident republiky se podílí i na ustavovaní řady dalších státních orgánů. S odkazem na příslušná ustanovení ústavního pořádku, popř. judikaturu Ústavního soudu, uveďte, zda kontrasignaci podléhá:",
+   "reseni": "a) jmenování předsedy Ústavního soudu dle § 2 zákona o Ústavním soudu; (1 bod)\n\n*Nepodléhá, protože pravomoc je založena již čl. 62 písm. e) Ústavy, nikoliv až zákonem o Ústavním soudu.*\n\nb) jmenování předsedy Nejvyššího správního soudu prezidentem republiky dle § 13 odst. 2 zákona č. 150/2002 Sb., soudního řádu správního; (1 bod)\n\n*Podléhá, protože v čl. 62 Ústavy písm. f) je založena pouze pravomoc jmenovat předsedu Nejvyššího soudu. Pravomoc jmenovat předsedu Nejvyššího správního soudu tedy prezidentu republiky dává až zákon, proto na ni dopadá čl. 63 odst. 2 a 3 Ústavy.*\n\nc) návrh kandidáta na Veřejného ochránce práv dle § 2 odst. 1 zákona č. 349/1999 Sb., o Veřejném ochránci práv. (1 bod)\n\n*Nepodléhá, protože v tomto případě prezident republiky nerozhoduje, nýbrž jen podává návrhy Poslanecké sněmovně, která Veřejného ochránce práv volí. Z čl. 63 odst. 3 Ústavy přitom vyplývá, že spolupodpis předsedy vlády ke své platnosti vyžadují pouze rozhodnutí, což potvrzuje i judikatura Ústavního soudu (např. Pl. ÚS 43/93).*"
+  },
+  {
+   "c": 8,
+   "typ": "open",
+   "text": "K nálezu jsou připojena dvě odlišná stanoviska. Jak se od sebe liší v názoru na výrok nálezu? (2 body)",
+   "reseni": "*Odlišné stanovisko soudců Holländera a Jurky směřuje pouze k odůvodnění, s výrokem souhlasí. Odlišné stanovisko soudců Güttlera, Holečka, Janů, Kesslera a Malenovského naproti tomu s výrokem nesouhlasí, protože podle jejich názoru napadené rozhodnutí vyžadovalo ke své platnosti kontrasignaci předsedy vlády či jím pověřeného člena vlády, a proto mělo být nálezem zrušeno.*"
+  },
+  {
+   "c": 9,
+   "typ": "open",
+   "text": "V odůvodnění nálezu i v obou odlišných stanoviscích se objevuje pojem ústavní zvyklost. Poněkud se však liší jak v tom, jaký význam při výkladu ústavního pořádku jim přiznávají (jaké důsledky s nimi spojují), tak v tom, zda existuje ústavní zvyklost relevantní pro posuzovaný případ. Uveďte a vysvětlete tyto rozdíly. (4 body)",
+   "reseni": "*Většinové stanovisko „postupně se vyvinuvší“ ústavní zvyklost používá jako podpůrný argument ve prospěch podaného výkladu Ústavy, který by však i v případě její absence byl shodný. Ústavní zvyklost tak pro řešení sporu nemá zásadní význam, a proto ani není třeba podrobně zkoumat, zda byly naplněny všechny podmínky pro její vznik. Odlišné stanovisko soudců Holländera a Jurky má za to, že* a priori *– bezprostředně po přijetí Ústavy a zákona o České národní bance – by byl možný a hájitelný jak výklad, podle něhož je kontrasignace vyžadována, tak výklad opačný. Vzhledem k tomu, že v následujících letech se vyvinula ústavní zvyklost* praeter constitutionem*, je však v době rozhodování přípustný už jen ten výklad, který odpovídá této ústavní zvyklosti, a sice že kontrasignace potřebná není. Zvrácení tohoto výkladu by bylo možné dosáhnout již pouze změnou Ústavy. Odlišné stanovisko soudců Güttlera, Holečka, Janů, Kesslera a Malenovského má za to, že z ústavního pořádku sice vyplývá, že rozhodnutí prezidenta kontrasignaci vyžaduje, ale přesto by se mohla vyvinout ústavní zvyklost* contra constitutionem, *která by tento požadavek odstranila (derogovala). V tomto konkrétním*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12\n\n*případě však ke vzniku takové ústavní zvyklosti nedošlo, protože nebyl naplněn ani materiální konstitutivní prvek (déledobá, jednotná a nepřetržitá praxe), ani subjektivní konstitutivní prvek (přesvědčení o právní závaznosti).*"
+  }
+ ]
+}

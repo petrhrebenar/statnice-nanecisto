@@ -14,7 +14,13 @@ const cache = {};
 const md = (s) => (s ? marked.parse(s) : "");
 const mdInline = (s) => (s ? marked.parseInline(s) : "");
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const fmtDate = (d) => { const [y, m, dd] = d.split("-"); return `${+dd}. ${+m}. ${y}`; };
+const fmtDate = (d) => {
+  let m;
+  if ((m = d.match(/^(\d{4})-(\d{2})-(\d{2})$/))) return `${+m[3]}. ${+m[2]}. ${m[1]}`;
+  if ((m = d.match(/^(\d{4})-(\d{2})-cvicna$/))) return `cvičná (${+m[2]}/${m[1]})`;
+  if ((m = d.match(/^vzor-(\d+)$/))) return `Vzor č. ${m[1]}`;
+  return d;
+};
 const oborName = (id) => OBORY.find((o) => o.id === id)?.nazev ?? id;
 
 async function getJSON(url) {

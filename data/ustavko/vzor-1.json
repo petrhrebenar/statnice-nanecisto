@@ -1,0 +1,83 @@
+{
+ "obor": "ustavko",
+ "datum": "vzor-1",
+ "typ": "KLP (vzor)",
+ "nazev": "Pl. ÚS 43/93",
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Rozbor rozhodnutí Ústavního soudu **Pl. ÚS 43/93**. Text rozhodnutí není součástí zadání, najdete jej v databázi [NALUS](https://nalus.usoud.cz).",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "open",
+   "text": "Kdo byl v daném případě navrhovatelem, na jehož podnět řízení před Ústavním soudem proběhlo? (1 bod)",
+   "reseni": "*Navrhovatelem byl prezident republiky.*"
+  },
+  {
+   "c": 2,
+   "typ": "open",
+   "text": "O jaký druh řízení ve smyslu zákona o Ústavním soudu se jednalo? (1 bod)",
+   "reseni": "*Jednalo se o řízení o zrušení zákona podle ustanovení § 64 odst. 1 písm. a) zákona o Ústavním soudu.*"
+  },
+  {
+   "c": 3,
+   "typ": "open",
+   "text": "V kterém ustanovení ústavního pořádku je založena možnost daného navrhovatele se na Ústavní soud obrátit? (1 bod)",
+   "reseni": "*V žádném. Ústavní pořádek se k této věci nevyjadřuje, činí tak až zákon o Ústavním soudu, což je příčinou části sporu, který musel Ústavní soud vyřešit.*"
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "Uvedený nález podává výklad jednoho klasického ústavněprávního institutu nesouvisejícího s právy a svobodami jednotlivce. O jaký institut se jedná a jakou má funkci? S jakou základní formou vlády je neodmyslitelně spojený? (2 body)",
+   "reseni": "*Jedná se o kontrasignaci. Tento institut má za cíl založit kontrolu vlády nad hlavou státu při výkonu jejích pravomocí. Spojen je s parlamentní formou vlády.*"
+  },
+  {
+   "c": 5,
+   "typ": "open",
+   "text": "Ústavní soud podává mj. výklad pojmu „rozhodnutí“. Popište jeho znaky a vysvětlete, proč se v daném případě podle Ústavního soudu o rozhodnutí nejedná. (2 body)",
+   "reseni": "*Rozhodnutím se rozumí takový výkon prezidentské pravomoci, kterým se mění nebo potvrzuje právní stav. Každý výkon prezidentské pravomoci nemá za důsledek potvrzení nebo změnu právního stavu. V daném případě tomu tak nebylo, protože návrh prezidenta republiky podle § 64 odst. 1 písm. a) zákona o Ústavním soudu není „vydaným rozhodnutím“, ale „podnětem“. Návrhem prezident realizoval vlastní právo, neměnil právní stav nikoho, zatímco právo vydat rozhodnutí, tedy potvrdit nebo změnit právní stav náleží Ústavnímu soudu.*"
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "Vysvětlete, zda navrhovatel podal návrh na zrušení trestněprávní ochrany prezidenta republiky před verbálními útoky. (1 bod)",
+   "reseni": "*Prezident republiky tak neučinil. Navrhl pouze zrušení části tehdejšího § 102 tehdy platného trestního zákona. Návrh směřoval pouze k trestněprávní ochraně vlády, Parlamentu a Ústavního soudu.*"
+  },
+  {
+   "c": 7,
+   "typ": "open",
+   "text": "Pokud se jedná o ústavně garantované základní právo, k němuž se celý nález vztahoval, mohou jeho subjektem být také právnické osoby? Své stanovisko jasně zdůvodněte. (2 body)",
+   "reseni": "*Ano, právnické osoby mohou být subjektem svobody projevu. Svoboda projevu je garantována „každému“. Právnické osoby tedy nejsou formálně vyloučeny, jako by tomu bylo např. kdyby tato svoboda byla přiznána pouze občanům nebo fyzickým osobám. Pokud to povaha práva či svobody umožňuje, je nutno je – i s ohledem na zásadu „in dubio pro libertate“ – vykládat způsobem, který rozsah práv nebude neodůvodněně zužovat, a přiznat je i právnickým osobám. Povaha svobody projevu nevylučuje právnické osoby z toho, aby mohly být jejím subjektem.*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12"
+  },
+  {
+   "c": 8,
+   "typ": "open",
+   "text": "Uveďte ustanovení mezinárodní smlouvy, která základní právo zmíněné v předchozí otázce upravuje. Jaké je právní postavení této mezinárodní smlouvy z hlediska právního řádu České republiky? Své stanovisko zdůvodněte i odkazem na příslušné ustanovení ústavního pořádku. (2 body)",
+   "reseni": "*Jedná se o čl. 10 (evropské) Úmluvy na ochranu lidských práv a základních svobod. Tato úmluva je součástí právního řádu České republiky a má v případě rozporu s ním přednost před zákonem. Vyplývá to z ustanovení čl. 10 Ústavy České republiky. Podle ustáleného výkladu Ústavního soudu je nadto i součástí ústavního pořádku.*"
+  },
+  {
+   "c": 9,
+   "typ": "open",
+   "text": "Komu ústavní pořádek svěřuje pravomoc sjednávat mezinárodní smlouvy? Odkažte také na jeho příslušné ustanovení. Vysvětlete, zda musí dotyčný orgán tuto pravomoc vykonávat osobně. (2 body)",
+   "reseni": "*Tuto pravomoc svěřuje čl. 63 odst. 1 písm. b) Ústavy České republiky prezidentu republiky. Ten ji však nemusí vykonávat, sjednávání mezinárodních smluv může přenést na vládu nebo s jejím souhlasem na její jednotlivé členy.*"
+  },
+  {
+   "c": 10,
+   "typ": "open",
+   "text": "Jak je podle Ústavního soudu nutno postupovat v případě, jestliže dochází k vyjadřování myšlenek, které jsou pro část společnosti či „stát“ „znepokojující“ anebo „šokující“ či „urážlivé“? (2 body)",
+   "reseni": "*V takovém případě je nutno poskytnout ochranu jednotlivci a jeho právu vyjadřovat své názory a postoje, byť vyjadřuje myšlenky urážející, šokující nebo znepokojující stát či část obyvatelstva. Svoboda projevu je i podle ustáleného názoru Evropského soudu pro lidská práva jedním z hlavních základů demokratické společnosti. Uvedený postup odpovídá dle téhož soudu požadavkům pluralismu, snášenlivosti a otevřenosti demokratické společnosti.*"
+  },
+  {
+   "c": 11,
+   "typ": "open",
+   "text": "Porovnejte šíři ochrany před veřejnou kritikou, i např. urážlivou, případně osobní pověsti, poskytované na jedné straně politikovi a na druhé straně soukromé osoby. Své stanovisko zdůvodněte. (2 body)",
+   "reseni": "*Obě osoby, soukromá osoba i politik, mají právo na ochranu své dobré pověsti a na ochranu před urážkami. Nicméně ochrana politika je a má být užší, oproti soukromé osobě politik musí snášet větší míru kritiky, protože se nevyhnutelně a vědomě vystavuje přísné kontrole své činnosti, výroků, chování i gest ze strany novinářů a široké veřejnosti. Míra ochrany v případě politika musí být taková, aby neohrozila svobodnou diskusi o politických otázkách.*"
+  },
+  {
+   "c": 12,
+   "typ": "open",
+   "text": "Vysvětlete s odkazem na příslušné ustanovení ústavního pořádku, který orgán veřejné moci je oprávněn rozhodnout o tom, jaké jednání bude trestným činem. (2 body)",
+   "reseni": "*Podle čl. 39 Listiny základních práv a svobod to může být pouze parlament, protože co je trestným činem, může stanovit pouze zákon. Zákonodárná moc je podle čl. 15 Ústavy České republiky (s výhradou případů podle čl. 33 Ústavy České republiky) svěřena výhradně Parlamentu České republiky.*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12"
+  }
+ ]
+}

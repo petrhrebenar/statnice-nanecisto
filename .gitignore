@@ -2,3 +2,5 @@
 tools/raw/
 __pycache__/
 .DS_Store
+test/
+tools/pending/

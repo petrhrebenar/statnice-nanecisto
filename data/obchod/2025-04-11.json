@@ -1,0 +1,257 @@
+{
+ "obor": "obchod",
+ "datum": "2025-04-11",
+ "typ": "SZZk",
+ "nazev": null,
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "**písemná státní zkouška - 11. 4. 2025**\n\n*1.     Test obsahuje 20 otázek.*\n\n*2.     Každá odpověď je vždy hodnocena buď jedním, nebo nula body.*\n\n*3.     Pokud se jedná o otázku složenou z více částí, je nutné pro hodnocení odpovědi jako správné zodpovědět správně všechny části otázky (ledaže konkrétní zadání nebo komise v rámci hodnocení určí jinak).*\n\n*4.     Pokud jsou uvedeny alternativy odpovědi, je správná vždy právě jedna odpověď (single best answer – SBA).*\n\n*5.     Délka testu činí 120 minut.*\n\n*6.     Právní předpisy jsou k dispozici na internetové adrese: https://www.zakonyprolidi.cz.*\n\n*7.     Odkazy na zákonná ustanovení právního předpisu uvádějte přesně – nestačí pouhý odkaz na číslo ustanovení, pokud má být argumentováno konkrétním odstavcem nebo písmenem.*\n\n*Upozorňujeme, že volba písemné státnice klade zvýšený důraz na schopnost studujících přesně formulovat odpovědi a argumenty pro ně. Není možné uznat za správnou odpověď, která si vnitřně protiřečí (např. zní-li odpověď ano, ale argumentováno je pro ne) nebo kde jsou překlepy při odkazech na ustanovení zákona. Není úkolem zkušební komise provádět výklad sporných či jinak zjevně nejasných odpovědí, protože tím by se zvýšilo riziko subjektivizace hodnocení. Primární je navíc vždy výslovná odpověď na zkušební otázku, pokud je ta chybná, na celkové neúspěšnosti nic nemění to, že je následně argumentováno správně (proti odpovědi).*",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "abcd",
+   "text": "Paní Karásková ohlásila dne 1. dubna 2025 živnostenskému úřadu řemeslnou živnost „Pekařství, cukrářství“. Při ohlášení živnosti splnila všechny všeobecné i zvláštní podmínky provozování živnosti. Zároveň u ní netrvá žádná překážka provozování živnosti, v ohlášení uvedla veškeré náležitosti a doložila všechny podklady. Živnostenský úřad provedl zápis paní Karáskové do živnostenského rejstříku dle 4. dubna 2025. V živnostenském rejstříku byl zápis zveřejněn 5. dubna 2025. Dne 7. dubna 2025 vydal paní Karáskové výpis z živnostenského rejstříku. **Od kterého dne byla paní Karásková oprávněna provozovat řemeslnou živnost?**\n\n**Vyberte jednu správnou odpověď z výše nabízených variant a uveďte konkrétní zákonné/á ustanovení, o které/á svůj závěr opíráte.**",
+   "moznosti": {
+    "a": "Od 1. dubna 2025.",
+    "b": "Od 4. dubna 2025.",
+    "c": "Od 5. dubna 2025.",
+    "d": "Od 7. dubna 2025."
+   },
+   "spravne": "a",
+   "vysvetleni": "*Vzor vyplnění odpovědi: a) + § 47 z. o. k. c) + § 21 obč. zák. + § 22 obč. zák.*\n\n+ § 10 odst. 1 písm. a) živnostenského zákona\n\n*Ze zadání je patrné, že paní Karásková ohlašovala řemeslnou živnost, jednalo se tedy o živnost ohlašovací. Živnostenské oprávnění k ohlašovací živnosti vzniká, podle § 10 odst. 1 písm. a) živnostenského zákona, dnem ohlášení (popřípadě ke dni vzniku zakládané PO). Vzhledem k věcné rozsáhlosti dopadu § 10 živnostenského zákona nebyl jako správná odpověď uznáván pouhý odkaz na § 10 bez uvedení odstavce a písmene.*"
+  },
+  {
+   "c": 2,
+   "typ": "abcd",
+   "text": "Pod jakou z níže uvedených obchodních firem nemůže veřejná obchodní společnost s předmětem podnikání řeznictví a uzenářství se sídlem v Praze - Modřanech se společníky Janem Mastným a Františkem Krásou podnikat?\n\n**Vyberte jednu nejvhodnější odpověď z výše nabízených variant a uveďte konkrétní zákonné/á ustanovení, o které/á svůj závěr opíráte.** *Vzor vyplnění odpovědi: a) + § 47 z. o. k. c) + § 21 obč. zák. + § 22 obč. zák.*",
+   "moznosti": {
+    "a": "Klobásky Krása a spol.",
+    "b": "Modřanská uzenářská a spol.",
+    "c": "Řeznictví Modřany v. o. s.",
+    "d": "Fantazie chuti v. o. s."
+   },
+   "spravne": "b",
+   "vysvetleni": "/\n\n*Podle § 96 z. o. k., věty první, musí obchodní firma v. o. s. obsahovat označení „veřejná obchodní společnost“, které může být nahrazeno zkratkou „veř. obch. spol.“ nebo „v. o. s.“ Pakliže firma obsahuje tento dodatek, není relevantní, jak zní kmen obchodní firmy (za předpokladu naplnění obecných firemních zásad). Podle téhož ustanovení, věty druhé, platí, že obsahuje-li firma jméno alespoň jednoho ze společníků, postačí označení „a spol.“. Z uvedeného plyne, že obchodní firma v. o. s. nemůže znít tak, jak upravuje b/, jelikož uvedená firma (na rozdíl od varianty a/) neobsahuje jméno společníka.*"
+  },
+  {
+   "c": 3,
+   "typ": "abcd",
+   "text": "Společnost Dřevěné hračky, s. r. o., vyrábí dřevěné hračky v továrně v Jihlavě. Společnosti se daří, leč její tři společníci, kteří byli současně jednateli, se již cítí byznysem unaveni. Rozhodli se proto, že obchodní závod prodají. Za kupující si vybrali konkurenční společnost Hračky pro nejmenší, a. s. Smlouva mezi společností Dřevěné hračky, s. r. o. a kupující společností Hračky pro nejmenší, a. s., byla oběma stranami podepsána dne 13. 9. 2024. Její účinnost byla sjednána na 16. 9. 2024. Při prodeji obchodního závodu byly dodrženy všechny zákonné požadavky. Prodej obchodního závodu byl do obchodního rejstříku u obou společností zapsán dne 30. 9. 2024 a téhož dne byl i do sbírky listin obou společností uložen doklad o koupi obchodního\n\nzávodu; zápis v obchodním rejstříku i uložení dokladu do sbírky listin byly zveřejněny 1. 10. 2024.\n\n**Kdy nabyla společnost Hračky pro nejmenší, a. s., vlastnické právo k převáděnému obchodnímu závodu?**\n\n**Vyberte jednu správnou odpověď z výše nabízených variant a uveďte konkrétní zákonné/á ustanovení, o které/á svůj závěr opíráte.** *Vzor vyplnění odpovědi: a) + § 47 z. o. k. c) + § 21 obč. zák. + § 22 obč. zák.*",
+   "moznosti": {
+    "a": "13. 9. 2024",
+    "b": "16. 9. 2024",
+    "c": "30. 9. 2024",
+    "d": "1. 10. 2024"
+   },
+   "vysvetleni": "*Správní odpověď: d) + § 2180 odst. 1 obč. zák.*\n\n*Ze zadání plyne, že jak prodávající, tak kupující závodu, oba obchodní korporace, jsou zapsaní v obchodním rejstříku. Podle§ 2180 odst. 1 obč. zák. platí, že je-li kupující zapsán ve veřejném rejstříku, nabývá vlastnické právo k závodu jako celku zveřejněním údaje, že uložil doklad o koupi závodu do sbírky listin podle jiného právního předpisu. V daném případě tedy ke zveřejnění (ve smyslu § 2 odst. 2 RejstrZ, resp. § 13 odst. 1 nařízení vlády č. 351/2013 Sb.) údaje o uložení dokladu o koupi závodu do sbírky listin, došlo 1. 10. 2024.*",
+   "spravne": "d"
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "Vycházejte ze skutkového zadání v předchozím příkladu. Dne 20. 11. 2024 se na společnost Dřevěné hračky, s. r. o., obrátil pan Král, který pro ni vedle společníků též vykonával od 1. 10. 2022 funkci jednatele, s výzvou k zaplacení odměny za výkon funkce za měsíc říjen 2024. Společnost odpověděla, že prodejem obchodního závodu přestal být jejím jednatelem a že se má s požadavkem na zaplacení odměny obrátit na společnost Hračky pro nejmenší, a. s., která obchodní závod koupila.\n\nSmlouva o koupi obchodního závodu neobsahovala žádná konkrétní ujednání týkající se nároků pana Krále. Pan Král neučinil žádná prohlášení v souvislosti s koupí obchodního závodu.\n\n**Která společnost má zaplatit požadovanou odměnu panu Králi? Svůj závěr právně odůvodněte.**",
+   "reseni": "Odměnu jednateli Králi musí zaplatit společnost Dřevěné hračky s. r. o.*\n\n*Prodává-li obchodní společnost jiné obchodní společnosti svůj závod, nemá prodej závodu vliv na ni jako právnickou osobu a bez dalšího ani na trvání funkce členů jejich volených orgánů. Obchodní společnost v postavení kupující „nepřebírá“ členy volených orgánů prodávající obchodní společnosti, ani na ni nepřecházejí dluhy, které členové volených orgánů za prodávající obchodní společností případně mají v souvislosti s výkonem jejich funkce člena voleného orgánu, protože nic z toho nenáleží k prodávanému obchodnímu závodu.*"
+  },
+  {
+   "c": 5,
+   "typ": "abcd",
+   "text": "Společnost ALFA, s. r. o., má tři jednatele, pana Janderu, pana Slabého a paní Vostrou.\n\nSpolečenská smlouva společnosti, uložená ve sbírce listin, určuje že jednatelé tvoří kolektivní orgán, tzv. „jednatelský sbor“. Dále určuje, že k právnímu jednaní, jehož hodnota přesáhne 250 tis. Kč, je třeba podpisu alespoň dvou jednatelů, jinak postačí podpis jednoho jednatele. Zápis v obchodním rejstříku tomuto odpovídá. Dne 1. dubna 2025 podepsal pan Slabý za ALFA, s. r. o., smlouvu, jíž se společnost ALFA, s. r. o., zavázala odebrat od společnosti Chemo, a. s., suroviny pro výrobu za 200 tis. Kč.\n\n**Co platí pro takto uzavřenou smlouvu?**\n\n**Vyberte jednu nejvhodnější odpověď z níže nabízených variant.**\n\n*Neuvažujte o jiných vadách smlouvy, ani o jiných skutkových okolnostech*.",
+   "moznosti": {
+    "a": "Smlouva společnost nezavazuje, protože jednatel Slabý nebyl oprávněn sám právně jednat za společnost.",
+    "b": "Smlouva společnost nezavazuje, protože její uzavření neschválil jednatelský sbor společnosti.",
+    "c": "Smlouva společnost zavazuje a je platná, protože jednatel Slabý jednal v souladu se způsobem jednání společnosti ALFA, s. r. o., navenek, zapsaným v obchodním rejstříku.",
+    "d": "Smlouva společnost zavazuje, ale je relativně neplatná, jelikož s uzavřením smlouvy jednatelem Slabým neschválil jednatelský sbor společnosti."
+   },
+   "spravne": "c",
+   "vysvetleni": "/.\n\n*Rozhodnutí o tom, zda společnost uzavře smlouvu se společností ALFA, s. r. o., spadá do obchodního vedení společnosti. Rozhodnutí o obchodním vedení musí jednatelský sbor přijmout většinově (s ohledem na kolektivní povahu orgánu dle § 194 odst. 2 ve spojení s § 440 odst. 1 z. o. k.). Absence vnitřního rozhodnutí však nemůže mít vliv na platnost právního jednání statutárního orgánu, za předpokladu, že jednající člen statutárního orgánu (v tomto případě jednatel) jednal za společnost navenek způsobem zapsaným v obchodním rejstříku [podle § 164 odst. 2 obč. zák. ve spojení s § 25 odst. 1 písm. g) rejstř. z.].*"
+  },
+  {
+   "c": 6,
+   "typ": "abcd",
+   "text": "Akciová společnost DELTA, a. s., nemá potřebné peněžní prostředky pro zajištění své činnosti společnosti. Členové představenstva přemýšlejí, jak by je získali. Obrátit se na akcionáře s návrhem na zvýšení základního kapitálu nechtějí, protože se obávají, aby takový krok nevedl k jejich odvolání. Banky o další úvěr žádat také nechtějí. Velmi se jim proto zalíbil nápad jednoho z nich, aby se společnost Team, s. r. o., podílela na podnikání společnosti DELTA, a. s., jako tichý společník. Ve smlouvě o tiché společnosti, kterou mezi sebou obě společnosti uzavřely, bylo ujednáno, že společnost Team, s. r. o., vloží do tiché společnosti vklad 1 mil. Kč a společnost DELTA, a. s., jí za to bude vyplácet každoročně podíl na zisku ve výši 25 %. Členové představenstva tento způsob získání peněžních prostředků zvolili i proto, že jsou přesvědčeni o tom, že nemají povinnost o ní informovat akcionáře a řešit tak jejich případné námitky při schvalování této smlouvy.\n\n**Jaké důsledky pro smlouvu o tiché společnosti jsou spojeny s tím, že byla před akcionáři utajena?** a) Smlouva je platná, ale do doby schválení akcionáři neúčinná.\n\n**Vyberte jednu nejvhodnější odpověď z výše nabízených variant a uveďte konkrétní zákonná ustanovení (v tomto případě 2), o která svůj závěr opíráte.** *Vzor vyplnění odpovědi: a) + § 47 z. o. k. c) + § 21 obč. zák. + § 22 obč. zák.*",
+   "moznosti": {
+    "b": "Smlouva je platná a účinná.",
+    "c": "Smlouva je relativně neplatná.",
+    "d": "Smlouva je absolutně neplatná.",
+    "e": "Smlouva je zdánlivá."
+   },
+   "spravne": "c",
+   "vysvetleni": "+ § 421 odst. 2 písm. o) z. o. k. + § 48 z. o. k.\n\n*Smlouva o tiché společnosti je podle § 48 ve spojení s § 421 odst. 2 písm. o) z. o. k., relativně neplatná. Podle § 48 z. o. k. je neplatné právní jednání, k němuž nedal souhlas nejvyšší orgán obchodní korporace v případech vyžadovaných zákonem; této neplatnosti se lze dovolat do šesti měsíců ode dne, kdy se o neplatnosti oprávněná osoba dozvěděla nebo dozvědět měla a mohla, nejdéle však do deseti let ode dne, kdy k takovému jednání došlo. Schválení smlouvy o tiché společnosti patří do působnosti valné hromady akciové společnosti jako jejího nejvyššího orgánu ze zákona [dle § 421 odst. 2 písm. o) z. o. k.]. Protože ze zadání plyne, že představenstvo společnosti DELTA, a. s., valné hromadě uzavření smlouvy o tiché společnosti nepředložilo ke schválení, plyne z něj též, že souhlas nebyl valnou hromadou udělen.*"
+  },
+  {
+   "c": 7,
+   "typ": "abcd",
+   "text": "Stanovy společnosti Zámožná, a. s., neobsahují žádná zvláštní ujednání nad rámec zákonných požadavků. Které z následujících tvrzení týkající se podílu na zisku ve společnosti Zámožná, a. s., platí?\n\n**Vyberte jednu nejvhodnější odpověď z výše nabízených variant a uveďte konkrétní zákonné/á ustanovení, o které/á svůj závěr opíráte.** *Při výběru odpovědi nepředpokládejte tzv. jednorázový průlom do stanov. Vzor vyplnění odpovědi: a) + § 47 z. o. k. c) + § 21 obč. zák. + § 22 obč. zák.*",
+   "moznosti": {
+    "a": "Řádná účetní závěrka za účetní období 2023 je způsobilým podkladem pro rozdělení zisku do konce roku 2025.",
+    "b": "Podíl na zisku může být rozdělen také členům představenstva společnosti, připouští-li takové rozdělení smlouvy o výkonu funkce uzavřené s těmito členy představenstva.",
+    "c": "Podíl na zisku náleží všem akcionářům společnosti, vyjma akcionářů vlastnících akcie s vysílacím právem.",
+    "d": "Dobrověrným akcionářům, jimž byl vyplacen podíl na zisku v rozporu se zákonnými podmínkami, nevzniká povinnost takto vyplacený podíl na zisku společnosti vrátit."
+   },
+   "spravne": "d",
+   "vysvetleni": "+ 348 odst. 4 z. o. k.\n\n*Varianta a) odporuje zákonu (viz § 403 odst. 1 z. o. k. a výslovně také § 34 odst. 1 věta druhá (obdobně také usnesení Nejvyššího soudu ze dne 27. 3. 2019, sp. zn. 27 Cdo 3885/2017).*\n\n*Varianta b) není správná s ohledem na znění § 34 odst. 1 in fine z. o. k.*\n\n*Varianta c) není správná, jelikož zákon neodebírá akcionářům vlastnícím vysílací akcie podle § 438a, resp. § 448b z. o. k., právo na podíl na zisku.*\n\n*Varianta d) je správná s ohledem na znění § 348 odst. 4 z. o. k., který chrání dobrou víru osoby při protiprávní výplatě dividendy.*"
+  },
+  {
+   "c": 8,
+   "typ": "abcd",
+   "text": "Společenská smlouva společnosti APT, s. r. o., určuje, že jednatelem společnosti může být zvolena pouze vysokoškolsky vzdělaná osoba. Na valné hromadě konané dne 9. dubna se 80 % společníků vyslovilo pro zvolení paní Troufalé jednatelkou společnosti.  Společníci přitom při přijímání tohoto usnesení valné hromady věděli, že paní Troufalá nemá vysokoškolské vzdělání. Tuto skutečnost se ale rozhodli ignorovat, protože si byli taktéž vědomi jejích mimořádných manažerských schopností, které získala výkonem řídicích funkcí v jiných společnostech.\n\n**Co platí o volbě paní Troufalé do funkce jednatelky společnosti?**\n\n**Vyberte jednu nejvhodnější odpověď z výše nabízených variant a uveďte konkrétní zákonné/á ustanovení, o které/á svůj závěr opíráte.** *Při výběru odpovědi se nezabývejte možností zvolit jednatelem právnickou osobu ani nepředpokládejte tzv. jednorázový průlom do společenské smlouvy. Nezabývejte se ani procedurálními aspekty rozhodování valné hromady (tj. svoláním, usnášeníschopností či kvórem).*",
+   "moznosti": {
+    "a": "Paní Troufalá se stala jednatelkou společnosti; platnost usnesení valné hromady o volbě paní Troufalé přitom nelze žádným způsobem zpochybnit.",
+    "b": "Usnesení valné hromady o volbě paní Troufalé jednatelkou je absolutně neplatné.",
+    "c": "Na usnesení valné hromady o volbě paní Troufalé jednatelkou se hledí, jako by nebylo přijato.",
+    "d": "Paní Troufalá se stala jednatelkou společnosti, ale platnost usnesení valné hromady o volbě paní Troufalé lze zákonem stanoveným způsobem zpochybnit."
+   },
+   "spravne": "d",
+   "vysvetleni": "*Vzor vyplnění odpovědi: a) + § 47 z. o. k. c) + § 21 obč. zák. + § 22 obč. zák.*\n\n+ § 191 odst. 1 z. o. k. + § 258 obč. zák. (pozn.: pro správné hodnocení přitom postačilo uvedení jednoho z ustanovení.)\n\n*Je-li projevem vůle společníků vyjádřeným ve společenské smlouvě společnosti, aby jednatel společnosti měl vysokoškolské vzdělání, pak volba paní Troufalé, která takové vzdělání nemá, odporuje společenské smlouvě. Je-li vyloučen tzv. jednorázový průlom do společenské smlouvy, platí, že usnesení valné hromady o volbě paní Troufalé jednatelkou, je v rozporu se společenskou smlouvou dle § 191 odst. 1 z. o. k. Takové usnesení valné hromady je tedy vyvolává právní účinky, ale jeho platnost je možné zpochybnit postupem podle § 191 odst. 1 z. o. k. ve spojení s § 258 obč. zák.*"
+  },
+  {
+   "c": 9,
+   "typ": "abcd",
+   "text": "Vznik kterého z níže vymezených druhů podílů není možné připustit společenskou smlouvou\n\nspolečnosti s ručením omezeným? a) Podíl s trojnásobnou vahou hlasů společníka.\n\n**Vyberte jednu odpověď z výše nabízených variant a uveďte hlavní argument, o který svůj závěr opíráte.** *Nepředpokládejte přitom současnou úpravu více zvláštních druhů podílů společenskou smlouvu najednou.*",
+   "moznosti": {
+    "b": "Podíl bez práva na podíl na zisku.",
+    "c": "Podíl bez hlasovacího práva.",
+    "d": "Podíl s příplatkovou povinností.",
+    "e": "Podíl bez práva podat společnickou (derivativní) žalobu."
+   },
+   "spravne": "e",
+   "vysvetleni": "Jedná se o základní právo společníka, jeho vyloučením by byla potlačena kontrolní role společníků vůči řízení společnosti a správě jejích záležitostí (viz rozsudek Nejvyššího soudu ze dne 15. 4. 2020, sp. zn. 27 Cdo 2708/2018 ve věci DYNAMO FINANCE a. s.). Obdobně viz také HAVEL, B. Komentář k § 135 z. o. k. In ŠTENGLOVÁ, I., HAVEL, B., CILEČEK, F., KUHN, P., ŠUK, P. Zákon o obchodních korporacích. Komentář. 3. vydání. Praha: C. H. Beck, 2020, s. 349 a 350. Lze současně dovodit, že § 157 odst. 1 z. o. k. je kogentní. POKORNÁ, J. komentář k § 157 in LASÁK, J., et al., Zákon o obchodních korporacích. Komentář, 2.vydání, 2021, str. 858. Pro správnou odpověď nepostačí pouze odkaz na § 157 odst. 1 z. o. k., nebude-li doplněn o úvahu o kogentnosti nebo o základní povaze tohoto konkrétního práva. Jen z toho, že právo podle § 157 odst. 1 z. o. k. má „každý společník“ neplyne, že by se jednalo o kogentní pravidlo. Pokud je v zadání uvedeno, že nebyly vydány další jiné zvláštní druhy podílů, neříká se tím, že se jednalo o společnost s jediným druhem podílů, protože se tím nevylučují základní podíly."
+  },
+  {
+   "c": 10,
+   "typ": "abcd",
+   "text": "Společnost Pacička, a. s., podniká v oblasti prodeje chovatelských potřeb. Doposud své zboží prodává pouze na území České republiky. Stanovy společnosti určují, že společnost zvolila monistický systém vnitřní správy. Jinak neobsahují žádnou zvláštní úpravu nad rámec zákonných požadavků. **Kdo musí přijmout strategické rozhodnutí, chce-li společnost expandovat v prodeji zboží na německý trh?**\n\n**Vyberte jednu nejvhodnější odpověď z výše nabízených variant a uveďte konkrétní zákonné/á ustanovení, o které/á svůj závěr opíráte.** *Vzor vyplnění odpovědi: a) + § 47 z. o. k. c) + § 21 obč. zák. + § 22 obč. zák.*",
+   "moznosti": {
+    "a": "Valná hromada.",
+    "b": "Představenstvo.",
+    "c": "Dozorčí rada.",
+    "d": "Správní rada.",
+    "e": "Předseda správní rady."
+   },
+   "spravne": "d",
+   "vysvetleni": "+ § 163 obč. zák.\n\n*Strategické řízení společnosti spadá do zbytkové působnosti statutárního orgánu podle § 163 obč. zák. (k tomu viz rozsudek Nejvyššího soudu ze dne 11. 9. 2019, sp. zn. 31 Cdo 1993/2019; v poměrech společnosti s ručením omezeným také viz EICHLEROVÁ, K. In ČERNÁ, S., ŠTENGLOVÁ, I., PELIKÁNOVÁ, I. a kol. Právo obchodních korporací. 2. vyd. Praha:Wolters Kluwer ČR, 2021, s. 382). Tím je v monistickém systému vnitřní správy akciové společnosti správní rada (§ 456 odst. 1 z. o. k.). Za správnou odpověď byl uznáván i odkaz na § 456 odst. 4 z. o. k.*"
+  },
+  {
+   "c": 11,
+   "typ": "open",
+   "text": "Základní kapitál společnosti ALFA, a. s., činí 2 mil. Kč a je rozdělen na 100 akcí o jmenovité hodnotě 20 tis. Kč. S každou akcií je spojen 1 hlas. Společnost má tři akcionáře: paní Novákovou, která upsala 40 akcií, s nimiž je spojeno celkem 40 hlasů, pana Známého, který upsal rovněž 40 akcií, se kterými je spojeno celkem 40 hlasů, a pana Malého, který upsal 20 akcií, s nimiž je spojeno 20 hlasů. Pan Známý dosud nesplatil část emisního kurzu deseti jím upsaných akcií, tj. dluží společnosti částku 200 tis. Kč, ačkoli měl celý emisní kurz splatit nejpozději do 31. 12. 2024. Ostatní akcionáři již zcela splatili emisní kurz všech svých akcií. Stanovy společnosti neobsahují žádná zvláštní ujednání nad rámec zákonných požadavků. Na řádně svolanou valnou hromadu společnost konanou dne 7. 4. 2025 se dostavil pan Známý a pan Malý, paní Nováková se na jednání nedostavila.\n\n**Byla tato valná hromada usnášeníschopná? Pokud ano, kolika hlasy celkem přítomní akcionáři disponují? Uveďte odpověď „ano“ nebo „ne“ a v případě „ano“ doplňte počet hlasů.**",
+   "reseni": "ANO, 50 hlasy.*\n\n*Neurčí-li stanovy zvláštní pravidla, uplatní se pro usnášeníschopnost valné hromady akciové společnosti zákonná úprava. Podle § 412 odst. 1 z. o. k. platí, že valná hromada je schopna se usnášet, pokud jsou přítomni akcionáři vlastnící akcie, jejichž jmenovitá hodnota nebo počet přesahuje 30 % základního kapitálu. Z odstavce druhého plyne, že při posuzování schopnosti valné hromady se usnášet, se nepřihlíží, mimo jiné, k akciím, u nichž nelze vykonávat hlasovací právo. Tak je tomu v případě 10 akcií pana Známého, který dosud zcela nesplatil emisní kurz a v rozsahu nesplacené vkladové povinnosti je tedy jeho hlasovací právo sistováno [dle § 426 písm. a) z. o. k.]. Tudíž, na valnou hromadu konanou dne 7. 4. 2025, se dostavil pan Známý disponující 30 hlasy a pan Malý disponující 20 hlasy. Dohromady tedy disponovali 50 hlasy a tím naplnili zákonný předpoklad usnášeníschopnosti.*"
+  },
+  {
+   "c": 12,
+   "typ": "abcd",
+   "text": "Které z níže uvedených tvrzení neplatí pro povinnost jednat s péčí řádného hospodáře?",
+   "moznosti": {
+    "a": "Standard péče řádného hospodáře je zpravidla mírnější než standard odborné péče.",
+    "b": "Standard péče řádného hospodáře dopadá na všechny podnikatele.",
+    "c": "Standard péče řádného hospodáře je pro členy volených orgánů obchodních korporací konkretizován pravidlem podnikatelského úsudku.",
+    "d": "Při posuzování, zda člen voleného orgánu obchodní korporací jednal s péčí řádného hospodáře, nese před soudem důkazní břemeno zásadně tento člen.",
+    "e": "Mezi důsledky porušení povinnosti člena voleného orgánu obchodní korporace jednat s péčí řádného hospodáře, patří například možnost jeho diskvalifikace nebo sankční ručení za dluhy obchodní korporace. Vyberte jednu nejvhodnější odpověď z výše nabízených variant a uveďte hlavní argument na podporu Vašeho závěru spolu s konkrétním zákonným ustanovením, popřípadě ustanoveními, o která svůj závěr opíráte."
+   },
+   "spravne": "b",
+   "vysvetleni": "/\n\n*Varianta a) není správná (tj. tvrzení je pravdivé), jelikož standard odborné péče je vůči standardu péče řádného hospodáře přísnější, protože jeho imanentním obsahem je požadavek na odbornost. Varianta b) je správná (tj. tvrzení je nepravdivé), jelikož standard péče řádného hospodáře nedopadá na všechny podnikatele (na ty dopadá standard odborné péče podle § 5 obč. zák.), nýbrž na členy volených orgánů právnických osob (podle § 159 odst. 1 obč. zák.). Jako správná byla uznávána i odpověď odkazující na § 51 z. o. k. Varianta c) není správná (tj. tvrzení je pravdivé), jelikož § 51 odst. 1 z. o. k. (obsahující pravidlo podnikatelského úsudku) konkretizuje povinnost péče („jedná pečlivě a s potřebnými znalostmi“), která je součástí péče řádného hospodáře (vedle povinnosti loajality) podle § 159 odst. 1 obč. zák. Varianta d) není správná (tj. tvrzení je pravdivé) s ohledem na znění § 52 odst. 2 z. o. k. Výrazem „zásadně“ se přitom v právním textu rozumí „zpravidla/nikoli bezvýjimečně“. Varianta e) není správná (tj. tvrzení je pravdivé) s ohledem na znění § 63 odst. 1 z. o. k. či § 159 odst. 3 obč. zák.*"
+  },
+  {
+   "c": 13,
+   "typ": "abcd",
+   "text": "Stanovy společnosti Benevolentní, a. s., kterým odpovídá též zápis v obchodním rejstříku, určují, že společnost vydala akcie na jméno, které je možné převádět pouze s předchozím souhlasem představenstva. Akcionářka Malá dne 10. března platně uzavřela smlouvu o převodu všech jí vlastněných akcií s nabyvatelkou, paní Velkou. Převod akcií byl společnosti oznámen dopisem doručeným společnosti dne 13. března. Představenstvo schválilo převod akcií dne 31. března. Paní Malá se o tomto schválení dozvěděla 2. dubna a ještě týž předala paní Velké řádně rubopisované akcie. Paní Velká vyrazila 7. dubna do sídla společnosti Benevolentní, a. s., a předsedovi představenstva předložila smlouvu a nabyté akcie a požádala o zápis do seznamu akcionářů.\n\n**Který den nabyla paní Velká vlastnické právo k akciím společnosti?**\n\n*Neuvažujte o jiných vadách převodu, ani o jiných skutkových okolnostech*.\n\nf/ Paní Velká akcie společnosti nenabyla.\n\n**Vyberte jednu odpověď z výše nabízených variant a uveďte konkrétní zákonné/á**\n\n**ustanovení, o které/á svůj závěr opíráte.** *Vzor vyplnění odpovědi: a) + § 47 z. o. k. c) + § 21 obč. zák. + § 22 obč. zák.*",
+   "moznosti": {
+    "a": "10. března",
+    "b": "13. března",
+    "c": "31. března",
+    "d": "2. dubna",
+    "e": "7. dubna"
+   },
+   "spravne": "d",
+   "vysvetleni": "+ § 269 odst. 1 z. o. k. + 1103 odst. 2 obč. zák.\n\n*Jedná se o akcie na jméno, která se převádí rubopisem (§ 269 odst. 1 z. o. k.), a současně o cenný papír na řad (§ 263 odst. 3 z. o. k.), k němuž se vlastnické právo převádí rubopisem (§ 1103 odst. 2 obč. zák.). Jako správná odpověď bylo uznáno uvedení buď§ 269 odst. 1 z. o. k. nebo § 1103 odst. 2 obč. zák.*"
+  },
+  {
+   "c": 14,
+   "typ": "open",
+   "text": "Společenská smlouva společnosti Krásné vyhlídky, s. r. o., která provozuje tři penziony na Šumavě, obsahuje mimo obligatorní náležitosti jen ujednání o tom, že se dědění podílu, jakož i jeho přechod na právního nástupce, zakazuje. Po smrti paní Krásné, jedné ze společnic společnosti Krásné vyhlídky, s. r. o., se na společnost obrátil její jediný dědic a syn pan Krásný s tím, že ujednání společenské smlouvy o tom, že se dědění podílu zakazuje, je absolutně neplatné pro rozpor se zákonem, a proto žádá, aby byl zapsán do seznamu společníků. Na to mu společnost odpověděla, že se mýlí, že ujednání ve společenské smlouvě je platné, a že proto jako dědic zemřelé společnice nemá vůči společnosti žádná práva.\n\n**Je ujednání společenské smlouvy o zákazu dědění podílu v souladu s právem? Odpovězte „ano“, nebo „ne“ a uveďte hlavní argument na podporu Vašeho závěru spolu s konkrétním zákonným ustanovením, popřípadě ustanoveními, o která svůj závěr opíráte.** *Neuvažujte o jiných okolnostech dědického práva, ani o jiných skutkových okolnostech*.",
+   "reseni": "ANO + § 42 odst. 1 z. o. k.*\n\n*Ujednání o zákazu dědění podílu zde nijak nevybočuje z možnosti, kterou dává § 42 odst. 1 z. o. k.*"
+  },
+  {
+   "c": 15,
+   "typ": "abcd",
+   "text": "Dodavatelská společnost ČOKO, a. s., a výrobní společnost PRALINKY, s. r. o., spolu jednaly o finálním znění smlouvy o dodávce surovin pro výrobu, konkrétně o dodávce 10 tun vysoce kvalitní hořké čokolády. Společnost ČOKO, a. s., ve své nabídce odkázala na své obchodní podmínky a připojila jejich text ke znění návrhu smlouvy doručeného společnosti PRALINKY, s. r. o. Společnost PRALINKY, s. r. o., v reakci na nabídku společnosti ČOKO, a. s., připojila k návrhu smlouvy své vlastní obchodní podmínky a do textu smlouvy, který zaslala zpět společnosti ČOKO, a. s. doplnila odkaz na své obchodní podmínky. V tomto znění byla smlouva následně podepsána zástupci obou společností.\n\nObchodní podmínky ČOKO, a. s., stanoví lhůtu splatnosti za dodané zboží, která činí 14 dní od doručení faktury za dodané zboží. Obchodní podmínky PRALINKY, s. r. o., stanoví lhůtu splatnosti za odebrané zboží, která činí 7 dní od doručení faktury za dodané zboží. Samotný text uzavřené smlouvy o splatnosti mlčí.\n\nJaká bude splatnost dle smlouvy?\n\n**Vyberte jednu nejvhodnější odpověď z výše nabízených variant a uveďte konkrétní zákonné/á ustanovení, o které/á svůj závěr opíráte.** *Neuvažujte přitom o jiných skutkových okolnostech a případných vadách smlouvy. Nezabývejte se dalšími okolnostmi vyjednávání. Vzor vyplnění odpovědi: a) + § 47 z. o. k. c) + § 21 obč. zák. + § 22 obč. zák.*",
+   "moznosti": {
+    "a": "14 dní od doručení faktury.",
+    "b": "7 dní od doručení faktury.",
+    "c": "30 dní od doručení faktury.",
+    "d": "Bez zbytečného odkladu po doručení faktury."
+   },
+   "spravne": "b",
+   "vysvetleni": "+ § 1751 odst. 2 obč. zák.\n\n*Pravidlo o střetu obchodních podmínek je vedeno snahou o zachování jejich platnosti, pokud se vůle o smlouvě jednajících stran dostatečně určitě setká. V popsaném případě nebylo sporu o tom, že bylo řádně odkázáno na obchodní podmínky a obě strany chtěly sjednat lhůtu splatnosti – v tomto ohledu nebyl v podmínkách rozpor (§ 1751 odst. 2 obč. zák.). Ze stejného pravidla pak plyne, že rozpor byl v délce doby splatnosti, nicméně průsečíkem obou návrhů (tj. shodou v projevech vůle) bylo ujednat 7 dní, tedy splatnost, která si neodporuje.*"
+  },
+  {
+   "c": 16,
+   "typ": "abcd",
+   "text": "**Které z těchto tvrzení týkajících se sídla podnikatele je správné? Vyberte jednu nejvhodnější odpověď z níže nabízených variant.**",
+   "moznosti": {
+    "a": "Právní důvod užívání prostor, v nichž je umístěno sídlo veřejné obchodní společnosti, musí být společnost schopna doložit po dobu prvních 3 let své existence.",
+    "b": "Změna sídla společnosti s ručením omezeným je vždy v působnosti valné hromady.",
+    "c": "Sídlem podnikající fyzické osoby je výlučně její bydliště.",
+    "d": "Zapsané sídlo může být odlišné od sídla skutečného.",
+    "e": "Sídlo podnikatele může být umístěno v bytě pouze se souhlasem společenství vlastníků jednotek."
+   },
+   "spravne": "d",
+   "vysvetleni": "/\n\n*Varianta a) není správná (tj. tvrzení je nepravdivé), protože takové pravidlo právní řád neobsahuje, naopak platí § 14 odst. 3 rejstř. z., a zapsaná osoba musí mít právní důvod užívání prostor po celou dobu, po kterou jsou tyto prostory zapsané ve veřejném rejstříku jako její sídlo. Varianta b) není správná (tj. tvrzení je nepravdivé), protože změnu sídla mohou mít v kompetenci i např. společníci [§ 190 odst. 2 písm. a) z. o. k.]. Varianta c) není správná (tj. tvrzení je nepravdivé), protože § 429 odst. 1 obč. zák. předpokládá i jiné možné sídlo. Varianta d) je správná (tj. tvrzení je pravdivé), protože to výslovně předpokládají § 137 a § 429 odst. 2 obč. zák. Varianta e) není správná (tj. tvrzení je nepravdivé), protože § 136 odst. 1 věta druhá obč. zák. tento souhlas nevyžaduje.*"
+  },
+  {
+   "c": 17,
+   "typ": "abcd",
+   "text": "Důsledkem porušení obecného pravidla pro ochranu slabší strany při hospodářském styku s podnikatelem (také označovaného jako generální klauzule ochrany slabší strany) upraveného v občanském zákoníku je zásadně:\n\n**Vyberte jednu nejvhodnější odpověď z výše nabízených variant a v odpovědi uveďte, jaké ustanovení (s přesností na odstavec) občanského zákoníku toto obecné pravidlo (generální klauzuli) obsahuje.**",
+   "moznosti": {
+    "a": "relativní neplatnost porušujícího právního jednání.",
+    "b": "absolutní neplatnost porušujícího právního jednání.",
+    "c": "platnost porušujícího právního jednání a možnost slabší strany domáhat se náhrady vzniklé újmy.",
+    "d": "relativní neúčinnost porušujícího právního jednání a možnost."
+   },
+   "vysvetleni": "*Vzor vyplnění odpovědi: § 382 obč. zák. + d/*\n\n– § 433 odst. 1 obč. zák. + a/*\n\n*Zákon v § 433 odst. 1 obč. zák. předpokládá v rámci zachování hospodářské rovnováhy při jednání s podnikatelem ochranu slabší strany – toto ustanovení se někdy označuje také jako generální klauzule. Protože se však jedná o pravidlo regulující vztah mezi podnikatelem a slabší stranou v rámci hospodářského styku, předpokládá se současně při ochraně práv slabší strany její aktivita. Proto je zásadním důsledkem porušení § 433 obč. zák. neplatnost relativní, které je třeba se dovolat, nikoliv jiné zmíněné důsledky. Výrazem „zásadně“ se přitom v právním textu rozumí „zpravidla/nikoli bezvýjimečně“.*",
+   "spravne": "a"
+  },
+  {
+   "c": 18,
+   "typ": "abcd",
+   "text": "Které z těchto tvrzení týkajících se kmenového listu není správné? Vyberte jednu nejvhodnější odpověď z níže nabízených variant.**",
+   "moznosti": {
+    "a": "Kmenový list je účastnickým cenným papírem.",
+    "b": "Kmenový list je cenným papírem, jehož převoditelnost lze omezit, nikoli však vyloučit.",
+    "c": "Kmenový list je cenným papírem na řad.",
+    "d": "Kmenový list je cenným papírem, který nemůže být přijat k obchodování na regulovaném trhu.",
+    "e": "Kmenový list je zastupitelným cenným papírem."
+   },
+   "spravne": "b",
+   "vysvetleni": "– b/*\n\n*Varianta a) není správná (tj. tvrzení je pravdivé), kmenový list je účastnickým cenným papírem, představuje účast (podíl) ve společnosti (§ 137 odst. 2 z. o. k.). Varianta b) je správná (tj. tvrzení je nepravdivé), protože z § 137 odst. 2 z. o. k. plyne, že převoditelnost kmenového listu nelze ani omezit, ani vyloučit. Varianta c) není správná (tj. tvrzení je pravdivé), jelikož z § 137 odst. 3 z. o. k. plyne, že se o*\n\n*cenný papír na řad jedná. Varianta d) není správná (tj. tvrzení je pravdivé) s ohledem na znění § 137 odst. 4 z. o. k. Varianta e) není správná (tj. tvrzení je pravdivé) s ohledem na znění § 516 obč. zák.*"
+  },
+  {
+   "c": 19,
+   "typ": "abcd",
+   "text": "**Které z těchto tvrzení týkajících se zprávy o vztazích je správné? Vyberte jednu nejvhodnější odpověď z níže nabízených variant.**",
+   "moznosti": {
+    "a": "Zprávu o vztazích vyhotovuje každoročně statutární orgán ovládající nebo řídící osoby.",
+    "b": "Každý společník ovládané kapitálové společnosti může navrhnout soudu přezkum zprávy o vztazích znalcem.",
+    "c": "Zpráva o vztazích je nástrojem ochrany ovládaných obchodních korporací, jejich společníků, resp. členů a věřitelů.",
+    "d": "Ovládající, resp. řídící osoba povinně ukládá zprávu o vztazích do sbírky listin.",
+    "e": "Zprávu o vztazích vyhotovuje každoročně statutární orgán ovlivněné osoby."
+   },
+   "spravne": "c",
+   "vysvetleni": "Varianta a) není správná (tj. tvrzení je nepravdivé), s ohledem na § 82 odst.1 z. o. k. Varianta b) není správná (tj. tvrzení je nepravdivé), s ohledem na § 85 odst.2 z. o. k. Varianta c) je správná (tj. tvrzení je pravdivé), protože cílem této zprávy je chránit všechny stakeholdery obchodní korporace, mezi které spadají jak společníci, resp. členové obchodní korporace, tak její věřitelé. Varianta d) není správná (tj. tvrzení je nepravdivé), s ohledem na § 83 odst.4 z. o. k. a § 84 odst. 2 z. o. k. Varianta e) není správná (tj. tvrzení je nepravdivé), s ohledem na § 82 odst.1 z. o. k."
+  },
+  {
+   "c": 20,
+   "typ": "abcd",
+   "text": "**Které z těchto tvrzení týkajících se projektu přeměny je správné? Vyberte jednu nejvhodnější odpověď z níže nabízených variant.**",
+   "moznosti": {
+    "a": "Projekt přeměny vyhotovují všechny osoby zúčastněné na přeměně.",
+    "b": "Projekt přeměny ukládá do sbírky listin pouze nástupnická společnost.",
+    "c": "Přeměna nabývá účinnosti schválením projektu přeměny všemi společnostmi zúčastněnými na přeměně.",
+    "d": "Projekt přeměny musí mít vždy formu notářského zápisu.",
+    "e": "V kapitálových společnostech lze projekt přeměny nahradit vyhotovením zprávy o přeměně."
+   },
+   "spravne": "a",
+   "vysvetleni": "/\n\n*Varianta a) je správná (tj. tvrzení je pravdivé), s ohledem na § 15 odst. 1 zákona o přeměnách. Varianta b) není správná (tj. tvrzení je nepravdivé), s ohledem na § 33 zákona o přeměnách.*\n\n*Varianta c) není správná (tj. tvrzení je nepravdivé), s ohledem na § 59 zákona o přeměnách. Varianta d) není správná (tj. tvrzení je nepravdivé), s ohledem na § 15 odst. 4 zákona o přeměnách. Varianta e) není správná (tj. tvrzení je nepravdivé), s ohledem na § 24 zákona o přeměnách.*"
+  }
+ ]
+}

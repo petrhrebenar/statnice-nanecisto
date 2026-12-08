@@ -1,0 +1,71 @@
+{
+ "obor": "ustavko",
+ "datum": "2023-02-24",
+ "typ": "KLP",
+ "nazev": "Pl. ÚS 16/14",
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Rozbor rozhodnutí Ústavního soudu **Pl. ÚS 16/14**. Text rozhodnutí není součástí zadání, najdete jej v databázi [NALUS](https://nalus.usoud.cz).",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "open",
+   "text": "Uveďte, který orgán Ústavního soudu rozhoduje o ústavní stížnosti a jakým způsobem postupuje, pokud navrhovatel spojí s ústavní stížností návrh na zrušení právního předpisu, jehož uplatněním nastala skutečnost, která je předmětem ústavní stížnosti. Odpověď spojte s odkazem na příslušná ustanovení ústavního pořádku či zákona. (2 body)",
+   "reseni": "*O ústavní stížnosti v zásadě rozhoduje senát Ústavního soudu podle § 15 odst. 1 ZoÚS.*\n\n*V případě podání návrhu na zrušení právního předpisu podle § 74 ZoÚS senát podle § 78 odst. 1 ZoÚS řízení přeruší a návrh na zrušení právního předpisu postoupí plénu k rozhodnutí podle čl. 87 odst. 1 písm. a) nebo b) Ústavy.*"
+  },
+  {
+   "c": 2,
+   "typ": "open",
+   "text": "Vysvětlete stručně, co bylo obsahem zákonné úpravy, která byla v daném případě napadena stěžovatelem. (2 body)",
+   "reseni": "*Stěžovatel brojil proti § 34 odst. 5 školského zákona, který ve věci přijímání dětí k předškolnímu vzdělávání stanoví povinnost dodržet podmínky stanovené zvláštním právním předpisem.*\n\n*Tímto zvláštním právním předpisem je v kontextu daného případu zákon o ochraně veřejného zdraví, a to v § 50, který stanoví, že „zařízení poskytující péči o dítě do 3 let věku v denním režimu nebo předškolní zařízení mohou přijmout pouze dítě, které se podrobilo stanoveným pravidelným očkováním, má doklad, že je proti nákaze imunní nebo se nemůže očkování podrobit pro trvalou kontraindikaci.“, tj. ustanovení § 50 zákona o ochraně veřejného zdraví stanoví jako podmínku pro přijetí dítěte do předškolního zařízení podrobení se stanoveným pravidelným očkováním, ledaže má dítě doklad, že je proti nákaze imunní nebo se nemůže očkování podrobit pro trvalou kontraindikaci.*"
+  },
+  {
+   "c": 3,
+   "typ": "open",
+   "text": "Co myslí Ústavní soud požadavkem „úzké vazby“ mezi ústavní stížností napadeným rozhodnutím nebo jiným zásahem orgánu veřejné moci a ustanovením právního předpisu navrženého ke zrušení. O jaké ustanovení ZoÚS ho opírá? Co je účelem tohoto požadavku? (2 body)",
+   "reseni": "*Mezi ústavní stížností napadeným rozhodnutím nebo jiným zásahem orgánu veřejné moci a ustanovením právního předpisu navrženého ke zrušení musí existovat úzká vazba v tom smyslu, že nebýt napadeného ustanovení právního předpisu, nebylo by vydáno ani napadené rozhodnutí nebo uskutečněn jiný zásah orgánu veřejné moci, což vyplývá z § 74 ZoÚS. Účelem tohoto požadavku je omezit okruh osob aktivně legitimovaných k podání návrhu na zrušení právního předpisu a bránit možnému zahlcení Ústavního soudu návrhy na kvazi abstraktní kontrolu ústavnosti.*"
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "Vysvětlete, jak toto pravidlo „úzkého vztahu“ Ústavní soud aplikoval v daném případě. Jaké procesní důsledky způsobuje, pokud uvedené pravidlo není naplněno (ve své odpovědi uveďte konkrétní ustanovení zákona, o která se opíráte)? (2 body)",
+   "reseni": "*Ústavní soud s ohledem na předmět sporu (navrhovatel se domáhá zrušení rozhodnutí ředitele mateřské školy, na základě kterých nebyl přijat do mateřské školy pro nesplnění podmínek § 50 zákona o ochraně veřejného zdraví) v případě § 34 odst. 5 školského zákona neshledal aktivní*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12\n\n*legitimaci ve vztahu k části \"Zařízení poskytující péči o dítě do 3 let věku v denním režimu\" tohoto ustanovení. Naopak ji dovodil ve vztahu k části „předškolní zařízení mohou přijmout pouze dítě, které se podrobilo stanoveným pravidelným očkováním, má doklad, že je proti nákaze imunní nebo se nemůže očkování podrobit pro trvalou kontraindikaci“ téhož ustanovení. Ve vztahu k ustanovení § 34 odst. 5 školského zákona pak aktivní legitimace nebyla shledána vůbec.*\n\n*Nenaplnění pravidla úzkého vztahu znamená, že návrh je v daném rozsahu podán osobou zjevně neoprávněnou, tj. není možné v daném rozsahu přistoupit k meritornímu přezkumu. Vada nedostatku aktivní procesní legitimace navrhovatele povede k odmítnutí návrhu co do rozsahu směřujícímu proti ustanovením, vůči nimž nebylo naplněno pravidlo úzkého vztahu [srov. § 43 odst. 1 písm. c) ve spojení s ustanovením § 43 odst. 2 písm. b) ZoÚS.*"
+  },
+  {
+   "c": 5,
+   "typ": "open",
+   "text": "Uveďte s odkazem na příslušná ustanovení Listiny základních práv a svobod alespoň čtyři základní práva či ústavní principy, s nimiž navrhovatel považoval napadenou právní úpravu za rozpornou. (1 bod)",
+   "reseni": "*Navrhovatel namítal porušení:*\n\n• *práva na předškolní vzdělání jako součásti práva na vzdělání podle čl. 33 odst. 1 LZPS;*\n\n• *práva na osobní integritu podle čl. 7 odst. 1 LZPS;*\n\n• *práva dítěte na svobodný a informovaný souhlas podle čl. 26 Úmluvy o lidských právech a biomedicíně;*\n\n• *svobody myšlení a svědomí podle čl. 15 LZPS;*\n\n• *svobody projevovat víru a náboženství podle čl. 16 LZPS;*\n\n• *práva na respektování soukromého života a rodinného života podle čl. 10 LZPS;*\n\n• *práva na ochranu rodičovství podle čl. 32 LZPS;*\n\n• *zákazu diskriminace podle čl. 3 odst. 1 LZPS;*\n\n• *práva na ochranu zdraví podle čl. 31 LZPS*\n\n• *principu legality, resp. stanovení mezí základních práv zákonem podle čl. 4 odst. 2 LZPS.*"
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "Uveďte, jakým způsobem se Ústavní soud vypořádal s námitkou porušení principu stanovení mezí základních práv zákonem podle čl. 4 odst. 2 LZPS, kterou stěžovatel směřoval proti způsobu stanovení samotné povinnosti podrobit se povinnému očkování. Vysvětlete v tomto kontextu, co znamená postup *ultra petitum*. (2 body)",
+   "reseni": "*Ústavní soud uvedené námitce nepřisvědčil, neboť tato směřuje proti § 46 odst. 1 zákona o ochraně veřejného zdraví, který stanoví, že vymezené fyzické osoby jsou povinny podrobit se, v prováděcím právním předpisu upravených případech a termínech, stanovenému druhu pravidelného očkování. Prováděcím právním předpisem je podle § 108 odst. 1 zákona o ochraně veřejného zdraví vyhláška Ministerstva zdravotnictví. Navrhovatel však napadal pouze § 50 zákona o ochraně veřejného zdraví a § 34 odst. 5 školského zákona.*\n\n*Obecným východiskem rozhodování Ústavního soud je vázanost petitem návrhu. Postup* ultra petitum *by podle Ústavního soudu představoval v daném kontextu situaci, v níž by*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12\n\n*přezkoumával ve světle námitek navrhovatele též (nenapadené) ustanovení § 46 zákona o ochraně veřejného zdraví.*"
+  },
+  {
+   "c": 7,
+   "typ": "open",
+   "text": "Uveďte, jakého závěru dosáhl Ústavní soud v rámci posuzování přítomnosti zásahu do esenciálního obsahu práva na vzdělání a jaké důsledky pro materiální strukturu přezkumu ústavnosti by měl závěr opačný. (2 body)",
+   "reseni": "*ÚS neshledal v daném případě zásah do esenciálního obsahu (jádra) práva na vzdělání. Pokud by dospěl k opačnému závěru, pak standardním judikaturním přístupem by bylo posouzení přezkoumávané právní úpravy pomocí testu proporcionality. (1 bod)*"
+  },
+  {
+   "c": 8,
+   "typ": "open",
+   "text": "Vysvětlete, co znamená princip ústavně konformního výkladu, a uveďte, jakou roli sehrál v argumentaci týkající se zásahu do podstaty a smyslu práva na vzdělání. (2 body)",
+   "reseni": "*Princip ústavně-konformního vykladu znamená, že v situaci, kdy určité ustanovení právního předpisu umožňuje dvě různé interpretace, přičemž jedna je v souladu s ústavním pořádkem a druhá je s ním v rozporu, není dán důvod zrušení tohoto ustanovení. Při aplikaci daného právního předpisu je úkolem všech vykonavatelů veřejné moci interpretovat a aplikovat jej ústavně konformním způsobem.*\n\n*V daném případě využil Ústavní soud princip ústavně konformního výkladu v reakci na argument veřejné ochránkyně práv, která ve svém vyjádření namítala, že napadené ustanovení navozuje nerovné postavení dětí s trvalou kontraindikací a dětí, jimž dočasná kontraindikace rovněž znemožnila podstoupit povinné očkování, a to s poukazem na případy kontraindikací, které materiálně odpovídají trvalým kontraindikacím, ale nejsou takto označeny. Vzniklá nerovnost pak může představovat zásah do podstaty a smyslu práva na vzdělání. Ústavní soud však konstatoval, že při výkladu napadeného § 50 zákona o ochraně veřejného zdraví, resp. při posuzování naplnění podmínky trvalé kontraindikace pro výjimku z povinnosti podrobení se povinnému očkování k přijetí do předškolního zařízení, musí být dbáno na to, aby zde nevznikala nerovnost mezi dětmi, kterým z dlouhodobého hlediska brání jejich zdravotní stav podání příslušné očkovací látky (tedy materiální hledisko), a to bez ohledu na to, zda je termín \"trvalá kontraindikace\" výslovně (formálně) uveden v příslušném potvrzení poskytovatele zdravotních služeb. (1 bod)*"
+  },
+  {
+   "c": 9,
+   "typ": "open",
+   "text": "Uveďte, jaký legitimní cíl spatřoval Ústavní soud za sledovaný napadenou právní úpravou, a jaký ústavní princip, spojovaný zejména s oblastí sociálních práv, stál v jádru argumentace vztahující se posouzení racionality zvoleného prostředku v rámci 4. kroku testu rozumnosti. Vysvětlete, mezi jakými skupinami osob se podle Ústavního soudu tento princip v daném případě projevuje. (3 body)",
+   "reseni": "*Ústavní soud považoval za legitimní cíl sledovaný napadenou právní úpravou ochranu veřejného zdraví.*\n\n*Jádro argumentace v rámci 4. kroku testu rozumnosti bylo opřeno o princip solidarity.*\n\n*V obecném kontextu se jedná o solidaritu mezi osobami, kteří podstupují určité riziko plynoucí z očkování, aby ochránili zdraví celé společnosti, a to včetně té skupiny osob, která nemohla*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12\n\n*být očkována z vážných, zejména zdravotních důvodů, popř. vakcinace v jejich případě nedosáhla požadovaného efektu. Analogické platí pro postavení dětí v předškolním vzdělávání.*"
+  },
+  {
+   "c": 10,
+   "typ": "open",
+   "text": "Vysvětlete, jakým způsobem odlišné stanovisko soudkyně Kateřiny Šimáčkové upozorňuje na odlišný standard přezkumu garancí práva na vzdělání mezi LZPS a Evropskou úmluvou o ochraně lidských práv. Jakou kritickou implikaci z uvedené odlišnosti Kateřina Šimáčková dovozuje při svém hodnocení rozhodnutí a jeho odůvodnění? (2 body)",
+   "reseni": "*Soudkyně Kateřina Šimáčková upozorňuje, že právo na vzdělání je zakotveno také v evropské Úmluvě o ochraně lidských práv a základních svobod - čl. 2 Dodatkového protokolu k Úmluvě. K přezkumu naplnění garancí práva na vzdělání však ESLP nepoužívá test racionality, ale standardní test poměřování protichůdných zájmů (test proporcionality). Ústavní soud by se proto podle Šimáčkové měl zabývat nejen otázkou možného porušení LZPS, ale také Úmluvy coby součásti ústavního pořádku, což nález nečiní.*"
+  }
+ ]
+}

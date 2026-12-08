@@ -1,18 +1,232 @@
 {
  "terminy": {
+  "obchod": [
+   {
+    "datum": "2026-04-10",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2026-02-13",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-10-31",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-09-05",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-04-11",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-03-14",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-11-01",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-05-31",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-04-12",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   }
+  ],
   "sprava": [
    {
     "datum": "2026-11-13",
-    "nazev": "Konec tahání Cessny z bláta traktorem",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2026-05-22",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2026-01-16",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-10-17",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-05-09",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-03-21",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-01-24",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-10-18",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-04-26",
+    "nazev": null,
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-02-23",
+    "nazev": null,
     "typ": "SZZk",
     "uspesnost": null
    }
   ],
   "trest": [
    {
+    "datum": "2026-09-04",
+    "nazev": "Divoká jízda z Letné",
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2026-05-15",
+    "nazev": "Divadelní představení se špatným koncem",
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
     "datum": "2026-03-13",
     "nazev": "Eduardovy patálie",
     "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-10-24",
+    "nazev": "Stíny nádražní haly",
+    "typ": "KLP",
+    "uspesnost": null
+   },
+   {
+    "datum": "2025-03-28",
+    "nazev": "Pátek třináctého",
+    "typ": "KLP",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-11-08",
+    "nazev": "Příležitost dělá zloděje",
+    "typ": "SZZk",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-09-13",
+    "nazev": "Případ Květy - holky rohypnolky",
+    "typ": "KLP",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-06-07",
+    "nazev": "Ziskuchtiví studenti",
+    "typ": "KLP",
+    "uspesnost": null
+   },
+   {
+    "datum": "2024-04-05",
+    "nazev": "Pistolník Adam",
+    "typ": "KLP",
+    "uspesnost": null
+   }
+  ],
+  "ustavko": [
+   {
+    "datum": "vzor-2",
+    "nazev": "Pl. ÚS 14/01",
+    "typ": "KLP (vzor)",
+    "uspesnost": null
+   },
+   {
+    "datum": "vzor-1",
+    "nazev": "Pl. ÚS 43/93",
+    "typ": "KLP (vzor)",
+    "uspesnost": null
+   },
+   {
+    "datum": "2023-05-05",
+    "nazev": "nález I. ÚS 2617/15",
+    "typ": "KLP",
+    "uspesnost": null
+   },
+   {
+    "datum": "2023-03-24",
+    "nazev": "usnesení Pl. ÚS 4/13",
+    "typ": "KLP",
+    "uspesnost": null
+   },
+   {
+    "datum": "2023-02-24",
+    "nazev": "Pl. ÚS 16/14",
+    "typ": "KLP",
+    "uspesnost": null
+   },
+   {
+    "datum": "2022-09-12",
+    "nazev": "Pl. ÚS 32/15",
+    "typ": "KLP",
+    "uspesnost": null
+   },
+   {
+    "datum": "2022-05-13",
+    "nazev": "Pl. ÚS 7/15",
+    "typ": "KLP",
+    "uspesnost": null
+   },
+   {
+    "datum": "2022-04-08",
+    "nazev": "Pl. ÚS 39/17",
+    "typ": "KLP",
+    "uspesnost": null
+   },
+   {
+    "datum": "2022-03-11",
+    "nazev": "Pl. ÚS 21/17",
+    "typ": "KLP",
     "uspesnost": null
    }
   ]

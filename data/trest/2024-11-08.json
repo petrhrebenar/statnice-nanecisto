@@ -1,0 +1,152 @@
+{
+ "obor": "trest",
+ "datum": "2024-11-08",
+ "typ": "SZZk",
+ "nazev": "Příležitost dělá zloděje",
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Osmnáctiletý Mirek šel domů ze školy, když si povšimnul, že na verandě jednoho z domů je položená otevřená luxusně vypadající kabelka, ve které uviděl i peněženku. Napadlo jej, že by toho mohl využít a přilepšit si ke studiu. Ohlédl se, zda jej nikdo nesleduje, a zkusil na zahradu vstoupit brankou, která však byla zamčená. Mrštně se tedy přehoupl přes metr a půl vysoký plot, popadl kabelku, přeskočil zpět na ulici a běžel pryč. Doma pak v kabelce nalezl na první pohled cenný šperk a v peněžence pak také hotovost ve výši 10 000 Kč a dvě platební karty. Jelikož pro kabelku a šperk neměl žádné využití, rozhodl se, že zkusí kabelku prodat v nedaleké zastavárně. Zastavárníkovi Šimonovi bylo velmi podezřelé, že by tak mladý chlapec vlastnil luxusní kabelku a šperk, jejichž hodnotu jako zkušený zastavárník vyčíslil na 200 000 Kč v případě šperku a 30 000 Kč v případě kabelky. Rozhodl se, že na Mirka zatlačí, aby mu přiznal, odkud tyto věci má, aby s ním pak vyjednal nižší výkupní cenu. Mirek se mu nakonec přiznal, že věci odcizil, načež Šimon od něj kabelku i šperk odkoupil za celkem 10 000 Kč, načež obě věci obratem prodal za 150 000 Kč. Hodnota šperku byla následně odborným vyjádřením vyčíslena na částku 200 000 Kč a hodnota kabelky na částku 30 000 Kč, tedy v souladu s vlastním Šimonovým vyčíslením.",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "open",
+   "text": "Trestněprávně posuďte Mirkovo jednání. Odůvodněte.",
+   "reseni": "**Mirek se dopustil přečinu porušování domovní svobody podle § 178 odst. 1, 2 tr. zákoníku v jednočinném souběhu s přečinem krádeže podle § 205 odst. 1 písm. b), odst. 3 tr. zákoníku a přečinem neoprávněného opatření, padělání a pozměnění platebního prostředku podle § 234 odst. 1 tr. zákoníku.**\n\nMirek se dopustil celkem tří přečinů jedním skutkem, tj. v jednočinném souběhu. Pokud jde o přečin porušování domovní svobody, domovní svoboda je chráněna taktéž ve vztahu k zahradě. Domem je nejen vlastní bezprostředně obývaný dům, ale i všechny ostatní uzavřené prostory, které tvoří příslušenství domu, jako jsou půda, sklep, ostatní vedlejší místnosti, uzavřený dvůr nebo právě přilehlá ohrazená zahrada, pokud slouží k bydlení (viz rozhodnutí č. 16/1993 Sb. rozh. tr.). Mirek tedy neoprávněně vnikl do obydlí jiného ve smyslu § 178 odst. 1 tr. zákoníku. Plot o výšce 150 cm pak představuje překážku, jejímž účelem je zabránit vniknutí ve smyslu § 178 odst. 2 tr. zákoníku. Mirek jednal v úmyslu přímém, jelikož chtěl porušit zájem chráněný trestním zákoníkem na ochraně nedotknutelnosti obydlí.\n\nPřečinu krádeže se Mirek dopustil tím, že si přisvojil cizí věc tím, že se jí zmocnil, takový čin spáchal vloupáním, a způsobil tak na cizím majetku větší škodu. Vloupáním se podle § 121 tr. zákoníku rozumí vniknutí do uzavřeného prostoru lstí, nedovoleným překonáním uzamčení nebo překonáním jiné jistící překážky s použitím síly. Mirek konkrétně nedovoleně překonal jinou jistící překážku s použitím síly, a to přelezením oplocení. Oplocený pozemek je považován za uzavřený prostor ve smyslu § 121 tr. zákoníku. Svým jednáním pak způsobil větší škodu ve smyslu § 138 odst. 1 písm. c) tr. zákoníku, tj. škodu ve výši nejméně 100 000 Kč. Mirek také v tomto případě jednal nejméně ve vztahu k základní skutkové podstatě podle § 205 odst. 1 písm. b) tr. zákoníku v úmyslu přímém, neboť svým jednáním chtěl porušit zájem chráněný trestním zákoníkem na ochraně cizího majetku. Ve vztahu ke způsobení větší škody podle § 205 odst. 3 tr. zákoníku postačuje nedbalostní forma zavinění [§ 17 písm. a) tr. zákoníku], přičemž nejméně forma vědomé nedbalosti zde dána byla (kabelka vypadala luxusně, srov. k tomu usnesení Nejvyššího soudu ze dne 27. 4. 2011, sp. zn. 3 Tdo 541/2011).\n\nJelikož Mirek odcizil kabelku, v níž byly též platební karty, dopustil se též přečinu neoprávněné opatření, padělání a pozměnění platebního prostředku podle § 234 odst. 1 tr. zákoníku, když sobě bez souhlasu oprávněného uživatele opatřil platební prostředek, který umožňuje výběr hotovosti nebo převod peněžních prostředků, a který náleží jinému. Po subjektivní stránce pak jednal ve formě úmyslu nepřímého, když musel být srozuměn s tím, že se v kabelce, resp. v peněžence, může platební prostředek nacházet.\n\nV případě všech sbíhajících se trestných činů jde o přečin (§ 14 odst. 2 tr. zákoníku)."
+  },
+  {
+   "c": 2,
+   "typ": "open",
+   "text": "Trestněprávně posuďte Šimonovo jednání. Odůvodněte.",
+   "reseni": "**Šimon se dopustil zločinu legalizace výnosů z trestné činnosti podle § 216 odst. 1 alinea 1, odst. 3 písm. b), c) tr. zákoníku.**\n\nŠimon na sebe převedl věc, která je výnosem z trestné činnosti spáchané na území České republiky. Konkrétně kabelku a šperk. Jednalo se o bezprostřední výnos ve smyslu § 135b odst. 2 tr. zákoníku. Tím, že Šimon ještě před odkoupením věděl, že jde o věci kradené, jednal ve formě úmyslu přímého, neboť chtěl porušit zájem chráněný trestním zákoníkem na ochraně cizího majetku.\n\nS přihlédnutím k hodnotě šperku (200 000 Kč) se trestného činu dopustil na věci větší hodnoty a získal pro sebe svým jednáním větší prospěch ve smyslu § 216 odst. 3 písm. b), c) tr. zákoníku a § 138 odst. 1 písm. c), odst. 2 tr. zákoníku, když posléze věci prodal za 150 000 Kč. Celkový čistý prospěch tudíž představoval částku 140 000 Kč.  Po subjektivní stránce jednal Šimon ve\n\nformě úmyslu přímého, neboť jak vyplývá ze zadání, šlo o zkušeného zastavárníka, který hodnotu šperku vyčíslil na částku, která pak také odpovídala závěrům odborného vyjádření.\n\nSpáchaný trestný čin je zločinem (§ 14 odst. 3 tr. zákoníku)."
+  },
+  {
+   "c": 3,
+   "typ": "open",
+   "text": "Trestněprávně posuďte Šimonovo jednání, pakliže by Mirkovi nebylo osmnáct, nýbrž čtrnáct let. Odůvodněte.",
+   "reseni": "**Šimon by se v takovém případě dopustil přečinu zatajení věci podle § 219 odst. 1 tr zákoníku.**\n\nMirek by v takovém případě nebyl s přihlédnutím k § 25 tr. zákoníku trestně odpovědný. Pakliže by tedy věci byly odcizeny trestně neodpovědným pachatelem, nejednalo by se o výnos z trestné činnosti ve smyslu § 135b tr. zákoníku a nedošlo by tedy k naplnění znaků skutkové podstaty trestného činu legalizace výnosů z trestné činnosti. Šimon by tudíž mohl být trestně odpovědný pouze pro přečin zatajení věci podle § 219 odst. 1 tr. zákoníku, neboť si přisvojil cizí věc nikoli nepatrné hodnoty, která se dostala do jeho moci jinak bez přivolení osoby oprávněné. Šimon by jednal ve formě úmyslu přímého, jelikož chtěl svým jednáním porušit zájem na ochraně cizího majetku."
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "V Šimonově věci byl dán důvod nutné obhajoby a byl mu ustanoven obhájce, který se však i přes řádné a včasné vyrozumění opakovaně bez omluvy nedostavoval k hlavnímu líčení a ani nezajistil účast svého zástupce. Jak má soud postupovat, aby zajistil rychlé a řádné projednání věci? Odůvodněte.",
+   "reseni": "**Předseda senátu usnesením rozhodne podle § 40a odst. 1 tr. řádu za použití § 37a odst. 1 písm. b) tr. zákoníku o zproštění ustanoveného obhájce povinnosti obhajování. Před rozhodnutím umožní obviněnému a obhájci, aby se k věci vyjádřili.**\n\nPodle § 40a odst. 1 tr. řádu z důvodů uvedených v § 37a odst. 1 nebo 2 nebo nevykonává-li ustanovený obhájce delší dobu obhajobu, předseda senátu a v přípravném řízení soudce i bez návrhu rozhodne o zproštění ustanoveného obhájce povinnosti obhajování; před rozhodnutím umožní obviněnému a obhájci, aby se k věci vyjádřili.\n\nPodle § 37a odst. 1 písm. b) tr. řádu je důvodem takového postupu, že se obhájce opakovaně nedostaví k úkonům trestního řízení, při nichž je jeho účast nezbytná, ani nezajistí účast svého zástupce, ačkoliv byl řádně a včas o takových úkonech vyrozuměn.\n\nPodle § 202 odst. 4 tr. řádu v případech nutné obhajoby (§ 36) nelze konat hlavní líčení bez přítomnosti obhájce. Ze zadání vyplývá, že šlo o obhájce ustanoveného, a to z důvodu vzniku důvodu nutné obhajoby (§ 38 odst. 1 tr. řádu)."
+  },
+  {
+   "c": 5,
+   "typ": "open",
+   "text": "V hlavním líčení ve věci vedené proti Mirkovi bylo zjištěno, že již došlo k promlčení jeho trestní stíhání. Jak soud rozhodne? Odůvodněte.",
+   "reseni": "**Soud usnesením podle § 223 odst. 1 tr. řádu z důvodu uvedeného v § 11 odst. 1 písm. b) tr. řádu trestní stíhání zastaví.**\n\nPromlčení trestního stíhání je důvodem nepřípustnosti trestního stíhání ve smyslu § 11 odst. 1 písm. b) tr. řádu. Podle § 223 odst. 1 tr. řádu soud zastaví trestní stíhání, shledá-li za hlavního líčení, že tu je některá z okolností uvedených v § 11 tr. řádu.\n\nPodle § 225 odst. 1 tr. řádu je rozsudek subsidiární forma rozhodnutí ve věci samé, přednost má rozhodnutí o zastavení trestního stíhání podle § 223 odst. 1 tr. řádu, tudíž soud Mirka nezprostí obžaloby podle § 226 písm. e) tr. řádu, tedy z důvodu, že trestnost činu zanikla. Obžalovaný musí být v takovém usnesení navíc poučen, že má možnost ve lhůtě tří od oznámení usnesení prohlásit, že na projednání věci trvá (§ 11 odst. 4 tr. řádu); v takovém případě by se v trestním řízení pokračovalo, soud by rozhodl o vině obžalovaného (nebyl-li by důvod pro jiné rozhodnutí) a v případě, že by jej uznal vinným, neuložil by mu trest (§ 227 tr. řádu)."
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "Za účelem zjištění hodnoty odcizených věcí v době činu bylo ve věci vypracováno odborné vyjádření. Jakým způsobem soud v hlavním líčení provede důkaz tímto odborným vyjádřením? Odůvodněte.",
+   "reseni": "**Soud odborné vyjádření provede jako listinný důkaz podle § 213 tr. řádu, tj. předloží jej stranám k nahlédnutí podle § 213 odst. 1 tr. řádu a případně jej přečte podle § 213 odst. 2 tr. řádu, pokud to některá ze stran navrhne.**\n\nOdborné vyjádření není písemným posudkem znalce, nečte se podle § 211 odst. 5 tr. řádu, ale je listinným důkazem. Z tohoto důvodu se podle § 213 odst. 1 tr. řádu předloží stranám k nahlédnutí. Pakliže kterákoli ze stran navrhne přečtení uvedené listiny, je soud podle § 213 odst. 2 tr. řádu povinen při hlavním líčení takovou listinu přečíst."
+  },
+  {
+   "c": 7,
+   "typ": "abcd",
+   "text": "Proti obviněnému Petrovi bylo vedeno trestní řízení pro podezření ze zvlášť závažného zločinu loupeže podle § 173 odst. 1, 2 písm. c) tr. zákoníku. Petr zvažoval, že by v hlavním líčení prohlásil svou vinu. Zeptal se svého obhájce, jaký nejmírnější možný trest odnětí svobody by mu v takovém případě mohl být uložen. Ten mu správně odpověděl, že",
+   "uvod": "*Poznámka:*\n\n*1. U všech závěrů obsažených v odpovědích týkajících se subsumpce případu pod zákonné ustanovení musí být ustanovení přesně citováno (nejen jeho název, ale i číslo paragrafu, odstavce, písmeno, alinea).*\n\n*2. Při subsumpci musí být provedena konfrontace požadavků obsažených v zákonném ustanovení se skutkovým zjištěním (podobně jako to činí soud ve výroku rozsudku).*\n\n*3. Závěry obsažené v odpovědích musí být náležitě odůvodněny (např. třeba uvést, proč určité jednání posuzovat jako účastenství ve formě návodu a nikoli jako spolupachatelství).*\n\n**Teoretická část**\n\n*Poznámka: Teoretická část státní závěrečné zkoušky a klauzurní práce nijak přímo nenavazuje na zadání její praktické části.*",
+   "moznosti": {
+    "a": "nepodmíněný trest odnětí svobody v trvání 5 let,",
+    "b": "nepodmíněný trest odnětí svobody v trvání 1 roku,",
+    "c": "trest odnětí svobody v trvání 1 roku s podmíněným odkladem jeho výkonu na zkušební dobu v trvání 1 roku,",
+    "d": "trest odnětí svobody v trvání 3 let s podmíněným odkladem jeho výkonu na zkušební dobu v trvání 5 let."
+   },
+   "spravne": "c",
+   "vysvetleni": "Prohlášení viny může být důvodem mimořádného snížení trestu odnětí svobody podle § 58 odst. 2 písm. b) tr. zákoníku. Trestní sazba je u zvlášť závažného zločinu loupeže podle § 173 odst. 2 tr zákoníku stanovena na 5 až 12 let. Podle § 58 odst. 4 písm. c) tr. zákoníku nelze v takovém případě snížit trest odnětí svobody pod 1 rok. Podle § 82 odst. 1 tr. zákoníku *při podmíněném odsouzení stanoví soud zkušební dobu na jeden rok až pět let, nikoliv však na dobu kratší, než je délka podmíněně odloženého trestu odnětí svobody; zkušební doba počíná právní mocí rozsudku*."
+  },
+  {
+   "c": 8,
+   "typ": "abcd",
+   "text": "Petr měl v rejstříku trestů evidované jediné odsouzení pro zvlášť závažný zločin loupeže podle § 173 odst. 1, 2 písm. c) tr. zákoníku, které doposud nebylo zahlazeno. Senát okresního soudu, který projednával obžalobu podanou na Petra pro zločin vydírání podle § 175 odst. 1, 2 písm. c) tr. zákoníku, jehož se měl dopustit ještě před uvedenou loupeží, zvažoval, jaký trest by mu při uznání viny měl uložit. Správně by mělo jít o:",
+   "moznosti": {
+    "a": "samostatný trest,",
+    "b": "úhrnný trest,",
+    "c": "společný trest,",
+    "d": "souhrnný trest."
+   },
+   "spravne": "d",
+   "vysvetleni": "Jde o případ vícečinného souběhu, když pachatel více skutky spáchal několik trestných činů před tím, než byl soudem prvního stupně vyhlášen odsuzující rozsudek (případně doručen trestní příkaz) pro některý z nich. V tomto případě je každý ze sbíhajících se trestných činů\n\nřešen v samostatném trestním řízení. Ze zadání vyplývá, že Petr byl pro první trestný čin již pravomocně odsouzen, nic tudíž nebrání uložení souhrnného trestu podle § 43 odst. 2 tr. zákoníku."
+  },
+  {
+   "c": 9,
+   "typ": "abcd",
+   "text": "Proč čtrnáctiletý chlapec nemůže být nikdy trestně odpovědný? Z důvodu nenaplnění:",
+   "moznosti": {
+    "a": "obecného znaku trestného činu,",
+    "b": "typového znaku trestného činu,",
+    "c": "znaku skutkové podstaty trestného činu,",
+    "d": "materiálního znaku trestného činu."
+   },
+   "spravne": "a",
+   "vysvetleni": "Podle § 25 tr. zákoníku kdo v době spáchání činu nedovršil patnáctý rok svého věku, není trestně odpovědný. Věk pachatele patří mezi tzv. obecné znaky trestného činu, tj. znaky, které jsou společné pro všechny trestné činy. Jelikož chlapec v době činu ještě nedovršil 15. rok věku, nebude trestně odpovědný z důvodu chybějícího nenaplnění obecného znaku trestného činu. Ze zadání je zřejmé, že byly naplněny veškeré znaky skutkové podstaty trestného činu (neboli typové znaky trestného činu) poškození cizí věci podle § 228 odst. 1 tr. zákoníku."
+  },
+  {
+   "c": 10,
+   "typ": "abcd",
+   "text": "Proti obviněnému Petrovi bylo vedeno trestní řízení pro podezření z přečinu ublížení na zdraví podle § 146 odst. 1 tr. zákoníku spáchaného ve vícečinném souběhu s přečinem krádeže podle § 205 odst. 1 písm. b) tr. zákoníku. Petr se zeptal se svého obhájce, v jaké trestní sazbě mu bude trest ukládán. Ten mu správně odpověděl, že bude uložen v trestní sazbě 6 měsíců až 3 let podle § 146 odst. 1 tr. zákoníku, což je projevem zásady",
+   "moznosti": {
+    "a": "asperační",
+    "b": "kumulační",
+    "c": "absorpční,",
+    "d": "slučovací."
+   },
+   "spravne": "c",
+   "vysvetleni": "Jak vyplývá ze zadání, Petr je trestně stíhán pro souběh trestných činů. Při trestání souběhu se uplatňují zásady absorpční (pohlcovací), asperační (zostřovací) a kumulační (sčítací). V příkladu jde o typický projev zásady absorpční při trestání souběhu trestných činů, když se použije nejpřísnější horní hranice i nejpřísnější dolní hranice trestních sazeb stanovených u sbíhajících se trestných činů. V tomto případě jsou nejpřísnější dolní i horní hranicí ty, které jsou stanoveny za přečin ublížení na zdraví podle § 146 odst. 1 tr. zákoníku (6 měsíců až 3 léta oproti trestní sazbě „až dvě léta“ v případě přečinu krádeže)."
+  },
+  {
+   "c": 11,
+   "typ": "abcd",
+   "text": "Proti Honzovi bylo vedeno trestní řízení pro přečin krádeže podle § 205 odst. 1, 3 tr. zákoníku, jehož se měl dopustit odcizením motorového vozidla. Za účelem zjištění výše škody přibral policejní orgán soudního znalce k vypracování znaleckého posudku, avšak Honzův obhájce navrhl změnu formulace některých otázek ze zadání znaleckého posudku. Z tohoto důvodu podal:",
+   "moznosti": {
+    "a": "námitky,",
+    "b": "stížnost proti usnesení o přibrání znalce,",
+    "c": "návrh na vydání opravného usnesení,",
+    "d": "odvolání."
+   },
+   "spravne": "a",
+   "vysvetleni": "Přibrání znalce se realizuje formou opatření. Situaci popsanou v zadání otázky řeší výslovně ustanovení § 105 odst. 3 tr. řádu, dle něhož lze vznést námitky proti odbornému zaměření znalce nebo proti formulaci otázek položených znalci."
+  },
+  {
+   "c": 12,
+   "typ": "abcd",
+   "text": "Státní zástupce postupem podle § 172 odst. 1 písm. d) tr. řádu zastavil trestní stíhání obviněného, vůči němuž bylo vedeno trestní stíhání pro podezření z přečinu krádeže. Důvodem zastavení trestního stíhání bylo, že poškozená – sestra obviněného – vzala zpět souhlas s trestním stíháním. Postup státního zástupce tak představoval výjimku ze zásady:",
+   "moznosti": {
+    "a": "obžalovací,",
+    "b": "legality,",
+    "c": "oportunity,",
+    "d": "presumpce neviny."
+   },
+   "spravne": "b",
+   "vysvetleni": "Podle § 2 odst. 3 tr. řádu je státní zástupce je povinen stíhat všechny trestné činy, o nichž se dozví. Jde o právní zakotvení jedné ze základních zásad trestního práva procesního – zásady legality. Výjimku dle téhož ustanovení představují případy, v nichž zákon, přímo použitelný předpis Evropské unie nebo vyhlášená mezinárodní smlouva, kterou je Česká republika vázána, nestanoví jinak. Zákon stanoví jinak mj. v § 11 tr. řádu, v nichž jsou uvedeny případy nepřípustnosti trestního stíhání. V daném případě bylo trestní stíhání podmíněno souhlasem poškozené ve smyslu § 163 tr. řádu. Pakliže poškozená vzala souhlas s trestním stíhání svého bratra zpět, byl tím naplněn důvod nepřípustnosti trestního stíhání podle § 11 odst. 1 písm. l) tr. řádu."
+  },
+  {
+   "c": 13,
+   "typ": "abcd",
+   "text": "Honza se měsíc po vyhlášení rozsudku zajímal o to, zda může již začít vykonávat uložený trest. Soud mu sdělil, že rozsudek je v relativní právní moci. Jelikož nevěděl, co to znamená, zeptal se svého obhájce, který mu správně odpověděl, že:",
+   "moznosti": {
+    "a": "některé výroky rozsudku nabyly právní moci, zatímco jiné nikoli,",
+    "b": "některé oprávněné osoby mají stále možnost podat si odvolání, jiné oprávněné osoby však již touto možností nedisponují,",
+    "c": "rozsudek je již pravomocný, ale není vykonatelný,",
+    "d": "rozsudek je již vykonatelný, ale není pravomocný."
+   },
+   "spravne": "b",
+   "vysvetleni": "Podstatou tzv. relativní právní moci je právě to, že některé oprávněné osoby mají stále možnost podat si řádný opravný prostředek (lhůta pro jeho podání jim doposud neuplynula), jiné oprávněné osoby však již touto možností nedisponují (lhůta k podání opravného prostředku jim již uplynula)."
+  },
+  {
+   "c": 14,
+   "typ": "abcd",
+   "text": "V řízení před soudem prvního stupně byli Petr a Pavel uznáni vinnými ze spáchání přečinu vydírání ve formě spolupachatelství. Proti rozsudku si podal odvolání pouze Petr, načež odvolací soud dospěl k závěru, že nebylo bez důvodných pochybností prokázáno, že by se skutek stal, a že je tedy na místě rozsudek zrušit a Petra obžaloby zprostit podle § 226 písm. a) tr. řádu. Takto odvolací soud rozhodl jak ve vztahu k Petrovi, tak i ve vztahu k Pavlovi. Postupoval tudíž v souladu se zásadou:",
+   "moznosti": {
+    "a": "zákazu reformationis in peius,",
+    "b": "beneficium cohaesionis,",
+    "c": "ne bis in idem,",
+    "d": "nemo tenetur se ipsum accusare."
+   },
+   "spravne": "b",
+   "vysvetleni": "Podle § 261 tr. řádu *prospívá-li důvod, z něhož rozhodl odvolací soud ve prospěch některého obžalovaného, také dalšímu spoluobžalovanému nebo zúčastněné osobě, rozhodne odvolací soud vždy též v jejich prospěch. Stejně rozhodne ve prospěch obžalovaného, kterému prospívá důvod, z něhož rozhodl ve prospěch zúčastněné osoby*. Takový případ v dané situaci nastal. Pakliže odvolací soud dospěl k závěru, že je na místě jednoho ze spoluobviněných zprostit obžaloby podle § 226 písm. a) tr. řádu, tedy z důvodu neprokázání toho, že se skutek stal, jde o okolnost, která prospívá také druhému ze spoluobviněných. Shora citované ustanovení je pak právním vyjádřením principu beneficium cohaesionis (dobrodiní spočívající v souvislosti)."
+  }
+ ]
+}

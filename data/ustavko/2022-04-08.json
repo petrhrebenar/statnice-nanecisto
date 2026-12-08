@@ -1,0 +1,77 @@
+{
+ "obor": "ustavko",
+ "datum": "2022-04-08",
+ "typ": "KLP",
+ "nazev": "Pl. ÚS 39/17",
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Rozbor rozhodnutí Ústavního soudu **Pl. ÚS 39/17**. Text rozhodnutí není součástí zadání, najdete jej v databázi [NALUS](https://nalus.usoud.cz).",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "open",
+   "text": "O jaký druh řízení před Ústavním soudem v tomto případě šlo a kdo může návrh na zahájení tohoto druhu řízení podat? Uveďte příslušná ustanovení. (1 bod)",
+   "reseni": "*Jednalo se o řízení o zrušení zákonů nebo jejich jednotlivých ustanovení dle čl. 87 odst. 1 písm.*\n\n*a) Ústavy a § 64 (zejm. odst. 1) zákona o Ústavním soudu. Podle § 64 odst. 1, 3, 4 zákona o Ústavním soudu může návrh na zahájení tohoto řízení podat prezident republiky, skupina nejméně 41 poslanců, skupina nejméně 17 senátorů, senát Ústavního soudu (za určitých podmínek), vláda (za určitých podmínek), ten, kdo podal ústavní stížnost (za určitých podmínek), ten, kdo podal návrh na obnovu řízení (za určitých podmínek), soud v souvislosti se svou rozhodovací činností a plénum Ústavního soudu (za určitých podmínek).*"
+  },
+  {
+   "c": 2,
+   "typ": "open",
+   "text": "Kdo byl v tomto případě navrhovatelem a za jakých podmínek je takový navrhovatel aktivně legitimován k podání návrhu? Uveďte příslušná ustanovení. (1 bod)",
+   "reseni": "*V tomto případě byl navrhovatelem Nejvyšší správní soud, který může návrh na zrušení zákona či jeho jednotlivých ustanovení podat dle § 64 odst. 3 zákona o Ústavním soudu pouze v souvislosti se svou rozhodovací činností. Dle čl. 95 odst. 2 Ústavy tak může učinit, pokud dojde k závěru, že zákon, jehož má být při řešení věci použito, je v rozporu s ústavním pořádkem.*"
+  },
+  {
+   "c": 3,
+   "typ": "open",
+   "text": "Vysvětlete podstatu dvou pro tento nález klíčových ustanovení zákona o státním občanství (§ 22 odst. 3 a § 26) a jejich vzájemný vztah. (2 body)",
+   "reseni": "*Oba paragrafy obsahují ustanovení týkající se nabývání státního občanství udělením. Ustanovení § 22 odst. 3 stanoví, že v případě, kdy na základě stanovisek Policie České republiky nebo zpravodajské služby obsahujících utajované informace vyjde najevo, že žadatel o státní občanství ohrožuje bezpečnost státu a další v daném paragrafu vyjmenované právní statky, bude takovémuto žadateli jeho žádost nejen zamítnuta, ale navíc nebude toto zamítnutí odůvodněno jiným způsobem, než prostým konstatováním, že k zamítnutí došlo z důvodu ohrožení bezpečnosti státu. Ustanovení § 26 pak stanoví, že dojde-li k zamítnutí žádosti o udělení státního občanství podle výše uvedeného § 22 odst. 3, je toto rozhodnutí o zamítnutí vyloučeno z přezkoumání soudem. Právní norma obsažená v § 26 tedy ve své hypotéze předpokládá existenci § 22 odst. 3. Paragraf 26 by tak byl bez § 22 odst. 3 obsoletní.*"
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "Existuje dle Ústavního soudu základní právo na udělení státního občanství? Proč ano či proč ne? A proč je odpověď na tuto otázku pro posouzení ústavnosti napadeného ustanovení zákona o státním občanství relevantní? Odkažte na příslušná ustanovení ústavního pořádku. (3 body)",
+   "reseni": "*Dle názoru Ústavního soudu takové základní právo neexistuje. Je tomu tak z toho důvodu, že pakliže nevzniká státoobčanský vztah ex lege, má stát svrchované právo rozhodnout, zda určité osobě občanství udělí či nikoli. Možnost rozhodovat o tom, zda žadateli bude či nebude uděleno státní občanství, je tedy jedním z projevů suverenity státu. Ani Listina základních práv a svobod takové základní právo nezaručuje. Odpověď na tuto otázku je v daném případě relevantní zejména v kontextu čl. 36 odst. 2 Listiny, podle něhož sice zákonem lze soudní přezkum rozhodnutí orgánů veřejné správy omezit (či v určitých případech vyloučit), avšak nikdy to není možné v případě rozhodnutí týkajících se základních práv (k tomu viz rovněž čl. 4 Ústavy).*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12\n\n*Pakliže by tedy existovalo základní právo na udělení státního občanství, byl by přezkoumávaný § 26 zákona o státním občanství nutně protiústavní.*"
+  },
+  {
+   "c": 5,
+   "typ": "open",
+   "text": "Do jakého základního práva dle navrhovatele § 26 zákona o státním občanství především zasahuje? Vysvětlete podstatu tohoto práva a zhodnoťte, zdali (a případně za jakých okolností) se jedná o právo absolutní. Odkažte na příslušná ustanovení ústavního pořádku. (2 body)",
+   "reseni": "*Dle navrhovatele dané ustanovení zasahuje především do práva na přístup k soudu dle čl. 36 odst. 1 a 2 Listiny. Toto právo obecně lze omezit zákonem (čl. 36 odst. 2 věta první Listiny). Nicméně absolutním se toto právo stává ve chvíli, kdy by předmětným rozhodnutím orgánu veřejné správy bylo dotčeno základní právo (čl. 36 odst. 2 věta druhá Listiny, čl. 4 Ústavy).*"
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "O jaký ústavně chráněný zájem (resp. hodnotu) naopak Ústavní soud opřel argumentaci ve prospěch konformity přezkoumávaného ustanovení zákona o státním občanství? Odkažte na příslušná ustanovení ústavního pořádku. (2 body)",
+   "reseni": "*Ústavní soud argumentuje především potřebou chránit utajované informace, jež bezprostředně souvisí s legitimním cílem (resp. hodnotou) bezpečnosti státu a jeho občanů (čl. 1 ústavního zákona o bezpečnosti České republiky) a rovněž hodnotou svrchovanosti státu (čl. 1 odst. 1 Ústavy).*"
+  },
+  {
+   "c": 7,
+   "typ": "open",
+   "text": "Když Ústavní soud přezkoumává ústavnost zásahu do některého ze základních práv, zpravidla využívá test proporcionality. Stručně popište, z jakých kroků se tento test skládá, a vysvětlete jejich obsah. (1 bod)",
+   "reseni": "*Ústavní soud standardně v případě přezkumu ústavnosti zásahu do základních práv využívá test proporcionality, skládající se ze tří kroků. V prvním jeho kroku (otázka vhodnosti) si Ústavní soud klade otázku, zdali přezkoumávaný zásah do základních práv sleduje (tj. je schopen dosáhnout) legitimní cíl. V kroku druhém (otázka potřebnosti) pak Ústavní soud zkoumá, zdali je prostředek zvolený k dosažení onoho legitimního cíle ze všech možných alternativních (avšak stejně efektivních) prostředků tím nejšetrnějším možným (tj. tím, který do dotčených základních práv zasáhne nejméně). Konečně ve třetím kroku (proporcionalita v užším smyslu) dochází k vážení kolidujících hodnot, přičemž újma na základních právech nesmí nepřiměřeně přesahovat pozitiva, která vyplývají z dosažení sledovaného cíle.*"
+  },
+  {
+   "c": 8,
+   "typ": "open",
+   "text": "Proč v tomto případě Ústavní soud test proporcionality neprovedl? A v čem spočívá odlišnost testu ústavnosti, který proveden byl? Odkažte na relevantní ustanovení ústavního pořádku. (2 body)",
+   "reseni": "*Ústavní soud v řešeném případě test proporcionality neprovedl, neboť dospěl k závěru, že nedošlo k zásahu do žádného základního práva (srov. čl. 36 odst. 2 věta druhá). Namísto toho zkoumal jen otázku, zda zákonodárce při stanovení soudní výluky nepřekročil hranice svého uvážení, které vyplývají z čl. 1 odst. 1 Ústavy, a sice zda nejde o projev jeho libovůle. V podstatě tak provedl obdobu prvního kroku testu proporcionality: řešil otázku, zda má uvedená soudní výluka legitimní cíl, a nalezl jej v ochraně bezpečnostních zájmů státu podle čl. 1 ústavního zákona č. 110/1998 Sb., o bezpečnosti České republiky, a v minimalizaci možnosti úniku utajovaných informací.*"
+  },
+  {
+   "c": 9,
+   "typ": "open",
+   "text": "Čtyři soudci ve svém odlišném stanovisku představili mimo jiné argumentaci proti přezkoumávanému ustanovení zákona o státním občanství opřenou o princip dělby moci.",
+   "reseni": "Maximální počet bodů: 20 Minimum bodů pro úspěch: 12\n\nVysvětlete jednak podstatu tohoto principu, jednak jeho účel a smysl. Dále popište, jakým způsobem je v českém ústavním pořádku tento princip proveden. Odkažte na příslušná ustanovení ústavního pořádku. (3 body)\n\n*Podstatou principu dělby moci je rozdělení veřejné (resp. státní) moci do několika relativně oddělených (separace funkcí, institucí, personální inkompatibilita) avšak vzájemně se stále kontrolujících a omezujících (checks and balances) složek. Účelem a smyslem dělby moci je omezení celkové moci státu a především omezení rizika, že tato moc bude vykonávána svévolně, což je v důsledku jedna z nejdůležitějších garancí svobody občanů, jakož i ochrany jejich jednotlivých základních práv. V českém ústavním pořádku je státní moc dle čl. 2 odst. 1 Ústavy rozdělena mezi orgány moci zákonodárné, výkonné a soudní. Vedle této horizontální dělby moci existuje v českém ústavním pořádku (omezeně) i dělba moci vertikální, a to především prostřednictvím ústavně garantovaného práva na samosprávu (čl. 8 Ústavy).*"
+  },
+  {
+   "c": 10,
+   "typ": "open",
+   "text": "Vysvětlete, jak a proč bylo v řešeném případě podle disentujících soudců do principu dělby moci zasaženo? (1 bod)",
+   "reseni": "*Disentující soudci spatřují zásah do principu dělby moci v tom, že na základě aplikace §§ 22 odst. 3 a 26 zákona o státním občanství rozhoduje o tom, zda bude jeho rozhodnutí vyloučeno ze soudního přezkumu či nikoli, sám orgán veřejné správy (tedy orgán moci výkonné), a to na základě svého vlastního správního uvážení. Jinými slovy moc výkonná si v takovém případě rozhoduje sama o tom, zda moci soudní přizná či naopak vyloučí kompetenci přezkoumat její vlastní akty. Paragrafy 22 odst. 3 a 26 zákona o státním občanství se proto disentujícím soudcům jeví jako legalizace úplné libovůle výkonné moci.*"
+  },
+  {
+   "c": 11,
+   "typ": "open",
+   "text": "Disentující soudci argumentují také tím, že se většinové stanovisko odchýlilo od předchozí judikatury Ústavního soudu. Je tento argument s ohledem na pravidla, kterými se rozhodování Ústavního soudu řídí, relevantní? Odkažte se na příslušná ustanovení zákona o Ústavním soudu. (2 body)",
+   "reseni": "*Ústavní soud je vázán právním názorem, který byl vysloven v dřívějším nálezu, může jej však překonat, jestliže se pro to vysloví alespoň devět soudců (§ 13 zákona o Ústavním soudu). Z odůvodnění nálezu není možné jednoznačně určit, zda bylo této většiny dosaženo; odlišné stanovisko sice připojili jen čtyři ze čtrnácti soudců, kteří se na rozhodování podíleli, to ale neznamená, že proti nemohl hlasovat i někdo další. Zároveň ale nic v odůvodnění ani v odlišném stanovisku nesvědčí o opaku, z čehož lze usuzovat, že potřebné kvalifikované většiny dosaženo bylo.*"
+  }
+ ]
+}

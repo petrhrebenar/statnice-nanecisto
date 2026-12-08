@@ -1,0 +1,71 @@
+{
+ "obor": "ustavko",
+ "datum": "2023-03-24",
+ "typ": "KLP",
+ "nazev": "usnesení Pl. ÚS 4/13",
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Rozbor rozhodnutí Ústavního soudu **usnesení Pl. ÚS 4/13**. Text rozhodnutí není součástí zadání, najdete jej v databázi [NALUS](https://nalus.usoud.cz).",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "open",
+   "text": "O jaký typ řízení před Ústavním soudem šlo? Uveďte s odkazem na příslušná ustanovení ústavního pořádku. (1 bod)",
+   "reseni": "*Šlo o řízení o návrhu na zrušení jiného právního předpisu nebo jeho jednotlivého ustanovení, které má ústavní základ v čl. 87 odst. 1 písm. b) Ústavy.*\n\n*(Nelze uznat samostatný odkaz na § 64 odst. 2 zákona o Ústavním soudu, neboť zadání otázky míří na ustanovení ústavního pořádku. Zákon o Ústavním soudu není ve smyslu čl. 112 odst. 1 a contrario Ústavy součástí ústavního pořádku.)*"
+  },
+  {
+   "c": 2,
+   "typ": "open",
+   "text": "V jaké procesní roli vystupoval v řízení Václav Klaus, Kamil Kydalka a Miloslav Výborný? Odpovědi uveďte s odkazy na příslušná ustanovení právních předpisů. (3 body)",
+   "reseni": "• *Václav Klaus – jako prezident republiky byl v pozici účastníka řízení dle § 69 odst. 1 zákona o Ústavním soudu.*\n\n• *Kamil Kydalka – jako předseda senátu Městského soudu v Praze jednal dle § 30 odst. 4 zákona o Ústavním soudu za Městský soud v Praze, který měl postavení vedlejšího účastníka řízení dle § 28 odst. 2 a 4 ve spojení s § 35 odst. 2 zákona o Ústavním soudu.*\n\n*(Sám Kamil Kydalka není vedlejším účastníkem řízení, odpovědi v tomto směru jsou proto chybné.)*\n\n• *Miloslav Výborný – jako soudce Ústavního soudu byl členem pléna Ústavního soudu dle § 11 odst. 1 zákona o Ústavním soudu*"
+  },
+  {
+   "c": 3,
+   "typ": "open",
+   "text": "Stručně vysvětlete, v čem spočíval předmět řízení před Ústavním soudem v dotčené věci. (1 bod)",
+   "reseni": "*Skupina senátorů napadla čl. II rozhodnutí prezidenta republiky č. 1/2013 Sb., o amnestii, jímž bylo zastaveno pravomocně neskončené trestní stíhání, s výjimkou trestního stíhání proti uprchlému, od jehož zahájení k 1. lednu 2013 uplynulo více než 8 let, pro trestné činy, za něž trestní zákoník stanoví trest odnětí svobody nepřevyšující deset let.*"
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "Rozhodl Ústavní soud ve věci samé? Stručně vysvětlete s odkazy na příslušná ustanovení právních předpisů. (2 body)",
+   "reseni": "*Ústavní soud návrh usnesením odmítl, protože k němu Ústavní soud není příslušný ve smyslu § 43 odst. 2 písm. b) ve spojení s § 43 odst. 1 písm. d) zákona o Ústavním soudu, který se dle arg. a minori ad maius vztahuje i na věci projednávané plénem Ústavního soudu. Ústavní soud ve*\n\n*věci samé s ohledem na § 54 odst. 1 zákona o Ústavním soudu rozhoduje ve formě nálezu, přičemž v tomto případě s ohledem na výše zmíněné důvody rozhodl ve formě usnesení.*"
+  },
+  {
+   "c": 5,
+   "typ": "open",
+   "text": "Jaké obecné faktory u právních aktů jsou pro Ústavní soud relevantní, aby je mohl přezkoumat jako právní předpisy? (3 body)",
+   "reseni": "• *forma (název, procedura, publikace v příslušném publikačním orgánu)*\n\n• *obsah (právní předpisy obsahují právní normy, které jsou obecné a opakovatelně aplikovatelné, „trvalé“)*\n\n• *funkce (právní předpisy mají regulovat chování a neplní roli výjimky)*\n\n*(Otázku samostatně nezodpovídá poukázání na procesní podmínky pro řízení před Ústavním soudem, neboť jejich naplnění je jednak nutné u všech druhů řízení (nikoliv jen u řízení o přezkumu právních předpisů), jednak ani po jejich splnění Ústavní soud dotčené právní akty nemusí přezkoumávat právě jako právní předpisy.)*"
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "Na základě jakých skutečností Ústavní soud klasifikuje akt státního orgánu za obecný? (1 bod)",
+   "reseni": "*Má právně-normativní obsah, tedy určuje svůj předmět a subjekty jako třídy definičními znaky, a nikoli určením (výčtem) jejich prvků.*"
+  },
+  {
+   "c": 7,
+   "typ": "open",
+   "text": "Ústavní soud v návaznosti na závěry ústavní nauky označil amnestijní rozhodnutí za „(ústavní) prerogativ“. Co tento pojem znamená? Jaký závěr z označení amnestijního rozhodnutí za (ústavní) prerogativ dovozuje soudce Pavel Rychetský ve svém odlišném stanovisku? (2 body)",
+   "reseni": "*Prerogativ je výsadním právem prezidenta republiky. Dle Pavla Rychetského samotná klasifikace aktu za prerogativ nevylučuje jeho posouzení za pramen práva, a tak ani jeho přezkum.*"
+  },
+  {
+   "c": 8,
+   "typ": "open",
+   "text": "Na základě jakých důvodů Ústavní soud dovodil, že amnestijní rozhodnutí nepodléhá jeho přezkumu? Uveďte alespoň 3 argumenty, které se netýkají otázky, zda je amnestijní rozhodnutí právním předpisem. (3 body)",
+   "reseni": "• *Tradiční závěr ústavní doktríny o nepřezkoumatelnosti amnestijního rozhodnutí.*\n\n• *Amnestie je personálním prerogativem prezidenta republiky, přičemž jde o pozůstatek monarchistické ideologie.*\n\n• *V institutu amnestie se projevuje dělba moci ve smyslu brzd a protivah exekutivy vůči moci soudní, soudní přezkum by proto byl nesmyslný.*\n\n• *Obsahově jde o akt milosrdenství, odpuštění, zapomenutí.*\n\n• *Nepřítomnost práva či právního nároku u amnestií a pojmová absence \"odůvodnění\" amnestie.*\n\n• *Neexistence použitelného ústavněprávního standardu přezkumu amnestijního rozhodnutí.*\n\n• *Pro nepřezkoumatelnost amnestií vyznívá judikatura Evropského soudu pro lidská práva a dalších států (Slovensko, Argentina).*\n\n• *Účinky amnestijního rozhodnutí nastávají dnem vyhlášení, resp. uveřejnění ve Sbírce zákonů, proto je nelze jakkoli zvrátit již proto, že by jinak byl porušen princip ne bis in idem a potažmo zákaz retroaktivity, v trestním právu téměř absolutní.*"
+  },
+  {
+   "c": 9,
+   "typ": "open",
+   "text": "Je dle Ústavního soudu přezkoumávání amnestijního rozhodnutí vždy vyloučeno? Stručně vysvětlete s odkazy na příslušná ustanovení ústavního pořádku. (2 body)",
+   "reseni": "*Přezkum amnestijního rozhodnutí je v zásadě vyloučeno, ledaže by se ocitlo v rozporu se základními hodnotami, které Ústava prohlašuje ve svém čl. 9 odst. 2 za nedotknutelné.*"
+  },
+  {
+   "c": 10,
+   "typ": "open",
+   "text": "V odlišném stanovisku soudkyně Ivany Janů je uvedeno, že „orgánem rozhodujícím o amnestii není (…) prezident republiky“. Jaký orgán dle disentující soudkyně rozhoduje o amnestii? Co z tohoto závěru disentující soudkyně dovozuje? (2 body)",
+   "reseni": "*O amnestii rozhoduje ad hoc orgán složený z prezidenta republiky a (ne)kontrasignujícího předsedy vlády. Z toho vyplývá, že každý z těchto aktérů může amnestii neumožnit, a že předseda vlády není prezidentu republiky podřízen.*\n\n*Ze samotné skutečnosti, že dle disentující soudkyně o amnestii rozhoduje orgán složený z prezidenta republiky a předsedy vlády nevyplývá závěr, že prezident republiky a předseda vlády mohou při výkonu svých pravomocí postupovat ultra vires, tedy své pravomoci překročit. Ultra vires totiž může postupovat i prezident republiky, resp. předseda vlády samostatně.*"
+  }
+ ]
+}

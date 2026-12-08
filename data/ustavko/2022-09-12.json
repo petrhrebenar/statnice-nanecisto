@@ -1,0 +1,77 @@
+{
+ "obor": "ustavko",
+ "datum": "2022-09-12",
+ "typ": "KLP",
+ "nazev": "Pl. ÚS 32/15",
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Rozbor rozhodnutí Ústavního soudu **Pl. ÚS 32/15**. Text rozhodnutí není součástí zadání, najdete jej v databázi [NALUS](https://nalus.usoud.cz).",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "open",
+   "text": "Uveďte, kdo byl v řízení navrhovatelem a zda by byla tentýž návrh oprávněna podat i skupina 25 poslanců. Odkažte na relevantní ustanovení zákona. (2 body)",
+   "reseni": "*Navrhovatelem byla skupina 21 senátorů v souladu s § 64 odst. 1 písm. b) zákona o Ústavním soudu. Skupina 25 poslanců by nebyla oprávněna tento návrh podat, neboť uvedené ustanovení přiznává právo podat návrh na zrušení zákona skupině nejméně 41 poslanců.*"
+  },
+  {
+   "c": 2,
+   "typ": "open",
+   "text": "Ústavní soud ve vztahu k části návrhu zastavil řízení. Uveďte, z jakého důvodu a podle jakého ustanovení zákona postupoval. (1 bod)",
+   "reseni": "*Ústavní soud částečně zastavil řízení podle § 67 odst. 1 zákona o Ústavním soudu, neboť některá napadená ustanovení pozbyla před jeho rozhodnutím platnosti.*"
+  },
+  {
+   "c": 3,
+   "typ": "open",
+   "text": "Ústavní soud naznačuje, že navrhovatelé mohli částečnému zastavení řízení předejít učiněním určitého procesního úkonu. O jaký procesní úkon se jednalo? Je tento procesní úkon výslovně upraven v zákoně o Ústavním soudu? Pokud ano, odkažte na příslušné ustanovení. Pokud ne, uveďte, podle jakého zákona by se postupovalo a které ustanovení zákona o Ústavním soudu toto upravuje. (2 body)",
+   "reseni": "*Podle Ústavního soudu mohli navrhovatelé v návaznosti na novelizaci napadených ustanovení provést změnu petitu návrhu. Změnu návrhu zákon o Ústavním soudu výslovně neupravuje. Podle § 63 zákona o Ústavním soudu se ale, pokud tento zákon nestanoví jinak, použijí pro řízení před Ústavním soudem přiměřeně ustanovení občanského soudního řádu. Ten upravuje i změnu návrhu.*"
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "Ústavní soud v nálezu obecně upozorňuje na specifika ústavněprávního přezkumu daňových předpisů. Uveďte, z jakého ústavního principu vyvozuje Ústavní soud nutnost své zdrženlivosti (sebeomezení) při jejich přezkumu a jak argumentuje. (2 body)",
+   "reseni": "*Ústavní soud vyvozuje požadavek sebeomezení z principu dělby moci. Ústavní soud nemůže posuzovat optimálnost daňového systému (optimální model daňového zatížení, naplnění funkce daní, soulad daňové politiky s ostatními politikami státu), protože by tím vstupoval na pole politiky. Rozhodovat tyto otázky je v kompetenci demokraticky zvoleného zákonodárce, který reprezentuje různé společenské zájmy a má v tomto ohledu široké pole uvážení. Neznamená to ale rezignaci na přezkum daňových zákonů z pohledu jejich ústavní konformity.*"
+  },
+  {
+   "c": 5,
+   "typ": "open",
+   "text": "Vysvětlete podstatu institutu kontrolního hlášení, který byl předmětem řízení před Ústavním soudem (1 bod)",
+   "reseni": "*Kontrolní hlášení je povinnost plátce daně z přidané hodnoty pravidelně předávat správci daně stanovené údaje o zdanitelných plněních a úplatách za ně.*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12"
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "Ústavní soud v nálezu provedl test proporcionality institutu kontrolního hlášení. Uveďte, do kterého základního práva bylo tímto institutem podle Ústavního soudu zasaženo (vč. odkazu na ustanovení Listiny základních práv a svobod) a jaký legitimní cíl byl podle Ústavního soudu institutem kontrolního hlášení sledován. (2 body)",
+   "reseni": "*Ústavní soud posuzoval zásah napadené zákonné úpravy do základního práva na ochranu soukromí dle čl. 10 odst. 3 Listiny, dle kterého má každý právo na ochranu před neoprávněným shromažďováním, zveřejňováním nebo jiným zneužíváním údajů o své osobě. Toto právo Ústavní soud označuje též jako právo na informační sebeurčení. Legitimním cílem institutu kontrolního hlášení podle Ústavního soudu je ochránit veřejný zájem na řádném výběru daní (zabránění či minimalizace daňových podvodů).*"
+  },
+  {
+   "c": 7,
+   "typ": "open",
+   "text": "Uveďte, z jakých kroků sestává test proporcionality, a popište jejich obsah (1 bod).",
+   "reseni": "*V prvním kroku (otázka vhodnosti) si Ústavní soud klade otázku, zda je přezkoumávaný zásah do základních práv schopen dosáhnout legitimního cíle. V kroku druhém (otázka potřebnosti) pak Ústavní soud zkoumá, zda je prostředek zvolený k dosažení onoho legitimního cíle ze všech možných alternativních (avšak stejně efektivních) prostředků tím nejšetrnějším možným (tj. tím, který do dotčených základních práv zasáhne nejméně). Ve třetím kroku (proporcionalita v užším smyslu) dochází k vážení kolidujících hodnot, přičemž újma na základních právech nesmí nepřiměřeně přesahovat pozitiva, která vyplývají z dosažení sledovaného cíle.*"
+  },
+  {
+   "c": 8,
+   "typ": "open",
+   "text": "Shrňte argumenty, které vedly Ústavní soud k závěru, že institut kontrolního hlášení obstojí ve druhém a třetím kroku testu proporcionality. Jakým způsobem se do testu proporcionality promítlo sebeomezení Ústavního soudu v daňových otázkách? (3 body)",
+   "reseni": "*Ve druhém kroku Ústavní soud argumentuje, že správa daní je z povahy věci spojena se shromažďováním údajů o daňových subjektech, včetně některých údajů osobní povahy. Systém daňových kontrol jako jediná předestřená alternativa k institutu kontrolního hlášení, která by byla k tomuto právu šetrnější (nevyžadovala by plošné shromažďování údajů), podle Ústavního soudu nevede k dosažení legitimního cíle stejně efektivně jako kontrolní hlášení, protože na rozdíl od něj nemůže zajistit včasnost zjištění informací a přijetí potřebných opatření správcem daně. Ve třetím kroku Ústavní soud argumentuje, že rozsah údajů, které jsou v rámci kontrolního hlášení předávány, se nevymyká okruhu údajů, které je správně daně oprávněn si opatřovat na základě jiných institutů daňového práva. Zásah do základního práva spočívající ve sběru údajů proto není nepřiměřený zamýšlenému cíli. Požadavek sebeomezení Ústavního soudu se promítl do teze, že Ústavnímu soudu nepřísluší hodnotit, zda je kontrolní hlášení optimálním prostředkem k dosažení deklarovaného cíle (a vymýšlet šetrnější, ale stejně účinné prostředky). Ústavní soud také uvádí, že zkoumání, zda byl při výběru možných prostředků použit ten nejšetrnější, je ve světle charakteru daňového procesního zákonodárství stěží proveditelné, a spíše zdůrazňuje potřebu, aby správa daní byla schopna adekvátně reagovat na dynamický vývoj. Za výraz sebeomezení lze považovat i skutečnost, že Ústavní soud se v rámci celého testu spokojuje se srovnatelností institutu kontrolního hlášení s jinými instituty daňového práva.*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12"
+  },
+  {
+   "c": 9,
+   "typ": "open",
+   "text": "Která ustanovení ústavního pořádku upravují výhradu zákona při ukládání povinností? Čím zrušené ustanovení § 101d odst. 1 zákona o dani z přidané hodnoty tuto výhradu zákona porušovalo? Odkažte na ustanovení ústavního pořádku. Je těmito ustanoveními zcela vyloučeno zmocnění ministerstva, aby podrobněji upravilo, které údaje jsou předmětem kontrolního hlášení, popř. za jakých podmínek by tak ministerstvo mohlo činit? (3 body)",
+   "reseni": "*Povinnosti mohou být ukládány toliko na základě zákona a v jeho mezích (čl. 4 odst. 1 Listiny) a nikdo nesmí být nucen činit, co zákon neukládá (čl. 2 odst. 4 Ústavy, čl. 2 odst. 3 Listiny). Napadené ustanovení § 101d odst. 1 zákona o dani z přidané hodnoty porušovalo výhradu zákona tím, že blíže nevymezovalo alespoň okruh údajů, které musí plátce sdělovat („předepsané údaje potřebné pro správu daně“). Pokud by takový okruh byl v zákoně vymezen, bylo by podle Ústavního soudu možné zmocnit Ministerstvo financí, aby stanovilo konkrétní jednotlivé údaje, které jsou předmětem kontrolního hlášení. Muselo by to ale být formou právního předpisu (vyhlášky) vydaného na základě zákona a v jeho mezích, pokud by k tomu bylo zákonem zmocněno (čl. 79 odst. 3 Ústavy), nikoli pouze elektronickým formulářem, který není právním předpisem.*"
+  },
+  {
+   "c": 10,
+   "typ": "open",
+   "text": "Ústavní soud v nálezu zrušil jedno z ustanovení zákona proto, že vázalo účinky uložení povinnosti na odeslání výzvy správcem daně na elektronickou adresu, i kdyby adresátovi bez jeho viny nebyla doručena. Z kterého obecného ústavního principu vyplývá, že veřejná moc nemůže požadovat plnění povinnosti, s níž se její subjekt nemohl seznámit? (1 bod)",
+   "reseni": "*Princip právního státu.*"
+  },
+  {
+   "c": 11,
+   "typ": "open",
+   "text": "Vysvětlete, co je to ústavně konformní výklad. Který z výroků rozebíraného nálezu je odůvodněn argumentem, že některá napadená ustanovení lze ústavně konformním způsobem? (2 body)",
+   "reseni": "*Ústavně konformní výklad znamená, že z možných výkladů zákona je třeba volit ten, který je v souladu s ústavním pořádkem (nevede k závěru o porušení ústavního pořádku). Argumentem, že některá napadená zákonná ustanovení je možno vyložit ústavně konformním způsobem, Ústavní soud odůvodnil částečné zamítnutí návrhu (výrok IV).*"
+  }
+ ]
+}

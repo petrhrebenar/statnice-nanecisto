@@ -1,0 +1,26 @@
+{
+ "trest/2026-05-15": {
+  "10": {
+   "spravne": "a",
+   "moznosti.a": "Jednání Zuzany se postihne jako pomoc k trestnému činu podle § 24 odst. 1 písm. c) trestního zákoníku."
+  }
+ },
+ "sprava/2025-01-24": {
+  "3": {
+   "spravne": "b"
+  }
+ },
+ "obchod/2025-04-11": {
+  "3": {
+   "spravne": "d"
+  },
+  "17": {
+   "spravne": "a"
+  }
+ },
+ "obchod/2024-05-31": {
+  "4": {
+   "spravne": "d"
+  }
+ }
+}

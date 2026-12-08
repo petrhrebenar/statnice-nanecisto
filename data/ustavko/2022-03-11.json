@@ -1,0 +1,71 @@
+{
+ "obor": "ustavko",
+ "datum": "2022-03-11",
+ "typ": "KLP",
+ "nazev": "Pl. ÚS 21/17",
+ "limit_min": 120,
+ "uspesnost": null,
+ "zadani": "Rozbor rozhodnutí Ústavního soudu **Pl. ÚS 21/17**. Text rozhodnutí není součástí zadání, najdete jej v databázi [NALUS](https://nalus.usoud.cz).",
+ "otazky": [
+  {
+   "c": 1,
+   "typ": "open",
+   "text": "Kdo byl v daném případě vedlejším účastníkem? (1 bod)",
+   "reseni": "*Vedlejším účastníkem byla vláda.*"
+  },
+  {
+   "c": 2,
+   "typ": "open",
+   "text": "Za jakých podmínek se tento orgán může stát vedlejším účastníkem v tomto typu řízení? Uveďte též odkaz na konkrétní ustanovení v právním řádu, které tuto věc upravuje. (1 bod)",
+   "reseni": "*Podle § 69 odst. 2 zákona o Ústavním soudu soudce zpravodaj zašle návrh na zahájení řízení vládě, která může Ústavnímu soudu do 30 dnů od doručení návrhu sdělit, že vstupuje do řízení.*"
+  },
+  {
+   "c": 3,
+   "typ": "open",
+   "text": "Popište, v čem spočívala podstata napadených ustanovení zákona. (2 body)",
+   "reseni": "*Napadena byla přechodná ustanovení, podle kterých se nově stanovená pravidla, jež výrazně zpřísnila umístění reklamních zařízení podél dálnic a silnic I. třídy, vztahují i na zařízení, jež zde byla umístěna před účinností této novely. V případě, že jejich vlastníci nezískali povolení je dále provozovat, měli povinnost je po uplynutí pěti let od nabytí účinnosti novely odstranit.*"
+  },
+  {
+   "c": 4,
+   "typ": "open",
+   "text": "Navrhovatelé poukazovali mj. tím, že vyvlastnění či nucené omezení vlastnického práva je podle Listiny možné pouze za náhradu, která v tomto případě nebyla poskytnuta. Ústavní soud v tom však porušení ústavního pořádku neshledal. Vysvětlete, jak se s touto částí návrhu vypořádal, přičemž uveďte i odkazy na relevantní ustanovení ústavního pořádku. (2 body)",
+   "reseni": "*Podle čl. 11 odst. 4 Listiny je sice vyvlastnění či nucené omezení vlastnického práva možné pouze za náhradu, v tomto případě se však podle Ústavního soudu neuplatní. Reklamní zařízení zůstávají majetkem jejich vlastníků a mohou je například přemístit jinam a dál provozovat (srov. např. bod 70 nálezu). Od vyvlastnění a nuceného omezení vlastnického práva je nutné odlišovat prosté omezení využívání majetku. Podle čl. 11 odst. 3 Listiny vlastnictví zavazuje, nesmí být zneužito v rozporu se zákonem chráněnými obecnými zájmy a jeho výkon nesmí poškozovat lidské zdraví, přírodu a životní prostředí nad míru stanovenou zákonem. Podle Ústavního soudu z toho vyplývá, že právo vlastníků užívat věci není bezbřehé a zákon je může omezit, pokud sleduje legitimní cíl, je v souladu s vnitrostátním právem a je přiměřené ke sledovanému cíli (srov. např. bod 54 nálezu).*"
+  },
+  {
+   "c": 5,
+   "typ": "open",
+   "text": "V čem spočívá protiústavnost stanovení veřejného zájmu v konkrétní věci zákonem? Argumentujte jak z hlediska institucionálních principů ústavního práva, tak z hlediska ochrany jednotlivce, a uveďte odkazy na příslušná ustanovení ústavního pořádku, o která se opíráte. (3 body)",
+   "reseni": "*K základním principům materiálního právního státu (čl. 1 odst. 1 Ústavy) náleží maxima všeobecnosti právní regulace, která je znakem zákona. Ta vyplývá také z dělby moci (čl. 2 odst. 1 Ústavy): zatímco zákonodárné moci je svěřena všeobecná regulace, rozhodování o individuálních případech je svěřeno moci výkonné a soudní. Ustanovení, které by v konkrétní věci deklarovalo veřejný zájem, by proto materiálně nebylo právním předpisem, nýbrž de facto individuálním správním aktem, a zákonodárce by tak neústavním způsobem zasáhl do moci výkonné. Jednotlivec, který by byl takovým ustanovením dotčen, by navíc byl zkrácen na svém právu na soudní přezkum, které vyplývá z čl. 36 Listiny, což by současně porušilo i princip rovnosti v právech podle čl. 1 Listiny.*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12"
+  },
+  {
+   "c": 6,
+   "typ": "open",
+   "text": "Ústavní soud od stanovení veřejného zájmu v konkrétní věci zákonem, což označuje za veřejný zájem „v úzkém jedinečném smyslu“, odlišuje veřejný zájem „v širším smyslu“, který naopak v právní úpravě uveden být může. Přítomnost takového veřejného zájmu je zároveň důležitým faktorem z hlediska přípustnosti případného zásahu do základních práv, protože slouží jako legitimní cíl pro jeho ospravedlnění. Musí být v těchto případech podle Ústavního soudu daný veřejný zájem v textu zákona výslovně uveden? A jaký legitimní cíl či cíle Ústavní soud shledal v tomto případě? (3 body)",
+   "reseni": "*Podle Ústavního soudu je sice nutné, aby zásah do základního práva sledoval legitimní cíl, výslovně však v textu zákona uveden být nemusí. Dovodit jej lze jednak z dalších pomocných zdrojů (Ústavní soud v bodě 42 nálezu zmiňuje důvodovou zprávu a parlamentní rozpravu při projednávání v Senátu), ale také z celkového rámce právní úpravy. V dané věci tak Ústavní soud (srov. bod 51 nálezu) za legitimní cíl označil nejen veřejný zájem na zvýšení bezpečnosti silničního provozu a ochrany života a zdraví jeho účastníků, ale také další veřejné zájmy souvisejících s ochranou životního prostředí (např. ochrana krajinného rázu, volně žijících živočichů nebo ochrana před světelným znečištěním).*"
+  },
+  {
+   "c": 7,
+   "typ": "open",
+   "text": "Vymezte pojmy pravá a nepravá retroaktivita a uveďte, za jakých okolností jsou ústavně přípustné (2 body)",
+   "reseni": "*Práva retroaktivita podle Ústavního soudu spočívá v tom, že právní norma působí vznik právních vztahů před její účinností za podmínek, které teprve dodatečně stanovila, nebo dochází-li na jejím základě ke změně právních vztahů vzniklých podle staré právní úpravy, a to s účinky do období před účinností nového zákona. Je v zásadě nepřípustná, ledaže není v neprospěch jednotlivce nebo pokud dotčený jednotlivec nemohl být v oprávněné důvěře ve stálost předchozího práva (např. pokud bylo v příkrém rozporu se zásadními, obecně uznanými principy humanity a morálky nebo s nezměnitelnými náležitostmi demokratického právního státu). V případě nepravé retroaktivity sice právní norma nezakládá právní následky zpětně, v minulosti nastalé skutečnosti však právně kvalifikuje jako podmínku budoucího právního následku nebo pro budoucnost modifikuje právní následky založené podle dřívějších předpisů, čímž zasahuje do nabytých práv. Na rozdíl od pravé retroaktivity je v zásadě přípustná, ledaže by nebyla potřebná k dosažení sledovaného cíle nebo by velikost újmy způsobené „zklamanou důvěrou“ v právo neúnosně přesahovala význam a naléhavost důvodů právní změny (srov. bod 60 až 62 nálezu).*"
+  },
+  {
+   "c": 8,
+   "typ": "open",
+   "text": "Vysvětlete, jak se Ústavní soud s námitkou retroaktivity právní úpravy vypořádal v tomto případě. (2 body)",
+   "reseni": "*V daném případě jde o nepravou retroaktivitu. Její stanovení není projevem libovůle zákonodárce, která by byla v rozporu s principem rovnosti, ale naopak se snaží zajistit rovné postavení všech vlastníků reklamních zařízení bez ohledu na to, zda byla umístěna před či po účinnosti novely.  V opačném případě by se totiž na dříve umístěná reklamní zařízení v podstatě navždy vztahovaly původní mírnější podmínky, zatímco nové umístění by podléhalo výrazně přísnějším podmínkám, což by zakládalo nerovné postavení mezi vlastníky. Zákonodárce navíc poskytnul dostatečný časový prostor (5 let) k tomu, aby vlastníci mohli nové regulaci přizpůsobit své chování (srov. body 52, 53 a 63).*\n\nMaximální počet bodů: 20 Minimum bodů pro úspěch: 12"
+  },
+  {
+   "c": 9,
+   "typ": "open",
+   "text": "Ústavní soud při přezkumu ústavnosti opatření, která omezují základní práva, zpravidla používá test proporcionality. Popište jeho strukturu a obecně uveďte obsah jednotlivých kroků (2 body)",
+   "reseni": "*Test proporcionality se skládá ze tří kroků, v rámci nichž se zkoumá vhodnost, potřebnost (nezbytnost) a přiměřenost (proporcionalita v užším smyslu) přezkoumávaného opatření. Kritérium vhodnosti je naplněno, pokud je dané opatření způsobilé dosáhnout zamýšleného legitimního cíle. Kritérium potřebnosti zkoumá, zda je dané opatření nešetrnějším možným, tedy zda neexistuje jiný způsob, který by se stejnou mírou účinnosti také dosáhl stanoveného cíle, ale za cenu menšího zásahu do základních práv. Ve třetím kroku dochází k vážení kolidujících hodnot, přičemž újma na základních právech nesmí nepřiměřeně přesahovat pozitiva, která vyplývají z dosažení sledovaného cíle.*"
+  },
+  {
+   "c": 10,
+   "typ": "open",
+   "text": "Čím se od předchozí struktury liší přezkum ústavnosti zásahu do práva podnikat, který Ústavní soud v dané věci provedl, a co je důvodem této odlišnosti. Uveďte také odkaz na relevantní ustanovení ústavního pořádku. (2 body)",
+   "reseni": "*Právo podnikat (čl. 26 odst. 1 Listiny) patří mezi práva, která jsou vyjmenovaná v čl. 41 odst. Listiny. Ústavní soud z něj dovozuje širší prostor pro zákonodárce při výběru použitých řešení. Namísto testu proporcionality proto používá test rozumnosti (racionality), který se liší mj. tím, že v něm obstojí i taková zákonná úprava, která sice není nezbytná, ale sleduje nějaký legitimní cíl, a to způsobem, který si lze představit jako rozumný prostředek k jeho dosažení, byť by nešlo o prostředek nejlepší, nejvhodnější, nejúčinnější či nejmoudřejší (bod 71 nálezu).*"
+  }
+ ]
+}
