@@ -99,7 +99,7 @@ async function exam(id, datum) {
     });
     localStorage.setItem(key + ":ans", JSON.stringify(a));
   };
-  const submit = () => { form.oninput(); localStorage.setItem(key + ":done", "1"); stopTimer(); exam(id, datum); scrollTo(0, 0); };
+  const submit = () => { gc(`odevzdano/${id}/${datum}`, true); form.oninput(); localStorage.setItem(key + ":done", "1"); stopTimer(); exam(id, datum); scrollTo(0, 0); };
   form.onsubmit = (e) => {
     e.preventDefault();
     const b = form.querySelector("button:not([type=button])");
@@ -162,6 +162,7 @@ async function drill(id) {
       <div class="row"><button id="next" disabled>Další</button><a class="btn ghost" href="#/${id}">Ukončit</a></div>`;
     app.querySelectorAll("input[name=o]").forEach((inp) => inp.onchange = () => {
       answered++; if (inp.value === q.spravne) ok++;
+      if (answered === 1) gc(`trenink-start/${id}`, true);
       app.querySelectorAll(".opt").forEach((l) => {
         l.querySelector("input").disabled = true;
         if (l.dataset.k === q.spravne) l.classList.add("ok"); else if (l.dataset.k === inp.value) l.classList.add("bad");
@@ -175,7 +176,14 @@ async function drill(id) {
   show();
 }
 
+// GoatCounter: hash routing -> počítáme ručně (stránky) + události
+function gc(path, event = false) {
+  const send = () => window.goatcounter?.count?.({ path, title: document.title, event });
+  if (window.goatcounter?.count) send(); else setTimeout(send, 1500);
+}
+
 async function route() {
+  gc(location.hash.replace(/^#/, "") || "/");
   INDEX ??= await getJSON("data/index.json");
   const p = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
   try {
