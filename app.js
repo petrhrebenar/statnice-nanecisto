@@ -75,6 +75,14 @@ function obor(id) {
   };
 }
 
+// spisová značka ÚS -> přímý odkaz do NALUS (např. „Pl. ÚS 21/17“ -> sz=Pl-21-17, „I. ÚS 2617/15“ -> sz=1-2617-15)
+function nalus(ref) {
+  const m = ref && ref.match(/(Pl|IV|III|II|I)\.\s*ÚS\s*(\d+)\/(\d+)/);
+  if (!m) return null;
+  const senat = { Pl: "Pl", I: "1", II: "2", III: "3", IV: "4" }[m[1]];
+  return { sz: `${m[1]}. ÚS ${m[2]}/${m[3]}`, url: `https://nalus.usoud.cz/Search/GetText.aspx?sz=${senat}-${m[2]}-${m[3]}` };
+}
+
 async function exam(id, datum) {
   const d = await getJSON(`data/${id}/${datum}.json`);
   const key = `exam:${id}:${datum}`;
@@ -84,12 +92,22 @@ async function exam(id, datum) {
 
   app.innerHTML = `<h1>${esc(d.nazev || "Termín " + fmtDate(datum))}</h1>
     <p class="muted">${d.typ} · ${fmtDate(datum)} · ${d.limit_min} minut${d.uspesnost != null ? ` · úspěšnost termínu ${d.uspesnost} %` : ""}</p>
-    <section class="block">${md(d.zadani)}</section>
+    <section class="block">${md(d.zadani)}${(() => {
+      const n = id === "ustavko" && nalus(d.nazev);
+      return n ? `<div class="row"><a class="btn" href="${n.url}" target="_blank" rel="noopener">Otevřít rozhodnutí ${esc(n.sz)} v NALUS</a>
+        <button type="button" class="ghost" id="copysz" data-sz="${esc(n.sz)}">Zkopírovat spisovou značku</button></div>` : "";
+    })()}</section>
     <form id="ex">${d.otazky.map((q) => qHTML(q, saved[q.c], done, saved[q.c + "u"])).join("")}
     <div class="row">${done
       ? `<span class="score" id="score"></span><button type="button" class="ghost" id="reset">Zkusit znovu</button>`
       : `<button>Odevzdat</button>`}</div></form>`;
 
+  const cp = $("#copysz");
+  if (cp) cp.onclick = async () => {
+    try { await navigator.clipboard.writeText(cp.dataset.sz); cp.textContent = "Zkopírováno ✓"; }
+    catch { cp.textContent = cp.dataset.sz; }
+    setTimeout(() => (cp.textContent = "Zkopírovat spisovou značku"), 2000);
+  };
   const form = $("#ex");
   form.oninput = () => {
     const a = {};
