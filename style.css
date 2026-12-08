@@ -71,3 +71,8 @@ dialog h2 { margin-top: 0; font-weight: 800; }
 .prov { width: 100%; margin-top: .7rem; font: inherit; padding: .6rem 1rem; border: 1.5px solid var(--line);
   border-radius: 14px; background: #fcfcfc; }
 .prov:focus { outline: none; border-color: var(--yellow-dark); box-shadow: 0 0 0 3px rgba(255,221,0,.35); }
+
+#coffee { text-align: center; max-width: 440px; }
+#coffee .cup { font-size: 3rem; line-height: 1; margin: .3rem 0 .6rem; }
+#coffee p { font-size: 1.05rem; }
+.row.center { justify-content: center; }

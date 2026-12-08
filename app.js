@@ -7,6 +7,19 @@ const OBORY = [
   { id: "ustavko", nazev: "Ústavní právo" },
 ];
 const $ = (s) => document.querySelector(s);
+const COFFEE_URL = "https://buymeacoffee.com/petrhrebenar";
+
+// výzva na kafe: jen pro „heavy users“ – po 2 poctivě udělaných státnicích, při kliku na „Další státnice“, pak nejvýš jednou za 3 dny
+function coffeeThen(next) {
+  const done = +localStorage.getItem("coffee:exams") || 0;
+  const last = +localStorage.getItem("coffee:last") || 0;
+  if (done < 2 || Date.now() - last < 3 * 864e5) return next();
+  localStorage.setItem("coffee:last", Date.now());
+  $("#coffeeLink").href = COFFEE_URL;
+  $("#coffeeLink").onclick = () => gc("kafe-klik", true);
+  $("#coffee").addEventListener("close", next, { once: true });
+  $("#coffee").showModal();
+}
 const app = $("#app");
 let INDEX = null, timerId = null;
 const cache = {};
@@ -73,6 +86,7 @@ function obor(id) {
     $("#termlist").onclick = () => $("#terms").close();
     $("#terms").showModal();
   };
+  if (sessionStorage.getItem("pick")) { sessionStorage.removeItem("pick"); $("#pickExam").click(); }
 }
 
 // spisová značka ÚS -> přímý odkaz do NALUS (např. „Pl. ÚS 21/17“ -> sz=Pl-21-17, „I. ÚS 2617/15“ -> sz=1-2617-15)
@@ -99,7 +113,7 @@ async function exam(id, datum) {
     })()}</section>
     <form id="ex">${d.otazky.map((q) => qHTML(q, saved[q.c], done, saved[q.c + "u"])).join("")}
     <div class="row">${done
-      ? `<span class="score" id="score"></span><button type="button" class="ghost" id="reset">Zkusit znovu</button>`
+      ? `<span class="score" id="score"></span><button type="button" id="nextExam">Další státnice</button><button type="button" class="ghost" id="reset">Zkusit znovu</button>`
       : `<button>Odevzdat</button>`}</div></form>`;
 
   const cp = $("#copysz");
@@ -120,7 +134,12 @@ async function exam(id, datum) {
     });
     localStorage.setItem(key + ":ans", JSON.stringify(a));
   };
-  const submit = () => { gc(`odevzdano/${id}/${datum}`, true); form.oninput(); localStorage.setItem(key + ":done", "1"); stopTimer(); exam(id, datum); scrollTo(0, 0); };
+  const submit = () => { gc(`odevzdano/${id}/${datum}`, true); form.oninput(); localStorage.setItem(key + ":done", "1"); stopTimer(); exam(id, datum); scrollTo(0, 0);
+    // do „poctivě udělaných“ státnic se počítá jen ta, kde je zodpovězena aspoň polovina otázek
+    const a = JSON.parse(localStorage.getItem(key + ":ans") || "{}");
+    const filled = d.otazky.filter((q) => q.typ === "abcd" ? a[q.c] : (a[q.c] || "").trim().length >= 30).length;
+    if (filled >= d.otazky.length / 2)
+      localStorage.setItem("coffee:exams", (+localStorage.getItem("coffee:exams") || 0) + 1); };
   form.onsubmit = (e) => {
     e.preventDefault();
     const b = form.querySelector("button:not([type=button])");
@@ -133,6 +152,7 @@ async function exam(id, datum) {
     const ab = d.otazky.filter((q) => q.typ === "abcd");
     const ok = ab.filter((q) => saved[q.c] === q.spravne).length;
     if (ab.length) $("#score").textContent = `ABCD: ${ok} / ${ab.length}`;
+    $("#nextExam").onclick = () => coffeeThen(() => { sessionStorage.setItem("pick", "1"); location.hash = `#/${id}`; });
     $("#reset").onclick = () => { ["ans", "done", "end"].forEach((k) => localStorage.removeItem(key + ":" + k)); exam(id, datum); scrollTo(0, 0); };
   } else {
     startTimer(key, d.limit_min, () => { alertEnd(); });
