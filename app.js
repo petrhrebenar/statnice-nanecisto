@@ -140,18 +140,78 @@ function qHTML(q, ans, done) {
     ${q.text.includes("\n\n") ? md(q.text.split("\n\n").slice(1).join("\n\n")) : ""}${body}</section>`;
 }
 
+// ---------- pokrok v tréninku: localStorage + přenosový kód ----------
+const qid = (q) => `${q.src.datum}.${q.c}`;
+const getDone = (id) => new Set(JSON.parse(localStorage.getItem(`drill:${id}`) || "[]"));
+const setDone = (id, set) => localStorage.setItem(`drill:${id}`, JSON.stringify([...set]));
+function makeCode() {
+  const data = {};
+  OBORY.forEach((o) => { const s = getDone(o.id); if (s.size) data[o.id] = [...s]; });
+  const json = JSON.stringify(data);
+  return "SN1-" + btoa(String.fromCharCode(...new TextEncoder().encode(json))).replace(/=+$/, "");
+}
+function readCode(code) {
+  const b = code.trim().replace(/^SN1-/, "");
+  const data = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b), (c) => c.charCodeAt(0))));
+  let n = 0;
+  for (const [o, ids] of Object.entries(data)) {
+    if (!OBORY.some((x) => x.id === o) || !Array.isArray(ids)) continue;
+    const s = getDone(o); ids.forEach((x) => { if (typeof x === "string" && !s.has(x)) { s.add(x); n++; } }); setDone(o, s);
+  }
+  return n;
+}
+
 async function drill(id) {
   stopTimer(); crumb(`${oborName(id)} · trénink ABCD`);
   const terms = INDEX.terminy[id] || [];
-  const all = (await Promise.all(terms.map((t) => getJSON(`data/${id}/${t.datum}.json`))))
+  const pool = (await Promise.all(terms.map((t) => getJSON(`data/${id}/${t.datum}.json`))))
     .flatMap((d) => d.otazky.filter((q) => q.typ === "abcd" && q.spravne).map((q) => ({ ...q, src: d })));
-  for (let i = all.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [all[i], all[j]] = [all[j], all[i]]; }
+  if (!pool.length) { app.innerHTML = `<p>Pro tento obor zatím nejsou ABCD otázky.</p>`; return; }
+  const done = getDone(id);
+  const mastered = pool.filter((q) => done.has(qid(q))).length;
+  app.innerHTML = `<h1>Trénink ABCD</h1>
+    <p class="muted">${oborName(id)} · ${pool.length} otázek celkem · zvládnuto ${mastered}</p>
+    <section class="block">
+      <h3>Kolik otázek chcete?</h3>
+      <div class="row" id="counts">${[10, 20, 40].filter((n) => n < pool.length).map((n) => `<button class="ghost" data-n="${n}">${n}</button>`).join("")}
+        <button class="ghost" data-n="0">Všechny</button></div>
+      <label class="opt" style="margin-top:1rem"><input type="checkbox" id="skip" ${mastered ? "checked" : ""}>
+        <span>Vynechat otázky, které už mám zodpovězené správně (${mastered})</span></label>
+    </section>
+    <section class="block">
+      <h3>Pokrok na jiném zařízení</h3>
+      <p class="muted">Pokrok se ukládá jen v tomto prohlížeči. Kódem ho přenesete jinam, třeba z počítače do mobilu.</p>
+      <div class="row"><button class="ghost" id="exp">Zobrazit můj kód</button>
+        <input id="code" placeholder="Vložte kód SN1-…" style="flex:1;min-width:200px;padding:.6rem .9rem;border:1.5px solid #e5e5e5;border-radius:14px;font:inherit">
+        <button class="ghost" id="imp">Načíst kód</button></div>
+      <p id="codemsg" class="muted"></p>
+      <button class="ghost" id="reset" ${mastered ? "" : "hidden"}>Smazat pokrok v tomto oboru</button>
+    </section>`;
+  $("#exp").onclick = () => { $("#code").value = makeCode(); $("#code").select(); $("#codemsg").textContent = "Kód zkopírujte a uschovejte (obsahuje všechny obory)."; };
+  $("#imp").onclick = () => {
+    try { const n = readCode($("#code").value); $("#codemsg").textContent = `Načteno, přibylo ${n} zvládnutých otázek.`; setTimeout(() => drill(id), 900); }
+    catch { $("#codemsg").textContent = "Kód se nepodařilo přečíst."; }
+  };
+  $("#reset").onclick = () => { localStorage.removeItem(`drill:${id}`); drill(id); };
+  $("#counts").onclick = (e) => {
+    const n = +e.target.dataset.n; if (Number.isNaN(n)) return;
+    let list = $("#skip").checked ? pool.filter((q) => !done.has(qid(q))) : pool.slice();
+    if (!list.length) { $("#codemsg").textContent = "Všechny otázky už máte zvládnuté. Odškrtněte vynechávání nebo smažte pokrok."; return; }
+    for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+    if (n) list = list.slice(0, n);
+    run(id, list);
+  };
+}
+
+function run(id, all) {
   let i = 0, ok = 0, answered = 0;
   const show = () => {
     if (i >= all.length) {
-      app.innerHTML = `<h1>Hotovo</h1><p class="score">${ok} / ${answered} správně</p>
-        <div class="row"><button id="again">Znovu</button><a class="btn" href="#/${id}">Zpět</a></div>`;
-      $("#again").onclick = () => drill(id); return;
+      app.innerHTML = `<h1>Hotovo</h1><p><span class="score">${ok} / ${answered} správně</span></p>
+        <p class="muted">Správně zodpovězené otázky se příště nebudou opakovat (pokud to necháte zapnuté).</p>
+        <div class="row"><button id="again">Další kolo</button><a class="btn ghost" href="#/${id}">Zpět</a></div>`;
+      $("#again").onclick = () => drill(id);
+      return;
     }
     const q = all[i];
     app.innerHTML = `<p class="muted">Otázka ${i + 1} / ${all.length} · správně ${ok} / ${answered}
@@ -161,7 +221,10 @@ async function drill(id) {
       <div id="fb"></div></section>
       <div class="row"><button id="next" disabled>Další</button><a class="btn ghost" href="#/${id}">Ukončit</a></div>`;
     app.querySelectorAll("input[name=o]").forEach((inp) => inp.onchange = () => {
-      answered++; if (inp.value === q.spravne) ok++;
+      answered++;
+      const d = getDone(id);
+      if (inp.value === q.spravne) { ok++; d.add(qid(q)); } else d.delete(qid(q));
+      setDone(id, d);
       if (answered === 1) gc(`trenink-start/${id}`, true);
       app.querySelectorAll(".opt").forEach((l) => {
         l.querySelector("input").disabled = true;
@@ -172,7 +235,6 @@ async function drill(id) {
     });
     $("#next").onclick = () => { i++; show(); scrollTo(0, 0); };
   };
-  if (!all.length) { app.innerHTML = `<p>Pro tento obor zatím nejsou ABCD otázky.</p>`; return; }
   show();
 }
 
@@ -196,3 +258,11 @@ async function route() {
 }
 addEventListener("hashchange", route);
 addEventListener("DOMContentLoaded", route);
+
+// datum poslední aktualizace = datum posledního commitu na GitHubu
+addEventListener("DOMContentLoaded", () => {
+  fetch("https://api.github.com/repos/petrhrebenar/statnice-nanecisto/commits?per_page=1")
+    .then((r) => r.json())
+    .then((c) => { const d = new Date(c[0].commit.committer.date); $("#updated").textContent = `${d.getDate()}. ${d.getMonth() + 1}. ${d.getFullYear()}`; })
+    .catch(() => { $("#updated").textContent = new Date(document.lastModified).toLocaleDateString("cs-CZ"); });
+});
