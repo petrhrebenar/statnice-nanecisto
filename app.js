@@ -313,3 +313,14 @@ addEventListener("DOMContentLoaded", () => {
     .then((c) => { const d = new Date(c[0].commit.committer.date); $("#updated").textContent = `${d.getDate()}. ${d.getMonth() + 1}. ${d.getFullYear()}`; })
     .catch(() => { $("#updated").textContent = new Date(document.lastModified).toLocaleDateString("cs-CZ"); });
 });
+
+// přepínač vzhledu: světlý / tmavý / podle systému (výchozí)
+addEventListener("DOMContentLoaded", () => {
+  const sel = $("#theme");
+  sel.value = localStorage.getItem("theme") || "system";
+  sel.onchange = () => {
+    const v = sel.value;
+    if (v === "system") { localStorage.removeItem("theme"); delete document.documentElement.dataset.theme; }
+    else { localStorage.setItem("theme", v); document.documentElement.dataset.theme = v; }
+  };
+});
